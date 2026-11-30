@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "iso": "2026-11-30",
+  "headline": "UK considers adding advertising to BBC iPlayer in shared platform proposal",
+  "date_line": "Monday 30 November 2026 · covering Thu 26 Nov to Sun 29 Nov",
+  "footer_note": "Built from 24 cited articles across 13 outlets. Written by gemini-3.5-flash.",
+  "model": "gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-11-30T09:52:41+00:00",
+  "digest": {
+    "headline": "UK considers adding advertising to BBC iPlayer in shared platform proposal",
+    "lead": "The UK government is advancing proposals to turn BBC iPlayer into a shared streaming platform featuring commercial content and advertising technology alongside programs from other British public service broadcasters.",
+    "glance": [
+      {
+        "text": "The government is considering proposals to integrate advertising into BBC iPlayer while opening the platform to Channel 4 and other broadcasters.",
+        "section": "regulation",
+        "refs": [
+          1,
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Ofcom has issued final rules requiring major connected TV platforms to give prominent placement to UK public service broadcasters.",
+        "section": "regulation",
+        "refs": [
+          3
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The Public Accounts Committee will examine the BBC's ongoing £700 million cost-saving and reinvestment plans on 30 November.",
+        "section": "results",
+        "refs": [
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Media watchdog Ofcom has revoked the UK broadcasting licence of Arabic-language news station Lualua TV with immediate effect.",
+        "section": "regulation",
+        "refs": [
+          5,
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The BBC has launched its updated weather service partnership with the Met Office, featuring enhanced severe weather alerts.",
+        "section": "tech",
+        "refs": [
+          7,
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "BT and Ericsson have completed an AI-driven network upgrade for EE across London, boosting average mobile download speeds by 26 per cent.",
+        "section": "tech",
+        "refs": [
+          9
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "BBC Radio 1 has announced that its Big Weekend event will take place in Brighton in May 2027.",
+        "section": "radio",
+        "refs": [
+          10
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "OpenAI countersued Apple, alleging trade secret theft and unfair pressure on vendors.",
+        "section": "tech",
+        "refs": [
+          11,
+          12
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "A federal judge issued an injunction blocking the FCC from conducting an early review of ABC broadcast licenses.",
+        "section": "regulation",
+        "refs": [
+          13
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "SpaceX secured FCC approval to deploy one million satellites for an orbital artificial intelligence data centre.",
+        "section": "tech",
+        "refs": [
+          14
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Condé Nast signed an artificial intelligence content licensing deal with Meta.",
+        "section": "deals",
+        "refs": [
+          15
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Corus Entertainment reported narrowed losses in its fourth quarter as radio advertising returned to growth.",
+        "section": "results",
+        "refs": [
+          16,
+          17
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The CRTC banned mobile device setup and SIM fees while weighing action against Bell.",
+        "section": "regulation",
+        "refs": [
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "CBC dominated Triton Digital Canadian podcast rankings for October.",
+        "section": "audience",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The UK government is examining plans to transform BBC iPlayer into a joint platform carrying shows from Channel 4 and other domestic broadcasters. The proposal includes adding advertising technology to support commercial content on the service.",
+          "Separately, media regulator Ofcom has published its final code of practice for connected television platforms. Prominent space must now be guaranteed for UK public service broadcasters and their content, along with enhanced accessibility features.",
+          "Ofcom has also revoked the UK broadcast licence for Arabic news channel Lualua TV. The regulator concluded the licence holder was no longer fit and proper to operate due to concerns over terrorism and hate speech."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "results",
+        "paragraphs": [
+          "The House of Commons Public Accounts Committee will scrutinise the BBC's cost-saving strategies. MPs will review progress on the £700 million efficiency programme launched by the broadcaster in 2022.",
+          "Meanwhile, commercial rival ITV reported strong television ratings. The launch episode of I'm A Celebrity... Get Me Out Of Here! gathered an audience of 8.9 million viewers, making it ITV's most-watched broadcast of 2026 outside of the World Cup."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "The BBC has officially rolled out its updated weather forecast service alongside the Met Office. The strategic partnership brings updated climate intelligence and severe weather alerts across BBC News platforms, though dedicated on-screen presenter appearances have been reduced.",
+          "Mobile operator EE has completed an AI-driven network upgrade across London in partnership with Ericsson. The infrastructure improvement has raised average download speeds by 26 per cent for mobile users across the capital."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "BBC Radio 1 has revealed that its flagship Big Weekend music festival will head to Preston Park in Brighton in May 2027. The station has also announced a new lineup for its Residency show, introducing DJs Kepler, IVY, Hamdi and ALISHA for four-week stints.",
+          "Additionally, domestic and international broadcasters reiterated joint calls to safeguard digital radio access. At the WorldDAB Summit, industry leaders called for guaranteed access to DAB+ radio hardware within modern motor vehicles."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "US District Judge Loren AliKhan blocked the Federal Communications Commission from conducting an early review of ABC broadcast licenses. The preliminary injunction rejected the regulator effort to dismiss ABC First Amendment lawsuit accusing the agency of speech violations.",
+          "In Canada, the CRTC banned device setup and SIM purchase fees on activation while considering penalties against Bell for locking devices. The regulator also approved an application by Rogers to deliver regionalised programming across Western Canada."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "OpenAI filed a countersuit against Apple, accusing the iPhone maker of stealing trade secrets and unlawfully pressuring vendors to gain an unfair competitive advantage. The legal dispute follows an earlier lawsuit filed by Apple against OpenAI.",
+          "SpaceX received approval from the FCC to deploy one million satellites designed to form an orbital data centre for artificial intelligence applications. Meanwhile, publisher Condé Nast agreed an AI licensing deal with Meta."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "results",
+        "paragraphs": [
+          "Corus Entertainment reported a slowdown in television advertising revenue declines and a return to growth for its radio division in its fourth quarter. Chief executive John Gossling highlighted operational improvements alongside ongoing cost reductions.",
+          "The Canadian media company confirmed it expects to receive at least 36 million dollars from the Independent Local News Fund. Broadcasters including Corus, Bell Media, and Roku are currently adjusting cross-platform holiday ad strategies."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Dan Borrelli, appointed Head of YouTube for Sky Entertainment Group at Sky",
+        "refs": [
+          20
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Georgia Brown, appointed Chief Executive Officer at Independent Studio",
+        "refs": [
+          21
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Jordan Schwartz, promoted to VP of Original Content, Corus Entertainment",
+        "refs": [
+          22
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Rachel Nelson, exiting VP of Programming and Head of Corus Studios, Corus Entertainment",
+        "refs": [
+          23,
+          22
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Nafisa Murji, hired as Development Executive for Scripted Drama, CBC",
+        "refs": [
+          24
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Laura Del Maschio, hired as Development Executive for Scripted Drama, CBC",
+        "refs": [
+          24
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "30 Nov 2026",
+        "text": "The Public Accounts Committee examines the BBC's cost-saving plans",
+        "refs": [
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "May 2027",
+        "text": "BBC Radio 1 hosts its Big Weekend in Brighton",
+        "refs": [
+          10
+        ],
+        "region": "uk"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "BBC iPlayer could become shared platform for British broadcasters",
+      "link": "https://www.broadbandtvnews.com/2026/11/26/bbc-iplayer-could-become-shared-platform-for-british-broadcasters/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Week in Review: UK Considers Enabling Ads on iPlayer, Streaming Surpasses Traditional TV Revenue in Nordics, and Programmatic CTV Measurability Declines",
+      "link": "https://videoweek.com/2026/11/27/week-in-review-uk-considers-enabling-ads-on-iplayer-streaming-surpasses-traditional-tv-revenue-in-nordics-and-programmatic-ctv-measurability-declines/",
+      "outlet": "VideoWeek",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "Ofcom publishes final rules on PSB prominence on connected TVs",
+      "link": "https://www.broadbandtvnews.com/2026/11/27/ofcom-publishes-final-rules-on-psb-prominence-on-connected-tvs/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "BBC cuts under scrutiny as Brittin faces MPs",
+      "link": "https://www.advanced-television.com/2026/11/27/bbc-cuts-under-scrutiny-as-brittin-faces-mps/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Ofcom revokes Lualua TV licence over terrorism and hate speech concerns",
+      "link": "https://www.broadbandtvnews.com/2026/11/27/ofcom-revokes-lualua-tv-licence-over-terrorism-and-hate-speech-concerns/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Ofcom revokes Lualua TV’s UK licence",
+      "link": "https://www.advanced-television.com/2026/11/27/ofcom-revokes-lualua-uk-tvs-licence/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "New BBC and Met Office partnership begins",
+      "link": "https://www.broadbandtvnews.com/2026/11/26/new-bbc-and-met-office-partnership-begins/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "Met Office, BBC weather partnership goes live",
+      "link": "https://www.advanced-television.com/2026/11/26/met-office-bbc-weather-partnership-goes-live/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "BT upgrades EE 5G across London with Ericsson AI",
+      "link": "https://www.advanced-television.com/2026/11/26/bt-upgrades-ee-5g-across-london-with-ericsson-ai/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 10,
+      "title": "Radio 1 takes Big Weekend to Brighton in May 2027",
+      "link": "https://radiotoday.co.uk/2026/11/radio-1-takes-big-weekend-to-brighton-in-may-2027/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 11,
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "outlet": "TechCrunch",
+      "region": "americas"
+    },
+    {
+      "ref": 12,
+      "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+      "link": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+      "outlet": "Engadget",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
+      "link": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
+      "link": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
+      "outlet": "Engadget",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "Condé Nast strikes AI licensing deal with Meta",
+      "link": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "outlet": "Digiday",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "Corus Entertainment reports slowdown in ad revenue declines",
+      "link": "https://playbackonline.ca/2026/11/27/corus-entertainment-reports-slowdown-in-ad-revenue-declines/",
+      "outlet": "Playback",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Corus Entertainment narrows Q4 losses as radio returns to growth",
+      "link": "https://broadcastdialogue.com/corus-entertainment-narrows-q4-loss-as-radio-returns-to-growth/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "CRTC bans device setup and SIM fees, weighs AMP against Bell for locking devices",
+      "link": "https://cartt.ca/crtc-bans-device-setup-and-sim-fees-weighs-amp-against-bell-for-locking-devices/",
+      "outlet": "Cartt.ca",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "CBC dominates Canada’s October podcast rankings",
+      "link": "https://mediaincanada.com/2026/11/26/cbc-dominates-canadas-october-podcast-rankings/",
+      "outlet": "Media in Canada",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Dan Borrelli joins Sky as Entertainment Group’s first head of YouTube",
+      "link": "https://www.c21media.net/news/dan-borrelli-joins-sky-as-entertainment-groups-first-head-of-youtube/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 21,
+      "title": "Former Amazon Europe content chief Georgia Brown named CEO of Independent Studio",
+      "link": "https://www.c21media.net/news/former-amazon-europe-content-chief-georgia-brown-named-ceo-of-independent-studio/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 22,
+      "title": "Corus promotes Jordan Schwartz to VP of Original Content as Rachel Nelson exits",
+      "link": "https://broadcastdialogue.com/corus-promotes-jordan-schwartz-to-vp-of-original-content-as-rachel-nelson-exits/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 23,
+      "title": "Rachel Nelson to exit as Corus programming head",
+      "link": "https://playbackonline.ca/2026/11/26/rachel-nelson-to-exit-as-corus-programming-head/",
+      "outlet": "Playback",
+      "region": "americas"
+    },
+    {
+      "ref": 24,
+      "title": "CBC hires two scripted content execs for development team",
+      "link": "https://playbackonline.ca/2026/11/26/cbc-hires-two-scripted-content-execs-for-development-team/",
+      "outlet": "Playback",
+      "region": "americas"
+    }
+  ]
+}
