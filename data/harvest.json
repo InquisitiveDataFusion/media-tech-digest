@@ -1,6 +1,330 @@
 {
- "updated": "2026-12-04T22:43:49+00:00",
+ "updated": "2026-12-05T08:26:16+00:00",
  "items": [
+  {
+   "key": "meetthefacebehindaviralaichatbot",
+   "title": "Meet the face behind a viral AI chatbot",
+   "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+   "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-05T07:48:33+00:00"
+  },
+  {
+   "key": "nvidiaceojensenhuangsaididontknowmorethan100timesincloseddoorusgovernm",
+   "title": "Nvidia CEO Jensen Huang said 'I don't know' more than 100 times in closed-door US government interview",
+   "summary": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.",
+   "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+   "outlet": "Sky News Tech",
+   "feed_region": "uk",
+   "published": "2026-12-05T07:21:00+00:00"
+  },
+  {
+   "key": "thousandsoftoysonofferfrom1atcharitysale",
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-05T07:16:33+00:00"
+  },
+  {
+   "key": "keepaiunderhumancontrolorriskextinctionanthropicinvestorwarns",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-05T06:57:02+00:00"
+  },
+  {
+   "key": "trumpnamesmikewaltznewwhitehousepresssecretary",
+   "title": "Trump Names Mike Waltz New White House Press Secretary",
+   "summary": "Waltz is the current United States Ambassador to the United Nations and will begin his new role on Jan. 1.",
+   "link": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-05T06:24:25+00:00"
+  },
+  {
+   "key": "2026idadocumentaryawardwinnersconcretelandwinsbestfeature",
+   "title": "2026 IDA Documentary Award Winners: ‘Concrete Land’ Wins Best Feature",
+   "summary": "Asmahan Bkerat’s film also took home the prizes for best sound design and writing.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-05T06:20:26+00:00"
+  },
+  {
+   "key": "formergoprepburstsintolaughterafterlearningoftrumpsnewpresssecretary",
+   "title": "Former GOP Rep Bursts Into Laughter After Learning of Trump’s New Press Secretary",
+   "summary": "\"A massive, massive demotion for him,\" Adam Kinzinger says of Mike Waltz's new role The post Former GOP Rep Bursts Into Laughter After Learning of Trump’s New Press Secretary appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/media-platforms/politics/adam-kinzinger-laughs-after-learning-mike-waltz-named-press-secretary/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T05:56:47+00:00"
+  },
+  {
+   "key": "trumpnamesunambassadormichaelwaltzaformerfoxnewscontributorasnextwhite",
+   "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
+   "summary": "President Donald Trump has found his next White House press secretary: Michael Waltz, who currently serves at the U.S. ambassador to the United Nations and previously served as his national security adviser. Trump announced his latest pick for White House press secretary Friday night in a post on Truth Social....",
+   "link": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-05T05:05:23+00:00"
+  },
+  {
+   "key": "trumpsignsorderrenamingsanbernardinonationalforestafterjohnwayne",
+   "title": "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
+   "summary": "California’s Orange County voted to drop the movie star’s name from its airport on Tuesday.",
+   "link": "https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-05T04:51:25+00:00"
+  },
+  {
+   "key": "trumpnamesambassadormikewaltzasnewestwhitehousepresssecretary",
+   "title": "Trump Names Ambassador Mike Waltz as Newest White House Press Secretary",
+   "summary": "The U.S. ambassador to the United Nations replaces Katie Zacharia, who lasted only five days on the job The post Trump Names Ambassador Mike Waltz as Newest White House Press Secretary appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/media-platforms/politics/trump-names-mike-waltz-new-white-house-press-secretary/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T04:28:26+00:00"
+  },
+  {
+   "key": "trumpissuesorderrenamingsanbernadinonationalforestafterjohnwayneonheel",
+   "title": "Trump Issues Order Renaming San Bernadino National Forest After John Wayne on Heels of Orange County Airport Controversy",
+   "summary": "President Donald Trump issued an order renaming the San Bernardino National Forest in Southern California as “John Wayne National Forest.” The move comes after the Orange County board of supervisors voted Tuesday to strip Wayne’s name off the county’s airport 47 years after it was renamed in honor of the...",
+   "link": "https://variety.com/2026/politics/news/trump-order-san-bernadino-national-forest-renamed-john-wayne-1236966451/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-05T04:22:47+00:00"
+  },
+  {
+   "key": "scottpelleysayshesneverhadmorefunonpost60minutesprojects",
+   "title": "Scott Pelley Says He’s ‘Never Had More Fun’ on Post-‘60 Minutes’ Projects",
+   "summary": "\"I've never been busier,\" the veteran broadcast journalist adds The post Scott Pelley Says He’s ‘Never Had More Fun’ on Post-‘60 Minutes’ Projects appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/media-platforms/journalism/scott-pelley-post-60-minutes-projects-update/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T02:58:49+00:00"
+  },
+  {
+   "key": "trumptorenamecalifornianationalforestafterjohnwayne",
+   "title": "Trump to Rename California National Forest After John Wayne",
+   "summary": "The executive order comes after the actor’s name was stripped from an Orange County airport The post Trump to Rename California National Forest After John Wayne appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/culture/trump-renames-california-national-forest-john-wayne/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T02:48:36+00:00"
+  },
+  {
+   "key": "usappealscourtreopensnewsoutletscopyrightsuitagainstopenai",
+   "title": "US Appeals Court Reopens News Outlets’ Copyright Suit Against OpenAI",
+   "summary": "The 2nd U.S. Circuit Court of Appeals will revisit a 2024 federal court ruling that dismissed a copyright lawsuit brought by Raw Story and AlterNet The post US Appeals Court Reopens News Outlets’ Copyright Suit Against OpenAI appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T02:00:05+00:00"
+  },
+  {
+   "key": "warrenbuffettmadebillionshereswhatyoucanlearnfromhisapproachtomoney",
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-05T01:32:28+00:00"
+  },
+  {
+   "key": "innewsecfilingnvidiafaultsitsownbossesashuangprobecontinues",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-05T01:29:08+00:00"
+  },
+  {
+   "key": "billieholidaygetstrumppardonfor1940sdrugcase",
+   "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+   "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday. Trump also granted a pardon to...",
+   "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-05T01:19:47+00:00"
+  },
+  {
+   "key": "phoebebridgersonherprimetimeactingdebutandrockingheroriginalthemesongo",
+   "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’",
+   "summary": "Before “Primetime,” the very accomplished Phoebe Bridgers had a couple of achievements missing from her resume that many musicians can’t wait to take care of: acting in a film, and doing a song for a film. She had a natural reluctance about both, but first playing a supporting role and then being asked to also […]",
+   "link": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:54:59+00:00"
+  },
+  {
+   "key": "knicksjoshhartapologizestowifeforcommentsaboutblackwomen",
+   "title": "Knicks’ Josh Hart Apologizes to Wife for Comments About Black Women",
+   "summary": "\"My comment reinforced a stereotype that’s used to dismiss and disrespect Black women,\" the NBA player says of podcast comments he made earlier this week The post Knicks’ Josh Hart Apologizes to Wife for Comments About Black Women appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/sports/knicks-josh-hart-apologizes-to-wife-for-comments-about-black-women/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:44:22+00:00"
+  },
+  {
+   "key": "cynthiaerivopushesbackonrumorshewantedtoplaybondclarifiesshejustwantst",
+   "title": "Cynthia Erivo Pushes Back on Rumor She Wanted to Play Bond, Clarifies She Just Wants to ‘Sing the Title Track’",
+   "summary": "“I’m putting it out there,” the “Wicked” star adds The post Cynthia Erivo Pushes Back on Rumor She Wanted to Play Bond, Clarifies She Just Wants to ‘Sing the Title Track’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/cynthia-erivo-pitches-herself-bond-title-song/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:33:46+00:00"
+  },
+  {
+   "key": "sanficstandouthotspringsboardedbyamorecinebehindberlinwinnerthemessage",
+   "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
+   "summary": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las...",
+   "link": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:30:16+00:00"
+  },
+  {
+   "key": "openaisannualizedrevenuereportedlyhoversat50b",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-05T00:14:47+00:00"
+  },
+  {
+   "key": "ralphlaurenbringsitsfeelgoodholidaymarketbacktomelrose",
+   "title": "Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose",
+   "summary": "WrapStyle: Plus, Jamie Haller returns to her Echo Park roots with her first L.A. store, and Chanel dominates the week’s red carpet highlights The post Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/fashion/ralph-lauren-brings-its-feel-good-holiday-market-back-to-melrose/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:01:01+00:00"
+  },
+  {
+   "key": "soultrainawardssingwithbiggestaudiencesince2015after3yearhiatusexclusi",
+   "title": "Soul Train Awards Sing With Biggest Audience Since 2015 After 3-Year Hiatus | Exclusive",
+   "summary": "The reimagined ceremony celebrating R&B and soul tallied 2.85 million viewers across its simulcasts The post Soul Train Awards Sing With Biggest Audience Since 2015 After 3-Year Hiatus | Exclusive appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/tv-shows/soul-train-awards-2026-ratings-bet-cbs/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+   "key": "the3bestmoviestostreamonprimevideothisweek",
+   "title": "The 3 Best Movies to Stream on Prime Video This Week",
+   "summary": "From a new Christmas movie to an awards season warm-up The post The 3 Best Movies to Stream on Prime Video This Week appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/3-best-movies-prime-video-this-week/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-04T23:41:31+00:00"
+  },
+  {
+   "key": "withthebodyshirleychenfindsvulnerabilityandheartimreallysearchingforth",
+   "title": "With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”",
+   "summary": "The actress plays Maddie in Netflix's latest coming-of-age hit, which features an ensemble of young women: \"We all have each other. That's how it always felt from day one.\"",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-04T23:40:36+00:00"
+  },
+  {
+   "key": "youtubeiscuttingoffaimusicfromsubscriptionrevenue",
+   "title": "YouTube is cutting off AI music from subscription revenue",
+   "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+   "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-04T23:38:51+00:00"
+  },
+  {
+   "key": "chamberlainisgivingitselfapermanentlicensetoyourdataandmayuseittotrain",
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service...",
+   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-04T23:32:35+00:00"
+  },
+  {
+   "key": "toystory5directorandrewstantononreturningtothefranchiseexploringjessie",
+   "title": "‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift",
+   "summary": "If anyone is an expert on the “Toy Story” franchise, it’s director Andrew Stanton. Stanton has worked at Pixar for over 30 years; he co-wrote the screenplay for the first “Toy Story” and the subsequent films.It was only natural that when he was asked to be involved in the latest film, “Toy Story 5,” he […]",
+   "link": "https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-04T23:25:00+00:00"
+  },
+  {
+   "key": "marshalsbossunpackskayceduttonsfearsromanceheadingintomidseasonfinalew",
+   "title": "‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”",
+   "summary": "Spencer Hudnut, showrunner of the hit 'Yellowstone' spinoff, also opens up about the pressure and excitement around 'Marshals' success, the Reservation stories they are shining a light on and expanding the ensemble in season two.",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-04T23:21:30+00:00"
+  },
+  {
+   "key": "spidermanbeyondthespiderverseduophillordandchrismillerteaseoldandnewva",
+   "title": "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
+   "summary": "Phil Lord and Chris Miller talked all things Miles Morales during a Q&A at the Imax headquarters in Los Angeles following a screening of the “Spider-Man: Beyond the Spider-Verse” trailer. The longtime duo touched on everything from their favorite things about franchise star Shameik Moore to the pressures of closing...",
+   "link": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-04T23:12:11+00:00"
+  },
+  {
+   "key": "tsmcbreaksgroundonfiftharizonachipmakingplant",
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon,...",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-04T22:57:28+00:00"
+  },
+  {
+   "key": "drugsarentgoodforeveryone",
+   "title": "Drugs aren’t good for everyone",
+   "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+   "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-04T22:57:14+00:00"
+  },
+  {
+   "key": "sonyhaspreordersforrefurbishedps5slimconsolesjustintimefortheholidays",
+   "title": "Sony Has Preorders for Refurbished PS5 Slim Consoles Just in Time for the Holidays",
+   "summary": "This is probably your best chance to score a reasonably priced PS5 to play GTA 6 this holiday season.",
+   "link": "https://www.cnet.com/tech/gaming/sony-refurbished-ps5-slim-preorders/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-04T22:52:40+00:00"
+  },
+  {
+   "key": "harrisonfordopensupabouthowshrinkingandgoingbacktotvhaschangedhiscaree",
+   "title": "Harrison Ford Opens Up About How ‘Shrinking’ and Going Back to TV Has Changed His Career",
+   "summary": "The actor was honored alongside Goldie Hawn, Melissa McCarthy and Greg Berlanti at the Paley Honors Fall Gala.",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-04T22:52:37+00:00"
+  },
+  {
+   "key": "californiatochatbotwearycustomersstartingin2027youcandemandahumanagent",
+   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-04T22:52:03+00:00"
+  },
   {
    "key": "cbslocalstationsloseveterananchorsandreportersasskydancebuyoutstakeeff",
    "title": "CBS Local Stations Lose Veteran Anchors and Reporters as Skydance Buyouts Take Effect",
@@ -686,6 +1010,15 @@
    "published": "2026-12-04T17:04:48+00:00"
   },
   {
+   "key": "usteensandonlyteenscanhaveafollowingfeedasadefaultoninstagram",
+   "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
+   "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+   "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-04T17:04:48+00:00"
+  },
+  {
    "key": "googlemozillakickingoutp256inwakeofmysterycryptographicalgoweakness",
    "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
    "summary": "Three-month deadline set to raise resilience of web infrastructure",
@@ -995,6 +1328,15 @@
    "key": "howmuchonasecretsantapresent",
    "title": "How much ££ on a Secret Santa present?",
    "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-04T15:31:24+00:00"
+  },
+  {
+   "key": "howmuchdoyouspendonasecretsantapresent",
+   "title": "How much do you spend on a Secret Santa present?",
+   "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
    "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
    "outlet": "BBC Business",
    "feed_region": "uk",
@@ -3620,6 +3962,15 @@
    "published": "2026-12-03T17:46:26+00:00"
   },
   {
+   "key": "42oflinkedinpostsareaigeneratedgptzerotoolclaimstryitforyourself",
+   "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+   "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+   "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+   "outlet": "ZDNet",
+   "feed_region": "global",
+   "published": "2026-12-03T17:46:26+00:00"
+  },
+  {
    "key": "sorryfolksyoumightnotbeyourspotifywrappedaudiotwinstwin",
    "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
    "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
@@ -3784,6 +4135,15 @@
   {
    "key": "mediacorplinesupfactualcoproductionwithaeglobalmediafiveregionalscript",
    "title": "Mediacorp lines up factual coproduction with A+E Global Media, five regional scripted projects",
+   "summary": "Singapore's national broadcaster Mediacorp is coproducing a new six-part unscripted travel series with A+E Global Media Japan as part of their existing deal, bringing together Japanese and Singaporean ...",
+   "link": "https://www.c21media.net/news/mediacorp-lines-up-factual-coproduction-with-ae-global-media-five-regional-scripted-projects/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-03T16:31:08+00:00"
+  },
+  {
+   "key": "mediacorplinesupfactualcoprowithaeglobalmediafiveregionalscriptedproje",
+   "title": "Mediacorp lines up factual copro with A+E Global Media, five regional scripted projects",
    "summary": "Singapore's national broadcaster Mediacorp is coproducing a new six-part unscripted travel series with A+E Global Media Japan as part of their existing deal, bringing together Japanese and Singaporean ...",
    "link": "https://www.c21media.net/news/mediacorp-lines-up-factual-coproduction-with-ae-global-media-five-regional-scripted-projects/",
    "outlet": "C21Media",
@@ -22059,681 +22419,6 @@
    "outlet": "C21Media",
    "feed_region": "uk",
    "published": "2026-11-25T08:27:49+00:00"
-  },
-  {
-   "key": "natgeohbomaxsevenoneamongbuyersforboatrockercontent",
-   "title": "Nat Geo, HBO Max, Seven.One among buyers for Boat Rocker content",
-   "summary": "National Geographic in the US and Germany's Seven.One are among a raft of buyers for shows from Canada's Boat Rocker, which has sold over 500 hours of content following Mipcom in October. On the unscri...",
-   "link": "https://www.c21media.net/news/nat-geo-hbo-max-seven-one-among-buyers-for-boat-rocker-content/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-11-25T08:24:05+00:00"
-  },
-  {
-   "key": "researchnordicstreamingrevenuessurpasstraditionaltv",
-   "title": "Research: Nordic streaming revenues surpass traditional TV",
-   "summary": "Streaming revenues are expected to surpass traditional commercial TV revenues in the Nordics for the first time in 2026. According to Mediavision’s latest Nordic TV & Streaming analysis, streaming revenues are estimated to grow by 14 per cent to €4 billion in 2026, while traditional TV revenues remain largely...",
-   "link": "https://www.advanced-television.com/2026/11/25/forecast-nordic-streaming-revenues-surpass-traditional-tv/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T08:23:08+00:00"
-  },
-  {
-   "key": "kimmeljokestheturkeystrumppardonedwerehisowncabinetandfamilymembers",
-   "title": "Kimmel Jokes the Turkeys Trump Pardoned Were His Own Cabinet and Family Members",
-   "summary": "The late night host lampoons several political pairings The post Kimmel Jokes the Turkeys Trump Pardoned Were His Own Cabinet and Family Members appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/trump-pardons-turkeys-jimmy-kimmel-monologue/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T06:21:00+00:00"
-  },
-  {
-   "key": "juryfindshuaweistoleustechlaunderedmoneyandbrokesanctions",
-   "title": "Jury finds Huawei stole US tech, laundered money, and broke sanctions",
-   "summary": "Criminal masterminds claimed to work for ‘Weihua’ or to have source code from ‘oscic’ instead of Cisco",
-   "link": "https://www.theregister.com/legal/2026/11/25/jury-finds-huawei-stole-us-tech-laundered-money-and-broke-sanctions/5312024",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-11-25T06:16:02+00:00"
-  },
-  {
-   "key": "soaringglp1useischangingthethanksgivingtable",
-   "title": "Soaring GLP-1 Use Is Changing the Thanksgiving Table",
-   "summary": "Users of weight loss drugs such as Ozempic, Wegovy, and Mounjaro have increased drastically over the last two years, changing the grocery landscape and the Thanksgiving table.",
-   "link": "https://www.adweek.com/commerce/soaring-glp-1-use-is-changing-the-thanksgiving-table/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-11-25T06:00:00+00:00"
-  },
-  {
-   "key": "hersheyreviewinasugarysweetbiopicfinnwittrockplaysthecandymanwhoturned",
-   "title": "‘Hershey’ Review: In a Sugary Sweet Biopic, Finn Wittrock Plays the Candy Man Who Turned Chocolate Into an American Empire",
-   "summary": "At \"Hershey,\" you feel like you’re 10 years old again, which is both a virtue and not. The film is a paint-by-numbers storybook biopic for the chocolate-loving child in us all – or, maybe, for an audience the movie treats as if it needed its hand held.",
-   "link": "https://variety.com/2026/film/reviews/hershey-review-finn-wittrock-1236957567/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:52:53+00:00"
-  },
-  {
-   "key": "ethankleinapologizesforaffaircallsh3podcastendingentirelymyfault",
-   "title": "Ethan Klein Apologizes for Affair, Calls ‘H3 Podcast’ Ending ‘Entirely My Fault’",
-   "summary": "The embattled podcast host teases a return but says he is \"not ready\" at this time The post Ethan Klein Apologizes for Affair, Calls ‘H3 Podcast’ Ending ‘Entirely My Fault’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/ethan-klein-affair-apology-teases-h3-podcast-return/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:36:32+00:00"
-  },
-  {
-   "key": "amandaseyfriedrevealsyoucanseeeverythingscriptrequiredfivefactorauthen",
-   "title": "Amanda Seyfried Reveals ‘You Can See Everything’ Script Required ‘Five-Factor Authentication App’ to Access",
-   "summary": "The cat’s out of the bag. Amanda Seyfried not only appears in Nathan Fielder and Lance Oppenheim’s Elizabeth Holmes documentary “You Can See Everything,” but her winning turn as Holmes (and herself) may make history as the first doc performance to win an acting Oscar (and perhaps the first to win an Oscar and an […]",
-   "link": "https://variety.com/2026/tv/news/amanda-seyfried-you-can-see-everything-script-elizabeth-holmes-nathan-fielder-1236957716/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:35:39+00:00"
-  },
-  {
-   "key": "6brandsgoingbigatthe2026macysthanksgivingdayparadeplanterslevisandmore",
-   "title": "6 Brands Going Big at the 2026 Macy’s Thanksgiving Day Parade: Planters, Levi’s and More",
-   "summary": "Mr. Peanut returns, while Fuzzyeti makes his debut at the event's 100th edition.",
-   "link": "https://www.adweek.com/brand-marketing/6-brands-going-big-at-the-2026-macys-thanksgiving-day-parade-planters-levis-and-more/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:20:17+00:00"
-  },
-  {
-   "key": "thiscouldmesswiththanksgivingsaysvmwareasitdropsthirdcriticalpatchbund",
-   "title": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
-   "summary": "Four more critical vulns, including another unauthorized access flaw in vCenter",
-   "link": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-11-25T05:15:08+00:00"
-  },
-  {
-   "key": "digidayresearchaframebrandsritualandotherbrandsprioritizenewcustomerac",
-   "title": "Digiday+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season",
-   "summary": "As Black Friday Cyber Monday rapidly approaches, brands are most focused on acquiring new customers this holiday season.",
-   "link": "https://digiday.com/marketing/digiday-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:01:00+00:00"
-  },
-  {
-   "key": "theclippingeconomyischangingasplatformscrackdownandcreatorsseekcontrol",
-   "title": "The clipping economy is changing as platforms crack down and creators seek control",
-   "summary": "The creator economy is shifting its stance on clipping as platforms crackdown; what does clipping look like in the future?",
-   "link": "https://digiday.com/media/the-clipping-economy-is-changing-as-platforms-crack-down-and-creators-seek-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:01:00+00:00"
-  },
-  {
-   "key": "ingraphicdetailhowshoppersareadoptingaiforproductresearchaheadofblackf",
-   "title": "In Graphic Detail: How shoppers are adopting AI for product research ahead of Black Friday",
-   "summary": "Product discovery habits are changing, leaving marketers unsure how to pivot ahead of the biggest sales period of the year.",
-   "link": "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:01:00+00:00"
-  },
-  {
-   "key": "bankinggetsahelpinghandinmediamodelingfromspendsight",
-   "title": "Banking gets a helping hand in media modeling from SpendSight",
-   "summary": "FutureSight's new tool can help banks of all sizes get a side-by-side idea of how their media mix stacks up against the competition.",
-   "link": "https://digiday.com/media-buying/banking-gets-a-helping-hand-in-media-modeling-from-spendsight/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-11-25T05:01:00+00:00"
-  },
-  {
-   "key": "anewworkshopteachesyouhowtobecomeamarketingengineer",
-   "title": "A new workshop teaches you how to become a ‘marketing engineer’",
-   "summary": "The Marketing Society has partnered In The Loop to launch workshops aimed at helping UK marketers automate their workflows.",
-   "link": "https://uk.themedialeader.com/a-new-workshop-teaches-you-how-to-become-a-marketing-engineer/",
-   "outlet": "The Media Leader",
-   "feed_region": "uk",
-   "published": "2026-11-25T05:00:00+00:00"
-  },
-  {
-   "key": "gleestarsayscorymonteithtributeshouldnothavebeenfilmedsosoonafterhisde",
-   "title": "‘Glee’ Star Says Cory Monteith Tribute Should Not Have Been Filmed So Soon After His Death",
-   "summary": "\"We were grieving both privately and publicly,\" notes Jenna Ushkowitz of her late co-star, who died of a drug overdose in 2013 The post ‘Glee’ Star Says Cory Monteith Tribute Should Not Have Been Filmed So Soon After His Death appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/tv-shows/cory-monteith-death-glee-tribute-jenna-ushkowitz-response/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T04:39:42+00:00"
-  },
-  {
-   "key": "fcclookstoruleagainstforeignsatellites",
-   "title": "FCC looks to rule against foreign satellites",
-   "summary": "The US Federal Communications Commission (FCC) will vote in December on proposals that would restrict foreign satellite operators in the same way their home countries restrict US providers. The FCC’s ‘Notice of Proposed Rulemaking’ proposal was issued on November 23rd. It says the move is to “ensure reciprocity and...",
-   "link": "https://www.advanced-television.com/2026/11/25/fcc-looks-to-rule-against-foreign-satellites/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T04:33:31+00:00"
-  },
-  {
-   "key": "topgearreturningtobbcwithgordonramsayhosting",
-   "title": "Top Gear returning to BBC with Gordon Ramsay hosting",
-   "summary": "The BBC has announced that TV chef and car-fanatic Gordon Ramsay will be the new host of its flagship motoring show Top Gear. Produced by BBC Studios, the new series will see Ramsay at the helm with an all-new lineup of co-presenters (who will be revealed at a later date) through epic motoring adventures. Filming […]",
-   "link": "https://www.advanced-television.com/2026/11/25/gordon-ramsay-named-new-top-gear-host/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T04:29:54+00:00"
-  },
-  {
-   "key": "pbsamericalaunchesfastserviceonfreeviewuk",
-   "title": "PBS America launches FAST Service on Freeview UK",
-   "summary": "Global Distribution Services (GDS), in partnership with UK broadcast technology provider Synapse TV, has announced the launch of a new FAST service for PBS America on Freeview, introducing targeted advertising capabilities to the channel’s UK audience. Under the new arrangement, PBS America will deliver its...",
-   "link": "https://www.advanced-television.com/2026/11/25/pbs-america-launches-fast-service-on-freeview-uk/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T04:27:05+00:00"
-  },
-  {
-   "key": "vodafoneastspacemobilereadyeuropeansatellitecoverage",
-   "title": "Vodafone, AST SpaceMobile ready European satellite coverage",
-   "summary": "Vodafone and satellite operator AST SpaceMobile have switched on a satellite gateway at the Málaga Satellite Centre in Spain. Vodafone calls it Europe’s first Earth-space station for R&D on combined terrestrial and LEO networks. Key points of the move are: • ASY’s BlueBird satellites connected to Vodafone’s...",
-   "link": "https://www.advanced-television.com/2026/11/25/vodafone-ast-spacemobile-ready-european-satellite-coverage/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T04:12:24+00:00"
-  },
-  {
-   "key": "dancingwiththestarsall35winners",
-   "title": "‘Dancing With the Stars’: All 35 Winners",
-   "summary": "A Tony winner, several Olympians, Super Bowl champions, Bachelorettes and the Irwin siblings are just a few of the stars who have won the coveted mirrorball trophy throughout the show’s 20-year history.",
-   "link": "https://www.hollywoodreporter.com/lists/dancing-with-the-stars-winners-list/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T04:09:24+00:00"
-  },
-  {
-   "key": "dwtsfinalewhowonseason35",
-   "title": "‘DWTS’ Finale: Who Won Season 35?",
-   "summary": "Finalists Amber Glenn, Maura Higgins, Connor Wood, Ezra Frech and Tatyana Ali competed in a tough three rounds for the Len Goodman Mirrorball Trophy The post ‘DWTS’ Finale: Who Won Season 35? appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/tv-shows/dancing-with-the-stars-finale-season-35-winner/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:59:11+00:00"
-  },
-  {
-   "key": "sessastratvbringsdvbitosatelliteviewersinspain",
-   "title": "SES’s Astra TV brings DVB-I to satellite viewers in Spain",
-   "summary": "A new entry in the Deployments section of the DVB-I website shows further progress for DVB-I in the market. With the launch earlier this year of a DVB-I-enabled set-top box, SES’s Astra TV satellite platform in Spain has joined the services that use the specification to discover and manage service lists. The SES...",
-   "link": "https://www.advanced-television.com/2026/11/25/sess-astra-tv-brings-dvb-i-to-satellite-viewers-in-spain/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T03:55:44+00:00"
-  },
-  {
-   "key": "gleestarjennaushkowitzsaysshowscorymonteithtributewasnttherightthingto",
-   "title": "‘Glee’ Star Jenna Ushkowitz Says Show’s Cory Monteith Tribute ‘Wasn’t the Right Thing’ to Do: ‘It Was Too Soon… We Were Grieving’",
-   "summary": "Jenna Ushkowitz, who starred as Tina Cohen-Chang for the entirety of “Glee,” is reflecting on how the Fox series addressed the real-life death of her fellow cast member Cory Monteith, and why she now feels it “wasn’t the right thing” to do at the time. Monteith played Finn Hudson, the show’s leading man and...",
-   "link": "https://variety.com/2026/tv/news/glee-jenna-ushkowitz-cory-monteith-tribute-1236957675/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:32:05+00:00"
-  },
-  {
-   "key": "dancingwiththestarsthenextprorenewedforsecondseason",
-   "title": "‘Dancing With the Stars: The Next Pro’ Renewed for Second Season",
-   "summary": "Season two will set out to find the next male professional dancer who will join the season 36 cast of 'DWTS.'",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/dancing-with-the-stars-next-pro-renewed-season-2-male-dancers-1236762752/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:29:24+00:00"
-  },
-  {
-   "key": "analysiscelebritiestakeoverbritainschristmasads",
-   "title": "Analysis: Celebrities take over Britain’s Christmas ads",
-   "summary": "Britain’s Christmas adverts are becoming increasingly star-studded, with 56 per cent featuring celebrities this year, almost double the 30 per cent recorded in 2024, according to analysis from XR (Extreme Reach). The findings are based on more than 200 UK Christmas adverts analysed between 2024 and November 2026....",
-   "link": "https://www.advanced-television.com/2026/11/25/analysis-celebrity-christmas-ads-xr/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T03:22:02+00:00"
-  },
-  {
-   "key": "fuboplansnowincludefreedisneyhuluespnunlimitedandfoxone",
-   "title": "Fubo Plans Now Include Free Disney+, Hulu, ESPN Unlimited and Fox One",
-   "summary": "As of November 2026, Fubo subscribers can use their login credentials to access all four services — over $75 in monthly value — for $0 additional.",
-   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/fubo-free-access-to-disney-plus-hulu-espn-unlimited-fox-one-1236762695/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:20:14+00:00"
-  },
-  {
-   "key": "nutanixceoannouncesgradualdepartureintenttocompletesetofstoragelinks",
-   "title": "Nutanix CEO announces gradual departure, intent to complete set of storage links",
-   "summary": "Rajiv Ramaswami will stay in the chair until new hire lands, then stick around as advisor",
-   "link": "https://www.theregister.com/virtualization/2026/11/25/nutanix-ceo-announces-gradual-departure-intent-to-complete-set-of-storage-links/5312010",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-11-25T03:13:13+00:00"
-  },
-  {
-   "key": "dwtsfinalewhatjanravniksaidthatgotbleepedout",
-   "title": "‘DWTS’ Finale: What Jan Ravnik Said That Got Bleeped Out",
-   "summary": "The professional dancer let an expletive slip following his partner Tatyana Ali's freestyle routine The post ‘DWTS’ Finale: What Jan Ravnik Said That Got Bleeped Out appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/dancing-with-the-stars-finale-jan-ravnik-bleeped-out/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:02:38+00:00"
-  },
-  {
-   "key": "indonesiafrancefilmlabunveilssixprojectsasparisreadiesfirstsoutheastas",
-   "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-   "summary": "Six Indonesian projects, each from a director-producer pairing working on a debut or sophomore feature, have been chosen for the 2026 Indonesia-France Film Lab X MTN Lab, which runs Nov. 25-30 in Yogyakarta as part of JAFF Market. Now in its third edition, the lab is run by the French Embassy and the Institut...",
-   "link": "https://variety.com/2026/film/markets-festivals/indonesia-france-film-lab-projects-paris-forum-1236957588/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T03:00:00+00:00"
-  },
-  {
-   "key": "huaweifoundguiltyofstealingustradesecretsbutacquittedofracketeering",
-   "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-   "summary": "The verdict follows a months-long trial in New York.",
-   "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-11-25T02:59:27+00:00"
-  },
-  {
-   "key": "goldenglobespredictions170filmsand475actorsviefornominationsasvotingge",
-   "title": "Golden Globes Predictions: 170 Films and 475 Actors Vie for Nominations as Voting Gets Underway. Who Will Make the Cut?",
-   "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current...",
-   "link": "https://variety.com/lists/2027-golden-globes-predictions/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T02:35:00+00:00"
-  },
-  {
-   "key": "nvidiaisalsotryingtofixthebugcausingexcessivessdwriting",
-   "title": "Nvidia Is Also Trying to Fix the Bug Causing Excessive SSD Writing",
-   "summary": "Nvidia has issued software updates, but it’s unclear if the problem is completely fixed.",
-   "link": "https://www.cnet.com/tech/computing/nvidia-ssd-writing/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-11-25T02:22:22+00:00"
-  },
-  {
-   "key": "radiodaysnorthamericareturnstodeparturefestivalinmay",
-   "title": "Radiodays North America returns to Departure Festival in May",
-   "summary": "Radiodays North America will return as part of Departure Festival + Conference, May 3-9. The festival, produced by Loft Entertainment and Oak View Group (OVG), which acquired Canadian Music Week […]",
-   "link": "https://broadcastdialogue.com/radiodays-north-america-returns-to-departure-festival-in-may/",
-   "outlet": "Broadcast Dialogue",
-   "feed_region": "americas",
-   "published": "2026-11-25T02:00:33+00:00"
-  },
-  {
-   "key": "oscarsvisualeffectstop20revealeddisneyleadswithfourtitlesastheodysseyr",
-   "title": "Oscars Visual Effects Top 20 Revealed: Disney Leads With Four Titles as ‘The Odyssey,’ ‘Ramayana,’ ‘Dune: Part Three’ and ‘Wildwood’ Make the Cut (EXCLUSIVE)",
-   "summary": "The Oscar race for visual effects is down to 20, and the road to the 99th Academy Awards runs through Ithaca, Motunui and a galaxy far, far away. The Academy’s Visual Effects Branch notified the artisans behind the 20 films advancing to the next round ahead of the Thanksgiving holiday. Through multiple sources,...",
-   "link": "https://variety.com/2026/film/awards/oscars-visual-effects-top-20-shortlist-disney-dune-odyssey-1236957450/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:57:22+00:00"
-  },
-  {
-   "key": "dancingwiththestarsfinalistconnorwoodhasalreadywonifeelreallygood",
-   "title": "‘Dancing With the Stars’ Finalist Connor Wood Has Already Won: “I Feel Really Good”",
-   "summary": "The 31-year-old comedian has made it to the finale of the dance competition series show, even though he never quite expected it: \"I really can't put my finger on why this clicked for me, but I leaned in a lot.\"",
-   "link": "https://www.hollywoodreporter.com/tv/tv-features/connor-wood-dancing-with-the-stars-finale-interview-1236762661/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:55:19+00:00"
-  },
-  {
-   "key": "patrickstewartsprofessorxistheconscienceofavengersdoomsdayinfarewellpe",
-   "title": "Patrick Stewart’s Professor X Is the ‘Conscience’ of ‘Avengers: Doomsday’ in Farewell Performance",
-   "summary": "\"We’re looking now at how we can put something together that honors and respects our friend,\" Marvel's Kevin Feige says of the late \"X-Men\" star The post Patrick Stewart’s Professor X Is the ‘Conscience’ of ‘Avengers: Doomsday’ in Farewell Performance appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/patrick-stewart-professor-x-conscience-of-avengers-doomsday/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:48:33+00:00"
-  },
-  {
-   "key": "cultclassichundredsofbeaversreturnstotheaterswithposterparodyingthedev",
-   "title": "Cult Classic ‘Hundreds of Beavers’ Returns to Theaters With Poster Parodying ‘The Devils’",
-   "summary": "Mike Cheslik's slapstick film is coming back to 85 cities for its third annual Christmas re-release The post Cult Classic ‘Hundreds of Beavers’ Returns to Theaters With Poster Parodying ‘The Devils’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/hundreds-of-beavers-christmas-re-release/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:37:32+00:00"
-  },
-  {
-   "key": "phillippicardiexitsplayboyafter8monthsaschiefbrandofficerandeditorinch",
-   "title": "Phillip Picardi Exits Playboy After 8 Months as Chief Brand Officer and Editor-in-Chief",
-   "summary": "The veteran editor, who also co-founded Them, was appointed to both roles in March 2026 The post Phillip Picardi Exits Playboy After 8 Months as Chief Brand Officer and Editor-in-Chief appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/media-platforms/journalism/phillip-picardi-exits-playboy-chief-content-officer-editor-in-chief/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:26:04+00:00"
-  },
-  {
-   "key": "dellandhpebothsaytheyvebecomedifferentcompanies",
-   "title": "Dell and HPE both say they’ve become ‘different companies’",
-   "summary": "Still slinging hardware – now with added AI and attendant risks or opportunities",
-   "link": "https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-11-25T01:17:30+00:00"
-  },
-  {
-   "key": "hungergamessunriseonthereapingtodominatethanksgivingboxofficeasfockeri",
-   "title": "‘Hunger Games: Sunrise on the Reaping’ to Dominate Thanksgiving Box Office as ‘Focker In-Law,’ ‘Hexed’ Join Fray",
-   "summary": "'Hershey' and 'The Further Mis-Adventures of Cliff Booth' also head to the big screen for the five-day holiday weekend.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-on-the-reaping-thanksgiving-box-office-1236762317/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:13:00+00:00"
-  },
-  {
-   "key": "dancingwiththestarscrownsseason35winnerafteremotionalrecordbreakingfin",
-   "title": "‘Dancing With the Stars’ Crowns Season 35 Winner After Emotional Record-Breaking Finale",
-   "summary": "SPOILER ALERT: This article contains major spoilers for the Nov. 24 finale of “Dancing With the Stars.” Season 35 of “Dancing With the Stars” is officially coming to an end. On Tuesday, Nov. 24, the five remaining celebrities — Tatyana Ali, Ezra Frech, Amber Glenn, Maura Higgins and Connor Wood — compete one last...",
-   "link": "https://variety.com/2026/tv/news/dancing-with-the-stars-winner-season-35-ezra-frech-1236957201/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T01:05:46+00:00"
-  },
-  {
-   "key": "trumpsrescueofnvidiashuangbringspoliticalrisks",
-   "title": "Trump's rescue of Nvidia's Huang brings political risks",
-   "summary": "The US president's intercession to reinstate CEO Jensen Huang has inextricably linked their fates.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T01:03:05+00:00"
-  },
-  {
-   "key": "therisingcostofputtingfoodonthetableinindia",
-   "title": "The rising cost of putting food on the table in India",
-   "summary": "India's food inflation is broadening, squeezing household budgets.",
-   "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T01:02:13+00:00"
-  },
-  {
-   "key": "usfinancialcrimesbureaudisclosescybersecurityincident",
-   "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
-   "summary": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any...",
-   "link": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-11-25T01:00:00+00:00"
-  },
-  {
-   "key": "changethisrokutvsettingtowatchmovieshowtheywerefilmed",
-   "title": "Change this Roku TV setting to watch movies how they were filmed",
-   "summary": "Your TV's refresh rate might be set to 60fps by default, but you can change that.",
-   "link": "https://www.engadget.com/2321254/change-roku-tv-setting-watch-movies-how-filmed/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-25T01:00:00+00:00"
-  },
-  {
-   "key": "dancingwiththestarsnameshistoricseason35winnerseeallthescoreswhowon",
-   "title": "‘Dancing With the Stars’ Names Historic Season 35 Winner: See All the Scores, Who Won",
-   "summary": "Tatyana Ali, Ezra Frech, Amber Glenn, Maura Higgins and Connor Wood competed for their chance to win the Len Goodman Mirrorball Trophy.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/dwts-season-35-finale-winner-week-11-recap-scores-freestyle-1236762506/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-11-25T00:58:00+00:00"
-  },
-  {
-   "key": "lgadsolutionsoffersdvverificationforhomescreeninventory",
-   "title": "LG Ad Solutions offers DV verification for Home Screen inventory",
-   "summary": "LG Ad Solutions has announced the availability of DoubleVerify (DV) verification for campaigns running on its Home Screen inventory, including independent fraud and invalid traffic (IVT) verification. Available globally, the new capability enables advertisers using DV to apply the same verification standards to...",
-   "link": "https://www.advanced-television.com/2026/11/25/lg-ad-solutions-offers-dv-verification-for-home-screen-inventory/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:55:33+00:00"
-  },
-  {
-   "key": "philiprosenbergoscarwinningproductiondesignerforallthatjazzdiesat91",
-   "title": "Philip Rosenberg, Oscar-Winning Production Designer for ‘All That Jazz,’ Dies at 91",
-   "summary": "Philip Rosenberg, a production designer and art director who was part of the team that won the art direction-set decoration Oscar for “All That Jazz,” died Oct. 28 in West Palm Beach, Florida. He was 91. His death was announced by his nephew, Alan Rosenberg. Rosenberg’s first film job was as design assistant on the […]",
-   "link": "https://variety.com/2026/film/news/philip-rosenberg-dead-all-that-jazz-1236957540/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T00:50:47+00:00"
-  },
-  {
-   "key": "tidaltorejectandremovemusicthatis100ai",
-   "title": "Tidal to Reject and Remove Music That Is 100% AI",
-   "summary": "The streaming app says it’s being flooded with AI-generated tracks.",
-   "link": "https://www.cnet.com/tech/services-and-software/tidal-banning-ai-music/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-11-25T00:40:50+00:00"
-  },
-  {
-   "key": "tidalwillrejectandremovemusicthatis100ai",
-   "title": "Tidal Will Reject and Remove Music That Is 100% AI",
-   "summary": "The streaming app says it’s being flooded with AI-generated tracks.",
-   "link": "https://www.cnet.com/tech/services-and-software/tidal-banning-ai-music-2/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-11-25T00:40:50+00:00"
-  },
-  {
-   "key": "uspreparingtounveilplanfornewtariffsonglobaltradingpartners",
-   "title": "US preparing to unveil plan for new tariffs on global trading partners",
-   "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-   "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:38:01+00:00"
-  },
-  {
-   "key": "whytinycarsaretakingoffacrosseurope",
-   "title": "Why tiny cars are taking off across Europe",
-   "summary": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:34:05+00:00"
-  },
-  {
-   "key": "whatwilltheenergycapchangesmeanformybills",
-   "title": "What will the energy cap changes mean for my bills?",
-   "summary": "Regulator Ofgem is raising the cap affecting the energy bills of millions of households.",
-   "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:33:25+00:00"
-  },
-  {
-   "key": "ionlyusethewashingmachineonasundayhowwerekeepingourenergybillsdown",
-   "title": "'I only use the washing machine on a Sunday' - how we're keeping our energy bills down",
-   "summary": "The BBC speaks to three people about steps they take to keep their energy bills under control.",
-   "link": "https://www.bbc.co.uk/news/articles/c820qnznkrn4o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:30:52+00:00"
-  },
-  {
-   "key": "thishelpfulapplewatchfeatureworksseamlesslywithapplecarplay",
-   "title": "This helpful Apple Watch feature works seamlessly with Apple CarPlay",
-   "summary": "Long drives call for every trick you can get. See how your Apple Watch and CarPlay team up to keep you on course and a little more alert behind the wheel.",
-   "link": "https://www.engadget.com/2321253/haptic-navigation-helpful-apple-watch-feature-works-seamlessly-carplay/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-25T00:30:00+00:00"
-  },
-  {
-   "key": "anunsecureddatabaseexposedabout2billionloginrecords",
-   "title": "An Unsecured Database Exposed About 2 Billion Login Records",
-   "summary": "The files included passwords and data that can keep you signed in. The number of people affected is unknown.",
-   "link": "https://www.cnet.com/tech/services-and-software/unsecured-database-exposes-2-billion-login-records/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-11-25T00:15:25+00:00"
-  },
-  {
-   "key": "yalessonnenfeldnvidiaisadetrimenttousindustrialmightnotachampion",
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-   "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is...",
-   "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-11-25T00:12:02+00:00"
-  },
-  {
-   "key": "shanegillisrespondsafterexgirlfrienddetailsrelationshipredflagssayscom",
-   "title": "Shane Gillis Responds After Ex-Girlfriend Details Relationship ‘Red Flags,’ Says Comedian Doesn’t Like Women",
-   "summary": "“Breakups are tough,” the “Tires” co-creator says The post Shane Gillis Responds After Ex-Girlfriend Details Relationship ‘Red Flags,’ Says Comedian Doesn’t Like Women appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/shane-gillis-responds-ex-girlfriend-relationship-essay/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-25T00:12:01+00:00"
-  },
-  {
-   "key": "trumpreportedlysayspardoningjensenhuangisanoption",
-   "title": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
-   "summary": "Huang faces ongoing questions about his relationship with Alice Huang, an executive with alleged ties to Chinese intelligence who previously worked for a company that has been accused of illegally diverting Nvidia chips to China.",
-   "link": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-11-25T00:10:27+00:00"
-  },
-  {
-   "key": "randynewmantoreceivesocietyofcomposerslyricistslifetimeachievementawar",
-   "title": "Randy Newman to Receive Society of Composers & Lyricists Lifetime Achievement Award — Film News in Brief",
-   "summary": "Randy Newman, the composer and songwriter behind Disney classics including “Toy Story,” “Cars” and “Monsters, Inc.,” will be honored by the Society of Composers & Lyricists with the Lifetime Achievement Award on Dec. 9 at the 37th Annual SCL Holiday Dinner in Los Angeles. Newman has received many honors over his...",
-   "link": "https://variety.com/2026/film/news/film-news-in-brief-nov-23-2026-1236955894/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-25T00:05:00+00:00"
-  },
-  {
-   "key": "householdsbracedforsoaringenergybillswithnewpricecaptobeannounced",
-   "title": "Households braced for soaring energy bills with new price cap to be announced",
-   "summary": "Domestic gas prices will rise significantly in January under regulator Ofgem's new price cap.",
-   "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-11-25T00:03:37+00:00"
-  },
-  {
-   "key": "youdonthavetolookatyourapplewatchtogetthetime",
-   "title": "You don't have to look at your Apple Watch to get the time",
-   "summary": "Your Apple Watch has a way to share the time that even supports Morse Code. See which of its three modes makes sense for your daily routine.",
-   "link": "https://www.engadget.com/2321251/apple-watch-tell-time-without-looking-haptic-feedback/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-25T00:00:00+00:00"
-  },
-  {
-   "key": "theverges2026giftguidefordads",
-   "title": "The Verge’s 2026 gift guide for dads",
-   "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
-   "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-11-24T23:59:29+00:00"
-  },
-  {
-   "key": "goldenglobesspidermanbrandnewdaygoescomedydune3skipsboxofficeachieveme",
-   "title": "Golden Globes: ‘Spider-Man: Brand New Day’ Goes Comedy, ‘Dune 3’ Skips Box Office Achievement Category and More (EXCLUSIVE)",
-   "summary": "The Golden Globes ballots are out, and some of the year’s biggest surprises are emerging from the official reminder lists sent to members. Variety has exclusively obtained the official motion picture eligibility list for the 84th Golden Globes, which lays out every film submitted across seven categories along with...",
-   "link": "https://variety.com/2026/film/awards/golden-globes-2027-spider-man-comedy-dune-box-office-1236957413/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-24T23:31:30+00:00"
-  },
-  {
-   "key": "thebatteryinyourfitbitedgeisreplaceablebutitsnotaseasyasyoudthink",
-   "title": "The battery in your Fitbit Edge is replaceable, but it's not as easy as you'd think",
-   "summary": "Google partnered with iFixit for a step-by-step guide to replacing the Fitbit Edge's battery.",
-   "link": "https://www.engadget.com/2321249/fitbit-edge-replaceable-battery-not-easy/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-24T23:30:00+00:00"
-  },
-  {
-   "key": "ameliadimoldenbergexplainshow2panicattacksinaweekconvincedhertoendchic",
-   "title": "Amelia Dimoldenberg Explains How 2 Panic Attacks in a Week Convinced Her to End ‘Chicken Shop Date’",
-   "summary": "\"It became clear I was in a relationship more all-consuming and self-defining than any I’d been in previously,\" the host writes The post Amelia Dimoldenberg Explains How 2 Panic Attacks in a Week Convinced Her to End ‘Chicken Shop Date’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/amelia-dimoldenberg-chicken-shop-date-ending-decision-panic-attacks/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-24T23:29:54+00:00"
-  },
-  {
-   "key": "patrickstewartwasstrugglingwithhishealthonlastdayoffilmingavengersdoom",
-   "title": "Patrick Stewart Was ‘Struggling With His Health’ on Last Day of Filming ‘Avengers: Doomsday’; Marvel Plans to Add Tribute to Movie",
-   "summary": "Marvel Studios president Kevin Feige and co-directors Anthony and Joe Russo are getting candid about filming “Avengers: Doomsday” with the late star Patrick Stewart, whose role became his final on-screen appearance after his death in October. “He stood up and he gave a speech to the crew,” Feige told Entertainment...",
-   "link": "https://variety.com/2026/film/news/patrick-stewart-avengers-doomsday-marvel-tribute-1236957522/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-24T23:27:20+00:00"
-  },
-  {
-   "key": "whytheusarmyisabouttoblowupnearly10000poundsofunstableexplosivesiniowa",
-   "title": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa",
-   "summary": "The US Army is moving ahead with plans to detonate the nation's stockpile of lead azide at an ammunition plant in Middletown, Iowa, at approximately 9:00AM CST on Wednesday. The Verge reached out to experts on what to expect, and will keep this post updated. What material is the Army planning to detonate? There are […]",
-   "link": "https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-11-24T23:25:46+00:00"
-  },
-  {
-   "key": "australiatopasssafetybillthatcouldresultinmassivefinesfortechplatforms",
-   "title": "Australia to pass safety bill that could result in massive fines for tech platforms",
-   "summary": "Australian lawmakers are close to passing the Digital Duty of Care Bill, an amendment to the country's Online Safety Act of 2021.",
-   "link": "https://www.engadget.com/2327499/australia-to-pass-safety-bill-that-could-result-in-massive-fines-for-tech-platforms/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-24T23:21:40+00:00"
-  },
-  {
-   "key": "broadwaystagehandsavoidstrikeafterreachingtentativeagreementwiththeate",
-   "title": "Broadway Stagehands Avoid Strike After Reaching Tentative Agreement With Theater Operators",
-   "summary": "Meanwhile, theatrical wardrobe workers remain without a contract The post Broadway Stagehands Avoid Strike After Reaching Tentative Agreement With Theater Operators appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/broadway-stagehands-avoid-strike-agreement-with-theater-operators/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-11-24T23:21:00+00:00"
-  },
-  {
-   "key": "ahumanandanaimodelapparentlysolvedtheriemannhypothesiswhatitmeansforfu",
-   "title": "A Human and an AI Model (Apparently) Solved the Riemann Hypothesis: What it Means for Future of Math",
-   "summary": "The AI-assisted proof is 250,000 pages long, and mathematicians are trying to understand what it says.",
-   "link": "https://www.cnet.com/tech/services-and-software/human-and-ai-solved-riemann-hypothesis/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-11-24T23:00:30+00:00"
-  },
-  {
-   "key": "improveyourstarlinkwifispeedwiththisappsetting",
-   "title": "Improve your Starlink Wi-Fi speed with this app setting",
-   "summary": "See how a single setting in the Starlink app can improve your home internet speed, and figure out whether switching it on makes sense for your setup.",
-   "link": "https://www.engadget.com/2321248/starlink-wifi-speed-split-network-app-setting/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-11-24T23:00:00+00:00"
-  },
-  {
-   "key": "halfofnasasagingmarsfleetknockedofflinebytechnicalissues",
-   "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-   "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
-   "link": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-11-24T22:50:11+00:00"
-  },
-  {
-   "key": "blackbearbuysthrillerseekerstarringobsessionscoopertomlinsonandoffcamp",
-   "title": "Black Bear Buys Thriller ‘Seeker,’ Starring ‘Obsession’s’ Cooper Tomlinson and ‘Off Campus’ Actor Mika Abdalla (EXCLUSIVE)",
-   "summary": "Black Bear has acquired “Seeker,” a thriller featuring “Obsession” actor Cooper Tomlinson, “Off Campus” breakout Mika Abdalla and “Happy Death Day” star Jessica Rothe. The company has North American and U.K. distribution rights to the movie, which was introduced to buyers at this year’s AFM. Directed by Adam Carter...",
-   "link": "https://variety.com/2026/film/news/black-bear-seeker-cooper-tomlinson-mika-abdalla-1236957478/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-11-24T22:46:09+00:00"
   }
  ]
 }
