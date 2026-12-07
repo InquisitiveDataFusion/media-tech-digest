@@ -1,0 +1,465 @@
+{
+  "schema": 1,
+  "iso": "2026-12-07",
+  "headline": "US Warns UK Over BBC Fees As Skydance Prepares Major Workforce Reductions",
+  "date_line": "Monday 07 December 2026 · covering Thu 03 Dec to Sun 06 Dec",
+  "footer_note": "Built from 30 cited articles across 13 outlets. Written by gemini-3.1-flash-lite, gemini-3.5-flash.",
+  "model": "gemini-3.1-flash-lite, gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-12-07T11:32:43+00:00",
+  "digest": {
+    "headline": "US Warns UK Over BBC Fees As Skydance Prepares Major Workforce Reductions",
+    "lead": "The US administration has warned the UK government against extending BBC licence fees to streaming platforms. Meanwhile, Skydance is preparing significant layoffs following its acquisition of Warner Bros as regulatory and legal challenges impact media sectors in both the United Kingdom and North America.",
+    "glance": [
+      {
+        "text": "The Trump administration warned that extending the BBC licence fee to streaming platforms could discriminate against US firms.",
+        "section": "regulation",
+        "refs": [
+          1,
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "ITV partnered with Index Exchange to power programmatic advertising sales across Roku and ITVX streaming inventory.",
+        "section": "tech",
+        "refs": [
+          3,
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The High Court upheld Ofcom's £100,000 fine against GB News for breaching impartiality rules.",
+        "section": "regulation",
+        "refs": [
+          5
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sky Sports renewed its broadcast agreement for rugby league's Super League until 2029 with fewer live matches.",
+        "section": "deals",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "ITV Studios digital label Zoo 55 launched a Vice subscription streaming channel on Amazon Prime Video UK.",
+        "section": "deals",
+        "refs": [
+          7,
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Radiocentre called for government action to protect commercial radio and maintain advertising restrictions on the BBC.",
+        "section": "radio",
+        "refs": [
+          9
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sky chief executive Dana Strong argued at ITV Palooza that an acquisition would supercharge the commercial broadcaster.",
+        "section": "deals",
+        "refs": [
+          10
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Skydance is preparing widespread job cuts to fund its landmark acquisition of Warner Bros.",
+        "section": "deals",
+        "refs": [
+          11
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "OpenAI and Anthropic jointly disclosed mathematical weaknesses discovered in internet cryptography systems.",
+        "section": "tech",
+        "refs": [
+          12,
+          13,
+          14
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Senator Thom Tillis blocked Donald Trump's FCC nominee Danielle Thumann Severs over partisan balance concerns.",
+        "section": "regulation",
+        "refs": [
+          15,
+          16
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Paramount faces a class action lawsuit following a data breach involving 99,000 current and former staff.",
+        "section": "regulation",
+        "refs": [
+          17,
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Apple is exploring a dedicated App Store section for third-party AI agent integrations.",
+        "section": "tech",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The CRTC ruled that Rogers did not grant itself undue preference regarding advertising.",
+        "section": "regulation",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The Trump administration warned the UK government over plans to extend the BBC licence fee to streaming platforms. US officials argued charging viewers of services like Netflix, Disney+ and Prime Video could discriminate against American firms [5, 17]. Union Bectu separately warned defunding the BBC would cripple the UK creative sector [28].",
+          "GB News lost its High Court challenge against media regulator Ofcom [5]. The court upheld a £100,000 fine imposed on the news channel for violating impartiality rules [5]. GB News is currently considering a further appeal against the judgment [5]."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "ITV selected Index Exchange as its supply-side partner to drive programmatic advertising sales [2, 3]. The arrangement powers ad inventory across ITVX alongside ITV's proprietary Planet V platform [3]. ITV also agreed a partnership with streaming TV platform Roku to sell UK ad space [4].",
+          "Sky Sports renewed its broadcasting deal with rugby league's Super League until 2029 [6]. However, the broadcaster will show fewer regular-season matches under the revised rights arrangement [6]. Separately, Sky chief executive Dana Strong claimed an acquisition would supercharge ITV [10]."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "Industry body Radiocentre urged the UK government to introduce safeguards for broadcast and online radio services [9]. The group called for continued restrictions on commercial advertising across BBC services [9]. Radiocentre stressed that policy action is vital to secure the radio sector's future [9].",
+          "Audio network talkSPORT launched talkSPORT FC to integrate sports content creators into its digital output [29]. Football creator Rory Jennings fronts the new creator initiative [29]. Four Bauer radio stations also broadcast live from Birmingham for a Cash for Kids Christmas campaign [30]."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Skydance Corp. is preparing significant job cuts following its acquisition of Warner Bros. The reductions are intended to help cover the costs of the deal. Local CBS stations are already seeing veteran staff depart as buyouts take effect.",
+          "In Canadian production news, Crave has started production on a drama series from David Shore titled I'm Not Here to Hurt You, starring Freddie Highmore. Meanwhile, CBC/Radio-Canada has acquired new titles from Banijay Rights and ITV Studios."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "Senator Thom Tillis has placed a hold on Danielle Thumann Severs, Donald Trump's nominee for the FCC. Tillis cited concerns that the administration failed to pair her with a Democratic commissioner to maintain traditional partisan balance.",
+          "Broadcasters face changes from the FCC, including fee increases driven by inflation for all AM and FM filings in 2027. Separately, the FCC has updated its audible crawl rules, requiring secondary audio streams for visual emergency info.",
+          "Paramount faces a proposed class-action lawsuit from a former CBS News IT manager over a data breach. The stolen records allegedly contain sensitive private data for approximately 99,000 employees."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "OpenAI and Anthropic released a joint statement confirming they separately discovered mathematical weaknesses in standard internet cryptography. Both companies stated the vulnerabilities were reported directly to the US government and do not pose an immediate threat.",
+          "Apple is reportedly planning to expand its AI capabilities by creating a dedicated App Store section for third-party AI agent extensions. The move comes as the company works to transform Siri into an agentic AI chatbot.",
+          "Microsoft is facing a lawsuit from local families in New Jersey over a data center. Residents allege that round-the-clock operational noise and high-pitched squealing from the facility are disturbing nearby households."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Dan Adamson, promoted to Chief Executive Officer, Twofour",
+        "refs": [
+          21
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Tom Adeyoola, departing Non-Executive Director, Channel 4",
+        "refs": [
+          22,
+          23
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sebastian James, departing Non-Executive Director, Channel 4",
+        "refs": [
+          22,
+          23
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Debbie Wosskow, departing Non-Executive Director, Channel 4",
+        "refs": [
+          22,
+          23
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Rosalyn Durant, Executive role blending ESPN and Disney brands, ESPN",
+        "refs": [
+          24
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Former Walmart CEO, Board Member, The Walt Disney Company",
+        "refs": [
+          25
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "Early 2027",
+        "text": "Terms end for Channel 4 non-executive directors Tom Adeyoola, Sebastian James, Debbie Wosskow and Alex Burford",
+        "refs": [
+          22,
+          23
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "17 Dec 2026",
+        "text": "FCC votes on replacing the old local broadcast regulatory framework with case-by-case reviews",
+        "refs": [
+          26
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "Q1 2027",
+        "text": "Insomniac Television begins syndication talks with NBC stations nationwide for its Las Vegas late-night show",
+        "refs": [
+          27
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "US warns against extending BBC licence fee to Netflix viewers",
+      "link": "https://www.broadbandtvnews.com/2026/12/04/us-warns-against-extending-bbc-licence-fee-to-netflix-viewers/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Trump administration questions UK licence fee plans",
+      "link": "https://www.advanced-television.com/2026/12/04/trump-administration-questions-uk-licence-fee-plans/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "ITV agrees ad deals with Index Exchange, Roku",
+      "link": "https://www.advanced-television.com/2026/12/07/itv-agrees-ad-deals-with-index-exchange-roku/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "ITV Opens Up Programmatic Sales with Index Exchange Partnership",
+      "link": "https://videoweek.com/2026/12/07/itv-opens-up-programmatic-sales-with-index-exchange-partnership/",
+      "outlet": "VideoWeek",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "GB News loses court challenge over Ofcom fine",
+      "link": "https://radiotoday.co.uk/2026/12/gb-news-loses-court-challenge-over-ofcom-fine/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Sky cuts Super League coverage in new three-year rights deal",
+      "link": "https://www.broadbandtvnews.com/2026/12/03/sky-cuts-super-league-coverage-in-new-three-year-rights-deal/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "Zoo 55 launches Vice SVoD channel on Prime Video in UK",
+      "link": "https://www.c21media.net/news/zoo-55-launches-vice-svod-channel-on-prime-video-in-uk/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "Zoo 55 launches Vice SVoD service on Prime Video UK",
+      "link": "https://www.advanced-television.com/2026/12/03/zoo-55-launches-vice-svod-service-on-prime-video-uk/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "Radiocentre calls for action to secure radio’s future",
+      "link": "https://radiotoday.co.uk/2026/12/radiocentre-calls-for-action-to-secure-radios-future/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 10,
+      "title": "Sky CEO crashes ITV Palooza to argue acquisition will ‘supercharge’ ITV",
+      "link": "https://uk.themedialeader.com/sky-ceo-crashes-itv-palooza-to-argue-acquisition-will-supercharge-itv/",
+      "outlet": "The Media Leader",
+      "region": "uk"
+    },
+    {
+      "ref": 11,
+      "title": "Skydance Prepares For Massive Layoffs After Warner Bros. Merger",
+      "link": "https://tvnewscheck.com/business/article/skydance-prepares-for-massive-layoffs-after-warner-bros-merger/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 12,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "outlet": "TechCrunch",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+      "link": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "outlet": "Engadget",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "Tillis Puts Hold On Trump’s FCC Nominee Over Partisan Concerns",
+      "link": "https://tvnewscheck.com/regulation/article/tillis-puts-hold-on-trumps-fcc-nominee-over-partisan-concerns/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "Controversial GOP FCC Nomination Hits New Senate Snag",
+      "link": "https://radioink.com/2026/12/03/tillis-hold-fcc-nominee-thumann-severs/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Paramount Sued by Ex-CBS News Manager Over Alleged Breach of Personal Data on 99,000 Employees",
+      "link": "https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Paramount Hit With Class Action Over Employee Data Breach",
+      "link": "https://tvnewscheck.com/business/article/paramount-hit-with-class-action-over-employee-data-breach/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Rogers did not give itself undue preference on advertising, CRTC says",
+      "link": "https://cartt.ca/rogers-did-not-give-itself-undue-preference-on-advertising-crtc-says/",
+      "outlet": "Cartt.ca",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Dan Adamson moves up to CEO at ITV Studios’ Twofour after Brindley’s exit",
+      "link": "https://www.c21media.net/news/dan-adamson-moves-up-to-ceo-at-itv-studios-twofour-after-brindleys-exit/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 22,
+      "title": "Three non-executive directors to leave Channel 4 in early 2027",
+      "link": "https://www.c21media.net/news/three-non-executive-directors-to-leave-channel-4-in-early-2027/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 23,
+      "title": "Channel 4 ending terms with 4 non-executive directors",
+      "link": "https://www.advanced-television.com/2026/12/07/channel-4-ending-terms-with-4-non-executive-directors/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 24,
+      "title": "New ESPN Executive Role To Blend ESPN & Disney Brands",
+      "link": "https://tvnewscheck.com/business/article/new-espn-executive-role-to-blend-espn-disney-brands/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 25,
+      "title": "Disney Adds Former Walmart CEO As Board Member",
+      "link": "https://tvnewscheck.com/people/article/disney-adds-former-walmart-ceo-as-board-member/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 26,
+      "title": "What The Dec. 17 FCC Vote Means For Local Broadcasters And What To Ask For Next",
+      "link": "https://tvnewscheck.com/business/article/what-the-dec-17-fcc-vote-means-for-local-broadcasters-and-what-to-ask-for-next/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 27,
+      "title": "Popular Las Vegas Late Night Show To Begin Syndication Talks With NBC Stations Across The U.S.",
+      "link": "https://tvnewscheck.com/programming/article/popular-las-vegas-late-night-show-to-begin-syndication-talks-with-nbc-stations-across-the-u-s/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 28,
+      "title": "UK creative industries must not be collateral damage in BBC funding fight, warns Bectu",
+      "link": "https://www.c21media.net/news/uk-creative-industries-must-not-be-collateral-damage-in-bbc-funding-fight-warns-bectu/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 29,
+      "title": "talkSPORT FC creator network goes live",
+      "link": "https://www.advanced-television.com/2026/12/03/talksport-fc-creator-network-goes-live/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 30,
+      "title": "Four Bauer radio brands unite with Christmas Drive Thru",
+      "link": "https://radiotoday.co.uk/2026/12/four-bauer-radio-brands-unite-with-christmas-drive-thru/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    }
+  ]
+}
