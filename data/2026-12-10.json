@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "iso": "2026-12-10",
+  "headline": "Nielsen restructures into four separate units to split audience measurement",
+  "date_line": "Thursday 10 December 2026 · covering Mon 07 Dec to Wed 09 Dec",
+  "footer_note": "Built from 35 cited articles across 14 outlets. Written by gemini-3.5-flash.",
+  "model": "gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-12-10T15:23:19+00:00",
+  "digest": {
+    "headline": "Nielsen restructures into four separate units to split audience measurement",
+    "lead": "",
+    "glance": [
+      {
+        "text": "ITV chose Index Exchange and Roku to expand programmatic ad sales across ITVX and Roku UK devices.",
+        "section": "deals",
+        "refs": [
+          1,
+          2,
+          3
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "BBC iPlayer is narrowing the gap with Netflix in YouGov UK streaming service rankings.",
+        "section": "audience",
+        "refs": [
+          4,
+          5
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Indian streaming platform Zee5 launched on Sky UK in its first European pay-TV distribution partnership.",
+        "section": "deals",
+        "refs": [
+          6,
+          7
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Ad-supported streaming subscriptions surpassed ad-free tiers in Great Britain as total subscriptions reached 60.8 million.",
+        "section": "audience",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The High Court upheld Ofcom's 100,000 pound fine against GB News for impartiality breaches.",
+        "section": "regulation",
+        "refs": [
+          9
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Disney+ partnered with the BFI to archive British original series starting with drama Rivals.",
+        "section": "tech",
+        "refs": [
+          10,
+          11,
+          12
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "BBC factual YouTube channel deepwatch released its first slate of original films for young audiences.",
+        "section": "tech",
+        "refs": [
+          13,
+          14,
+          15
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Nielsen has restructured into four distinct business units to separate audience measurement from its analytics and ad tools.",
+        "section": "audience",
+        "refs": [
+          16,
+          17,
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "OpenAI, Nvidia, Microsoft and Notion have partnered to adopt Interoperable Context standards for AI agents.",
+        "section": "tech",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The US Supreme Court unanimously ruled against Paramount regarding the scope of historic video privacy legislation.",
+        "section": "regulation",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Bell Media signed a multi-year deal with ITV Studios for first-run rights to future Love Island USA editions.",
+        "section": "deals",
+        "refs": [
+          21
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The CRTC approved English-language community FM radio licences for Golden, British Columbia, and Parry Sound, Ontario.",
+        "section": "radio",
+        "refs": [
+          22,
+          23
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "AMC Global Media will manage ad sales for 27 US FAST channels operated by Lionsgate.",
+        "section": "deals",
+        "refs": [
+          24
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Microsoft presented a five-step framework advocating for a temporary slowdown in AI development to focus on safety.",
+        "section": "tech",
+        "refs": [
+          25
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "deals",
+        "paragraphs": [
+          "ITV has selected Index Exchange as its supply-side platform partner to manage programmatic sales on ITVX and Roku devices in the UK. The agreement enables buyers to target inventory across both streaming environments alongside ITV's proprietary Planet V platform.",
+          "Zee Entertainment has launched its Zee5 streaming app on Sky UK. The service is available directly on Sky Glass, Sky Stream and Sky Q, marking Zee5's first pay-TV platform deal in Europe."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "Debate surrounding the future of the BBC licence fee has intensified. BBC Director-General Matt Brittin warned that the broadcaster faces severe decline without funding reform, while union Bectu warned that defunding proposals would damage the wider UK creative sector.",
+          "Separately, the High Court dismissed a legal challenge by GB News against Ofcom. The court upheld a 100,000 pound penalty issued after a programme featuring former Prime Minister Rishi Sunak violated impartiality rules."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "ITVX reported more than four billion streams in 2026, representing a 21 per cent year-on-year increase. The platform has now accumulated nearly 14 billion streams since launching four years ago.",
+          "Ad-supported streaming plans have overtaken ad-free options in Great Britain as total market subscriptions hit a record 60.8 million. YouGov data indicates that 57 per cent of British adults currently pay for a video streaming subscription, with BBC iPlayer closing the gap on Netflix."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "The BBC has released the initial slate of platform-first factual films for deepwatch, its YouTube channel aimed at viewers aged 16 to 24. The titles were produced by independent companies based across Scotland, Wales, Northern Ireland and England.",
+          "The Walt Disney Company UK and the British Film Institute announced a partnership to archive British Disney+ original productions. Eight episodes of drama series Rivals are the first to enter the BFI National Archive."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "Nielsen is restructuring its business into four separate operating units. The reorganisation splits its core audience measurement service from analytics, Gracenote and ad tools. The measurement division will operate under a new chief executive following the company's deal with DoubleVerify.",
+          "PBS expanded its existing measurement partnership with Nielsen through a new multi-year agreement. The contract includes national and local television measurement as well as streaming platform and content ratings. Separately, Skydance is expected to lead total television viewing share for October in Nielsen distributor rankings, ahead of YouTube and Disney."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Major technology companies are collaborating to establish standards for artificial intelligence agents. Nvidia, Microsoft, OpenAI and Notion are adopting Interoperable Context standards. The framework allows agents to share skills, plugins and context across different corporate platforms.",
+          "Infrastructure challenges continue to impact AI expansion projects. Construction of an Anthropic data centre built by Nscale has been put on hold amidst cost controls at Nvidia. Meanwhile, the Data Center Coalition established six voluntary standards for member facilities across the United States."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The US Supreme Court ruled unanimously against Paramount in a privacy dispute. The court determined that a 1980s video privacy law applies to digital newsletter subscribers. The decision clarifies the legal reach of legacy media privacy statutes in modern digital contexts.",
+          "In Canada, the CRTC launched a consultation regarding the suspension of the Enhanced 911 decommissioning deadline. Separately, a coalition of conservative groups urged the Federal Communications Commission to ease rules to accelerate the transition to ATSC 3.0 broadcast standards."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Media companies continue to forge new licensing and advertising distribution agreements. Bell Media secured exclusive Canadian rights to future editions of Love Island USA from ITV Studios. Additionally, Sphere Abacus sold more than 240 hours of Crave titles into Asian markets.",
+          "AMC Global Media reached an agreement to handle advertising sales across 27 US FAST channels owned by Lionsgate. In digital distribution, Microsoft added support for Grand Theft Auto VI on Samsung smart TVs via Xbox Cloud Gaming without requiring console hardware."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "Broadcasters in North America face updated regulatory guidelines and fee adjustments. The FCC announced fee increases for AM and FM applications for 2027 due to inflation adjustments. Renewal applications and call sign changes will see the highest fee jumps.",
+          "The CRTC granted approval for two new community radio licences in Canada. Golden Cooperative Radio received a licence for Golden, British Columbia, alongside a new station licence for Parry Sound, Ontario. In the US, Boston station WMEX settled a transfer of control violation with federal regulators."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Pippa Scaife, promoted from Digital Director to Sales Director at Sky Media",
+        "refs": [
+          26
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Tom Adeyoola, Sebastian James, Debbie Wosskow and Alex Burford, Non-Executive Directors departing Channel 4 in early 2027",
+        "refs": [
+          27,
+          28
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Claire Carter, appointed presenter of BBC Radio London breakfast show starting February 2027",
+        "refs": [
+          29
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Adam Ware, appointed EVP of Programming & Content Strategy, Sinclair",
+        "refs": [
+          30
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Parul Agrawal, exited as EVP and Head of Drama Development, Warner Bros. Television",
+        "refs": [
+          31
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "John Nodar, retired as Meteorologist, Nexstar Gulf Coast",
+        "refs": [
+          32
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "Boxing Day 2026",
+        "text": "Twenty guest presenters take over BBC Radio 1 shows following Greg James's live Christmas Day breakfast special",
+        "refs": [
+          33
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "Early 2027",
+        "text": "Four non-executive directors conclude their fixed three-year terms at Channel 4",
+        "refs": [
+          27,
+          28
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "February 2027",
+        "text": "Claire Carter takes over as host of the BBC Radio London breakfast show",
+        "refs": [
+          29
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "17 Dec 2026",
+        "text": "Amy Poehler's Dig pilot airs on NBC broadcast network following Rudolph the Red-Nosed Reindeer",
+        "refs": [
+          34
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "12 Dec 2026",
+        "text": "Sinclair AMP Sports and NHTSA host impaired-driving event at American Dream Mall",
+        "refs": [
+          35
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "ITV expands programmatic advertising with Roku and Index Exchange",
+      "link": "https://www.broadbandtvnews.com/2026/12/07/itv-expands-programmatic-advertising-with-roku-and-index-exchange/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "ITV agrees ad deals with Index Exchange, Roku",
+      "link": "https://www.advanced-television.com/2026/12/07/itv-agrees-ad-deals-with-index-exchange-roku/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "ITV Opens Up Programmatic Sales with Index Exchange Partnership",
+      "link": "https://videoweek.com/2026/12/07/itv-opens-up-programmatic-sales-with-index-exchange-partnership/",
+      "outlet": "VideoWeek",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "BBC iPlayer closes gap on Netflix in UK streaming rankings",
+      "link": "https://www.broadbandtvnews.com/2026/12/08/bbc-iplayer-closes-gap-on-netflix-in-uk-streaming-rankings/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Survey: iPlayer gains ground on Netflix in UK streaming rankings",
+      "link": "https://www.advanced-television.com/2026/12/08/survey-iplayer-gains-ground-on-netflix-in-uk-streaming-rankings/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Zee 5 launches on Sky UK",
+      "link": "https://www.advanced-television.com/2026/12/10/zee-5-launches-on-sky-uk/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "Zee5 launches on Sky in first European pay-TV platform deal",
+      "link": "https://www.broadbandtvnews.com/2026/12/10/zee5-launches-on-sky-in-first-european-pay-tv-platform-deal/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "Ad-supported streaming overtakes ad-free as UK subscriptions reach record 60.8m",
+      "link": "https://www.broadbandtvnews.com/2026/12/10/ad-supported-streaming-overtakes-ad-free-as-uk-subscriptions-reach-record-60-8m/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "High Court upholds Ofcom’s £100,000 fine against GB News",
+      "link": "https://www.broadbandtvnews.com/2026/12/07/high-court-upholds-ofcoms-100000-fine-against-gb-news/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 10,
+      "title": "Rivals becomes first Disney+ UK series preserved in BFI National Archive",
+      "link": "https://www.tvbeurope.com/media-management/rivals-becomes-first-disney-uk-series-preserved-in-bfi-national-archive",
+      "outlet": "TVBEurope",
+      "region": "uk"
+    },
+    {
+      "ref": 11,
+      "title": "BFI, Disney+ announce archive collaboration",
+      "link": "https://www.advanced-television.com/2026/12/08/bfi-disney-announce-archive-collaboration/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 12,
+      "title": "Disney+ UK originals to enter BFI National Archive",
+      "link": "https://www.broadbandtvnews.com/2026/12/10/disney-uk-originals-to-enter-bfi-national-archive/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 13,
+      "title": "BBC deepwatch rolls out first slate of YouTube films",
+      "link": "https://www.advanced-television.com/2026/12/09/bbc-deepwatch-rollsout-first-slate-of-youtube-films/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 14,
+      "title": "BBC unveils first slate for ad-free factual YouTube channel deepwatch",
+      "link": "https://www.c21media.net/news/bbc-unveils-first-slate-for-ad-free-factual-youtube-channel-deepwatch/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 15,
+      "title": "BBC deepwatch launches first original YouTube commissions",
+      "link": "https://www.broadbandtvnews.com/2026/12/09/bbc-deepwatch-launches-first-original-youtube-commissions/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 16,
+      "title": "Nielsen Splits Into Four, Putting Ratings Under New CEO",
+      "link": "https://radioink.com/2026/12/07/nielsen-co-restructuring-amilcar-perez-ceo-dv-radio-ratings/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Nielsen Restructures Into Four Businesses After DoubleVerify Deal",
+      "link": "https://tvnewscheck.com/business/article/nielsen-restructures-into-four-businesses-after-doubleverify-deal/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Nielsen Splits Into Four Units, Separating TV Data From Other Businesses",
+      "link": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/",
+      "outlet": "Adweek",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Supreme Court Unanimously Rules Against Paramount In Dispute Over Scope Of 1980s Video Privacy Law",
+      "link": "https://tvnewscheck.com/regulation/article/supreme-court-unanimously-rules-against-paramount-in-dispute-over-scope-of-1980s-video-privacy-law/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Bell Media inks multi-year Love Island deal with ITV Studios",
+      "link": "https://playbackonline.ca/2026/12/09/bell-media-inks-multi-year-love-island-deal-with-itv-studios/",
+      "outlet": "Playback",
+      "region": "americas"
+    },
+    {
+      "ref": 22,
+      "title": "CRTC approves community FM station licences in Golden, Parry Sound",
+      "link": "https://cartt.ca/crtc-approves-community-fm-station-licences-in-golden-parry-sound/",
+      "outlet": "Cartt.ca",
+      "region": "americas"
+    },
+    {
+      "ref": 23,
+      "title": "CRTC approves new community FM stations in Golden, Parry Sound",
+      "link": "https://broadcastdialogue.com/crtc-approves-new-community-fm-stations-in-golden-parry-sound/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 24,
+      "title": "AMC Global Media Will Manage Ad Sales for Lionsgate U.S. FAST Channels",
+      "link": "https://variety.com/2026/tv/news/amc-global-media-lionsgate-fast-channels-advertising-sales-1236970971/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 25,
+      "title": "Microsoft Calls For AI Slowdown, Unveils Safety Framework",
+      "link": "https://tvnewscheck.com/ai/article/microsoft-calls-for-ai-slowdown-unveils-safety-framework/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 26,
+      "title": "Sky Media makes 2 senior appointments",
+      "link": "https://www.advanced-television.com/2026/12/10/sky-media-makes-2-senior-appointments/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 27,
+      "title": "Three non-executive directors to leave Channel 4 in early 2027",
+      "link": "https://www.c21media.net/news/three-non-executive-directors-to-leave-channel-4-in-early-2027/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 28,
+      "title": "Channel 4 ending terms with 4 non-executive directors",
+      "link": "https://www.advanced-television.com/2026/12/07/channel-4-ending-terms-with-4-non-executive-directors/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 29,
+      "title": "Claire Carter to host BBC Radio London breakfast",
+      "link": "https://radiotoday.co.uk/2026/12/claire-carter-to-host-bbc-radio-london-breakfast/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 30,
+      "title": "Sinclair Names Adam Ware EVP Of Programming & Content Strategy",
+      "link": "https://tvnewscheck.com/business/article/sinclair-names-adam-ware-evp-of-programming-content-strategy/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 31,
+      "title": "Parul Agrawal Exits As WB TV Head Of Drama Ahead Of Merger With Paramount TV Studios",
+      "link": "https://tvnewscheck.com/programming/article/parul-agrawal-exits-as-warner-bros-tv-head-of-drama-ahead-of-merger-with-paramount-tv-studios/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 32,
+      "title": "Meteorologist John Nodar Signing Off After 41 Years At Nexstar’s Gulf Coast Station",
+      "link": "https://tvnewscheck.com/journalism/article/meteorologist-john-nodar-signing-off-after-41-years-at-nexstars-gulf-coast-station/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 33,
+      "title": "Radio 1 names twenty presenters for Christmas takeover",
+      "link": "https://radiotoday.co.uk/2026/12/radio-1-names-twenty-presenters-christmas-takeover-2026/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 34,
+      "title": "Amy Poehler’s ‘Dig’ Pilot To Get Special Airing On NBC",
+      "link": "https://tvnewscheck.com/programming/article/dig-pilot-to-get-special-airing-on-nbc/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 35,
+      "title": "Sinclair, NHTSA Plan Holiday Impaired Driving Event Before Army-Navy Game",
+      "link": "https://tvnewscheck.com/promotion/article/sinclair-nhtsa-plan-holiday-impaired-driving-event-before-army-navy-game/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    }
+  ]
+}

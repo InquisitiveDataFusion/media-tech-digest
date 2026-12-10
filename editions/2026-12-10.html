@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-mode="standard" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nielsen restructures into four separate units to split audience measurement &mdash; Media &amp; Tech Digest</title>
+<meta name="description" content="An independent, AI-summarised digest of UK media and broadcast industry news.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Digest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#12181D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Big+Shoulders:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+
+  /* ============================================================
+     TOKENS
+     Cool grey-green paper rather than warm cream. One warm accent
+     (the tally light), one deep teal for structure and tags.
+     ============================================================ */
+  :root {
+    --paper:      #ECEFE8;
+    --card:       #F7F8F3;
+    --ink:        #12181D;
+    --ink-soft:   #4B5560;
+    --rule:       #D7DCD2;
+    --signal:     #C4581F;
+    --signal-bg:  #F6E3D3;
+    --wire:       #1F6B63;
+    --wire-bg:    #DCEAE7;
+    --slate:      #5B6472;
+    --slate-bg:   #E4E6E1;
+    --overlay:    rgba(18, 24, 29, 0.45);
+
+    --font-display: 'Big Shoulders', 'Arial Narrow', sans-serif;
+    --font-body:    'Public Sans', -apple-system, sans-serif;
+    --font-mono:    'IBM Plex Mono', monospace;
+
+    --size-body: 16.5px;
+    --leading-body: 1.6;
+    --tracking-body: 0em;
+    --spacing-word: normal;
+  }
+
+  html[data-theme="dark"] {
+    --paper:     #10151A;
+    --card:      #171D23;
+    --ink:       #E9EDE7;
+    --ink-soft:  #A7B0A9;
+    --rule:      #2A3239;
+    --signal:    #E8925A;
+    --signal-bg: #3A2418;
+    --wire:      #5FB3A8;
+    --wire-bg:   #16302C;
+    --slate:     #9BA5AD;
+    --slate-bg:  #232A30;
+    --overlay:   rgba(0, 0, 0, 0.6);
+  }
+
+  /* Easy read: swaps the body face for Atkinson Hyperlegible, which was
+     designed for low-vision and dyslexic readers, and opens up line
+     height, letter spacing and word spacing. Layout and colour are
+     untouched, only the type changes. */
+  html[data-mode="easy"] {
+    --font-body: 'Atkinson Hyperlegible', -apple-system, sans-serif;
+    --size-body: 18.5px;
+    --leading-body: 1.85;
+    --tracking-body: 0.013em;
+    --spacing-word: 0.09em;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: var(--leading-body);
+    letter-spacing: var(--tracking-body);
+    word-spacing: var(--spacing-word);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; border-radius: 4px; }
+
+  /* ---------------- masthead ---------------- */
+  .masthead {
+    position: sticky; top: 0; z-index: 40;
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 22px;
+    background: var(--card);
+    border-bottom: 1px solid var(--rule);
+  }
+  .tally {
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--signal);
+    box-shadow: 0 0 0 3px var(--signal-bg);
+    flex-shrink: 0;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .tally.live { animation: pulse 2.4s ease-in-out infinite; }
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 3px var(--signal-bg); }
+    50%      { box-shadow: 0 0 0 6px var(--signal-bg); }
+  }
+  .mast-title { display: flex; flex-direction: column; min-width: 0; }
+  .mast-name {
+    font-family: var(--font-display);
+    font-weight: 800; font-size: 24px; line-height: 1.05;
+    text-transform: uppercase; letter-spacing: 0.012em;
+  }
+  .mast-sub {
+    font-size: 12px; color: var(--ink-soft); margin-top: 3px; line-height: 1.45;
+  }
+  .mast-spacer { flex: 1; }
+  .sub-short { display: none; }
+  /* The masthead doubles as a link back to the latest edition, which is
+     the usual convention, and costs no space in an already tight bar. */
+  a.mast-title { text-decoration: none; color: inherit; }
+  a.mast-title:hover .mast-name { color: var(--wire); }
+  @media (max-width: 560px) {
+    .sub-long { display: none; }
+    .sub-short { display: inline; }
+  }
+
+  .controls { display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
+  .pill { display: flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+  .pill button {
+    font-family: var(--font-body); font-weight: 700; font-size: 14px;
+    border: 0; background: var(--paper); color: var(--ink-soft);
+    padding: 0 13px; height: 36px; cursor: pointer; line-height: 1;
+  }
+  .pill button.active { background: var(--wire); color: var(--card); }
+  .icon-btn {
+    border: 1px solid var(--rule); background: var(--paper); color: var(--ink-soft);
+    border-radius: 999px; width: 36px; height: 36px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; padding: 0;
+  }
+  .icon-btn svg { width: 17px; height: 17px; }
+  html[data-theme="light"] .icon-moon { display: none; }
+  html[data-theme="dark"]  .icon-sun  { display: none; }
+
+  .burger {
+    display: none;
+    border: 1px solid var(--rule); background: var(--paper); color: var(--ink);
+    border-radius: 10px; width: 38px; height: 38px; cursor: pointer;
+    align-items: center; justify-content: center; padding: 0; flex-shrink: 0;
+  }
+  .burger svg { width: 19px; height: 19px; }
+
+  /* ---------------- layout ---------------- */
+  .layout { display: flex; max-width: 1180px; margin: 0 auto; }
+  .sidebar {
+    width: 232px; flex-shrink: 0;
+    padding: 26px 18px 40px 22px;
+    border-right: 1px solid var(--rule);
+  }
+  .sidebar-eyebrow {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
+    margin-bottom: 16px;
+  }
+  .drawer-close { display: none; }
+  .month-label {
+    font-family: var(--font-mono); font-size: 11px; color: var(--ink-soft);
+    letter-spacing: 0.06em; text-transform: uppercase;
+    margin: 22px 0 8px 0;
+  }
+  .month-label.first { margin-top: 0; }
+  .epg-item { display: block; text-decoration: none; padding: 9px 10px; border-radius: 8px; margin-bottom: 3px; }
+  .epg-item:hover { background: var(--paper); }
+  .epg-item.current { background: var(--signal-bg); }
+  .epg-date {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+    color: var(--ink); display: flex; align-items: center; gap: 7px;
+  }
+  .epg-date::before {
+    content: ""; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--rule); flex-shrink: 0;
+  }
+  .epg-item.current .epg-date::before { background: var(--signal); }
+  .epg-teaser { font-size: 12.5px; color: var(--ink-soft); margin-top: 3px; line-height: 1.4; padding-left: 13px; }
+
+  .scrim {
+    display: none; position: fixed; inset: 0; background: var(--overlay); z-index: 45;
+  }
+  .scrim.open { display: block; }
+
+  main { flex: 1; min-width: 0; padding: 30px 40px 60px 40px; }
+
+  .edition-head { margin-bottom: 26px; }
+  .status-row {
+    display: flex; align-items: center; gap: 8px; margin-bottom: 10px;
+    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em;
+    text-transform: uppercase; color: var(--signal); font-weight: 600;
+  }
+  h1.headline {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: 38px; line-height: 1.08; letter-spacing: 0.002em;
+    margin: 0 0 10px 0; text-transform: uppercase;
+  }
+  .date-line { color: var(--ink-soft); font-size: 14px; }
+  .lead { font-size: 1.18em; line-height: 1.6; font-weight: 600; margin: 20px 0 0 0; }
+
+  hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 30px 0; }
+
+  section.block { margin-bottom: 34px; }
+  .block-title {
+    font-family: var(--font-display); font-weight: 700; font-size: 20px;
+    text-transform: uppercase; letter-spacing: 0.01em;
+    display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
+  }
+  .block-title::before { content: ""; width: 16px; height: 3px; background: var(--wire); display: inline-block; }
+
+  /* A bulletin running order is genuinely sequential, so numbering
+     here carries real information rather than decorating the list. */
+  .rundown-item { display: flex; gap: 14px; margin-bottom: 16px; align-items: baseline; }
+  .rundown-num { font-family: var(--font-mono); font-size: 13px; color: var(--ink-soft); flex-shrink: 0; width: 22px; }
+
+  .tag {
+    display: inline-block; font-family: var(--font-mono); font-size: 10.5px;
+    font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 3px 8px; border-radius: 5px; margin-right: 8px; vertical-align: 1px;
+  }
+  .tag.wire   { color: var(--wire);   background: var(--wire-bg); }
+  .tag.signal { color: var(--signal); background: var(--signal-bg); }
+  .tag.slate  { color: var(--slate);  background: var(--slate-bg); }
+
+  p { margin: 0 0 16px 0; }
+  p:last-child { margin-bottom: 0; }
+
+  .people-list { list-style: none; padding: 0; margin: 0; }
+  .people-list li { padding: 10px 0; border-top: 1px solid var(--rule); }
+  .people-list li.first { border-top: 0; }
+
+  .coming-up-list { list-style: none; padding: 0; margin: 0; }
+  .coming-up-list li { display: flex; gap: 12px; padding: 8px 0; align-items: baseline; }
+  .coming-up-date {
+    font-family: var(--font-mono); font-size: 12.5px; color: var(--wire);
+    font-weight: 600; flex-shrink: 0; width: 92px;
+  }
+
+  .sources { font-size: 13.5px; color: var(--ink-soft); }
+  .sources ol { padding-left: 20px; margin: 0; }
+  .sources li { margin-bottom: 10px; word-break: break-word; }
+  .sources a { text-decoration: underline; text-underline-offset: 3px; }
+  .source-outlet { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-soft); }
+
+  .sample-note {
+    background: var(--slate-bg); color: var(--ink-soft);
+    font-family: var(--font-mono); font-size: 11.5px;
+    padding: 10px 14px; border-radius: 8px; margin-bottom: 26px; letter-spacing: 0.02em;
+  }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    background: var(--card);
+    color: var(--ink-soft);
+    font-size: 12.5px;
+    line-height: 1.7;
+    margin-top: 28px;
+  }
+  .footer-inner {
+    max-width: 1180px; margin: 0 auto;
+    padding: 26px 40px 44px 40px;
+    display: flex; gap: 48px; align-items: flex-start;
+  }
+  .footer-col { flex: 1 1 0; min-width: 0; }
+  .footer-col strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------------- narrow screens ---------------- */
+  @media (max-width: 860px) {
+    .burger { display: flex; }
+    .mast-name { font-size: 15.5px; line-height: 1.03; }
+    .mast-sub { font-size: 11px; margin-top: 2px; }
+    .masthead { padding: 9px 14px; gap: 10px; }
+    .controls { gap: 7px; }
+    .pill button { padding: 0 11px; height: 34px; font-size: 13.5px; }
+    .icon-btn { width: 34px; height: 34px; }
+    .icon-btn svg { width: 16px; height: 16px; }
+    .burger { width: 36px; height: 36px; }
+
+    .sidebar {
+      position: fixed; top: 0; left: 0; bottom: 0; z-index: 50;
+      width: 280px; max-width: 84vw;
+      background: var(--card);
+      border-right: 1px solid var(--rule);
+      overflow-y: auto;
+      transform: translateX(-100%);
+      padding: 20px 18px 40px 20px;
+    }
+    .sidebar.open { transform: translateX(0); }
+    @media (prefers-reduced-motion: no-preference) {
+      .sidebar { transition: transform 0.24s ease; }
+    }
+    .drawer-close {
+      display: flex; align-items: center; justify-content: center;
+      position: absolute; top: 14px; right: 14px;
+      width: 34px; height: 34px; border-radius: 999px;
+      border: 1px solid var(--rule); background: var(--paper);
+      color: var(--ink-soft); cursor: pointer; padding: 0; font-size: 17px;
+    }
+    main { padding: 24px 20px 50px 20px; }
+    h1.headline { font-size: 27px; }
+    .footer-inner {
+      flex-direction: column; gap: 14px;
+      padding: 22px 20px 40px 20px;
+    }
+  }
+  /* Narrowest phones: shave the title and controls a little further so the
+     masthead stays compact rather than growing to three stacked lines. */
+  @media (max-width: 380px) {
+    .mast-name { font-size: 14px; }
+    .mast-sub { font-size: 10.5px; }
+    .masthead { padding: 8px 12px; gap: 8px; }
+    .pill button { padding: 0 9px; font-size: 13px; }
+  }
+
+
+  /* Citations rendered as a group after a statement */
+  .cites a {
+    color: var(--ink-soft); text-decoration: none; font-weight: 600;
+    font-size: 0.85em;
+  }
+  .cites a:hover { text-decoration: underline; }
+  /* Sidebar is populated from manifest.json at load time */
+  .sidebar-status { font-size: 12.5px; color: var(--ink-soft); padding: 4px 10px; }
+  .sources li a { color: var(--ink); }
+  .coming-up-list li span:last-child { flex: 1; }
+
+  /* Regional grouping, used when both UK and Americas have content */
+  .region-head {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--card); background: var(--wire);
+    padding: 9px 26px; margin: 34px 0 4px 0;
+  }
+  .region-head:first-of-type { margin-top: 20px; }
+  .tag.region {
+    color: var(--ink-soft); background: transparent;
+    border: 1px solid var(--rule); margin-right: 6px;
+  }
+  @media (max-width: 860px) {
+    .region-head { padding: 9px 20px; }
+  }
+
+</style>
+</head>
+<body data-root="../" data-current="2026-12-10">
+
+<div class="masthead">
+  <button class="burger" aria-label="Previous editions" aria-expanded="false" aria-controls="editions" onclick="toggleNav()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </svg>
+  </button>
+
+  <span class="tally " aria-hidden="true"></span>
+
+  <a class="mast-title" href="../">
+    <span class="mast-name">Media &amp; Tech Digest</span>
+    <span class="mast-sub"><span class="sub-long">UK and Americas · Summarised with AI</span><span class="sub-short">Summarised with AI</span></span>
+  </a>
+
+  <div class="mast-spacer"></div>
+
+  <div class="controls">
+    <a class="icon-btn" href="../" title="Latest edition" aria-label="Go to the latest edition"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.75 20v-5.5h4.5V20"/></svg></a>
+    <div class="pill" role="group" aria-label="Reading mode">
+      <button id="modeStandard" class="active" onclick="setMode('standard')"
+              title="Standard reading" aria-label="Standard reading">A&#8722;</button>
+      <button id="modeEasy" onclick="setMode('easy')"
+              title="Easy read: larger text, more spacing, dyslexia-friendly typeface"
+              aria-label="Easy read: larger text, more spacing, dyslexia-friendly typeface">A&#43;</button>
+    </div>
+    <button class="icon-btn" onclick="toggleTheme()" aria-label="Switch between light and dark">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" onclick="closeNav()"></div>
+
+<div class="layout">
+
+  <aside class="sidebar" id="editions">
+    <button class="drawer-close" onclick="closeNav()" aria-label="Close previous editions">&#10005;</button>
+    <div class="sidebar-eyebrow">Previous editions</div>
+    <div id="editionList">
+      <div class="sidebar-status">Loading&hellip;</div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="edition-head">
+      <div class="status-row"><span aria-hidden="true">&#9679;</span> Archived edition</div>
+      <h1 class="headline">Nielsen restructures into four separate units to split audience measurement</h1>
+      <div class="date-line">Thursday 10 December 2026 · covering Mon 07 Dec to Wed 09 Dec</div>
+      <p class="lead"></p>
+    </div>
+
+    <hr class="rule">
+
+    <section class="block">
+      <div class="block-title">At a glance</div>
+      
+        <div class="rundown-item">
+          <span class="rundown-num">01</span>
+          <div><span class="tag region">UK</span><span class="tag wire">Deals</span>ITV chose Index Exchange and Roku to expand programmatic ad sales across ITVX and Roku UK devices. <span class="cites"><a href="#ref1">[1]</a><a href="#ref2">[2]</a><a href="#ref3">[3]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">02</span>
+          <div><span class="tag region">UK</span><span class="tag signal">Audience</span>BBC iPlayer is narrowing the gap with Netflix in YouGov UK streaming service rankings. <span class="cites"><a href="#ref4">[4]</a><a href="#ref5">[5]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">03</span>
+          <div><span class="tag region">UK</span><span class="tag wire">Deals</span>Indian streaming platform Zee5 launched on Sky UK in its first European pay-TV distribution partnership. <span class="cites"><a href="#ref6">[6]</a><a href="#ref7">[7]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">04</span>
+          <div><span class="tag region">UK</span><span class="tag signal">Audience</span>Ad-supported streaming subscriptions surpassed ad-free tiers in Great Britain as total subscriptions reached 60.8 million. <span class="cites"><a href="#ref8">[8]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">05</span>
+          <div><span class="tag region">UK</span><span class="tag wire">Regulation</span>The High Court upheld Ofcom&#x27;s 100,000 pound fine against GB News for impartiality breaches. <span class="cites"><a href="#ref9">[9]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">06</span>
+          <div><span class="tag region">UK</span><span class="tag slate">Tech</span>Disney+ partnered with the BFI to archive British original series starting with drama Rivals. <span class="cites"><a href="#ref10">[10]</a><a href="#ref11">[11]</a><a href="#ref12">[12]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">07</span>
+          <div><span class="tag region">UK</span><span class="tag slate">Tech</span>BBC factual YouTube channel deepwatch released its first slate of original films for young audiences. <span class="cites"><a href="#ref13">[13]</a><a href="#ref14">[14]</a><a href="#ref15">[15]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">08</span>
+          <div><span class="tag region">Americas</span><span class="tag signal">Audience</span>Nielsen has restructured into four distinct business units to separate audience measurement from its analytics and ad tools. <span class="cites"><a href="#ref16">[16]</a><a href="#ref17">[17]</a><a href="#ref18">[18]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">09</span>
+          <div><span class="tag region">Americas</span><span class="tag slate">Tech</span>OpenAI, Nvidia, Microsoft and Notion have partnered to adopt Interoperable Context standards for AI agents. <span class="cites"><a href="#ref19">[19]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">10</span>
+          <div><span class="tag region">Americas</span><span class="tag wire">Regulation</span>The US Supreme Court unanimously ruled against Paramount regarding the scope of historic video privacy legislation. <span class="cites"><a href="#ref20">[20]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">11</span>
+          <div><span class="tag region">Americas</span><span class="tag wire">Deals</span>Bell Media signed a multi-year deal with ITV Studios for first-run rights to future Love Island USA editions. <span class="cites"><a href="#ref21">[21]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">12</span>
+          <div><span class="tag region">Americas</span><span class="tag slate">Radio</span>The CRTC approved English-language community FM radio licences for Golden, British Columbia, and Parry Sound, Ontario. <span class="cites"><a href="#ref22">[22]</a><a href="#ref23">[23]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">13</span>
+          <div><span class="tag region">Americas</span><span class="tag wire">Deals</span>AMC Global Media will manage ad sales for 27 US FAST channels operated by Lionsgate. <span class="cites"><a href="#ref24">[24]</a></span></div>
+        </div>
+        <div class="rundown-item">
+          <span class="rundown-num">14</span>
+          <div><span class="tag region">Americas</span><span class="tag slate">Tech</span>Microsoft presented a five-step framework advocating for a temporary slowdown in AI development to focus on safety. <span class="cites"><a href="#ref25">[25]</a></span></div>
+        </div>
+    </section>
+
+    <div class="region-head">United Kingdom</div>
+    <section class="block">
+      <div class="block-title">Deals &amp; business</div>
+      <p>ITV has selected Index Exchange as its supply-side platform partner to manage programmatic sales on ITVX and Roku devices in the UK. The agreement enables buyers to target inventory across both streaming environments alongside ITV&#x27;s proprietary Planet V platform.</p><p>Zee Entertainment has launched its Zee5 streaming app on Sky UK. The service is available directly on Sky Glass, Sky Stream and Sky Q, marking Zee5&#x27;s first pay-TV platform deal in Europe.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Regulation &amp; policy</div>
+      <p>Debate surrounding the future of the BBC licence fee has intensified. BBC Director-General Matt Brittin warned that the broadcaster faces severe decline without funding reform, while union Bectu warned that defunding proposals would damage the wider UK creative sector.</p><p>Separately, the High Court dismissed a legal challenge by GB News against Ofcom. The court upheld a 100,000 pound penalty issued after a programme featuring former Prime Minister Rishi Sunak violated impartiality rules.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Audience &amp; ratings</div>
+      <p>ITVX reported more than four billion streams in 2026, representing a 21 per cent year-on-year increase. The platform has now accumulated nearly 14 billion streams since launching four years ago.</p><p>Ad-supported streaming plans have overtaken ad-free options in Great Britain as total market subscriptions hit a record 60.8 million. YouGov data indicates that 57 per cent of British adults currently pay for a video streaming subscription, with BBC iPlayer closing the gap on Netflix.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Technology &amp; AI</div>
+      <p>The BBC has released the initial slate of platform-first factual films for deepwatch, its YouTube channel aimed at viewers aged 16 to 24. The titles were produced by independent companies based across Scotland, Wales, Northern Ireland and England.</p><p>The Walt Disney Company UK and the British Film Institute announced a partnership to archive British Disney+ original productions. Eight episodes of drama series Rivals are the first to enter the BFI National Archive.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">People moves</div>
+      <ul class="people-list"><li class="first">Pippa Scaife, promoted from Digital Director to Sales Director at Sky Media <span class="cites"><a href="#ref26">[26]</a></span></li><li>Tom Adeyoola, Sebastian James, Debbie Wosskow and Alex Burford, Non-Executive Directors departing Channel 4 in early 2027 <span class="cites"><a href="#ref27">[27]</a><a href="#ref28">[28]</a></span></li><li>Claire Carter, appointed presenter of BBC Radio London breakfast show starting February 2027 <span class="cites"><a href="#ref29">[29]</a></span></li></ul>
+    </section>
+    <section class="block">
+      <div class="block-title">Coming up</div>
+      <ul class="coming-up-list"><li><span class="coming-up-date">Boxing Day 2026</span><span>Twenty guest presenters take over BBC Radio 1 shows following Greg James&#x27;s live Christmas Day breakfast special <span class="cites"><a href="#ref33">[33]</a></span></span></li><li><span class="coming-up-date">Early 2027</span><span>Four non-executive directors conclude their fixed three-year terms at Channel 4 <span class="cites"><a href="#ref27">[27]</a><a href="#ref28">[28]</a></span></span></li><li><span class="coming-up-date">February 2027</span><span>Claire Carter takes over as host of the BBC Radio London breakfast show <span class="cites"><a href="#ref29">[29]</a></span></span></li></ul>
+    </section>
+    <div class="region-head">United States &amp; Canada</div>
+    <section class="block">
+      <div class="block-title">Deals &amp; business</div>
+      <p>Media companies continue to forge new licensing and advertising distribution agreements. Bell Media secured exclusive Canadian rights to future editions of Love Island USA from ITV Studios. Additionally, Sphere Abacus sold more than 240 hours of Crave titles into Asian markets.</p><p>AMC Global Media reached an agreement to handle advertising sales across 27 US FAST channels owned by Lionsgate. In digital distribution, Microsoft added support for Grand Theft Auto VI on Samsung smart TVs via Xbox Cloud Gaming without requiring console hardware.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Regulation &amp; policy</div>
+      <p>The US Supreme Court ruled unanimously against Paramount in a privacy dispute. The court determined that a 1980s video privacy law applies to digital newsletter subscribers. The decision clarifies the legal reach of legacy media privacy statutes in modern digital contexts.</p><p>In Canada, the CRTC launched a consultation regarding the suspension of the Enhanced 911 decommissioning deadline. Separately, a coalition of conservative groups urged the Federal Communications Commission to ease rules to accelerate the transition to ATSC 3.0 broadcast standards.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Audience &amp; ratings</div>
+      <p>Nielsen is restructuring its business into four separate operating units. The reorganisation splits its core audience measurement service from analytics, Gracenote and ad tools. The measurement division will operate under a new chief executive following the company&#x27;s deal with DoubleVerify.</p><p>PBS expanded its existing measurement partnership with Nielsen through a new multi-year agreement. The contract includes national and local television measurement as well as streaming platform and content ratings. Separately, Skydance is expected to lead total television viewing share for October in Nielsen distributor rankings, ahead of YouTube and Disney.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Technology &amp; AI</div>
+      <p>Major technology companies are collaborating to establish standards for artificial intelligence agents. Nvidia, Microsoft, OpenAI and Notion are adopting Interoperable Context standards. The framework allows agents to share skills, plugins and context across different corporate platforms.</p><p>Infrastructure challenges continue to impact AI expansion projects. Construction of an Anthropic data centre built by Nscale has been put on hold amidst cost controls at Nvidia. Meanwhile, the Data Center Coalition established six voluntary standards for member facilities across the United States.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">Radio &amp; audio</div>
+      <p>Broadcasters in North America face updated regulatory guidelines and fee adjustments. The FCC announced fee increases for AM and FM applications for 2027 due to inflation adjustments. Renewal applications and call sign changes will see the highest fee jumps.</p><p>The CRTC granted approval for two new community radio licences in Canada. Golden Cooperative Radio received a licence for Golden, British Columbia, alongside a new station licence for Parry Sound, Ontario. In the US, Boston station WMEX settled a transfer of control violation with federal regulators.</p>
+    </section>
+    <section class="block">
+      <div class="block-title">People moves</div>
+      <ul class="people-list"><li class="first">Adam Ware, appointed EVP of Programming &amp; Content Strategy, Sinclair <span class="cites"><a href="#ref30">[30]</a></span></li><li>Parul Agrawal, exited as EVP and Head of Drama Development, Warner Bros. Television <span class="cites"><a href="#ref31">[31]</a></span></li><li>John Nodar, retired as Meteorologist, Nexstar Gulf Coast <span class="cites"><a href="#ref32">[32]</a></span></li></ul>
+    </section>
+    <section class="block">
+      <div class="block-title">Coming up</div>
+      <ul class="coming-up-list"><li><span class="coming-up-date">17 Dec 2026</span><span>Amy Poehler&#x27;s Dig pilot airs on NBC broadcast network following Rudolph the Red-Nosed Reindeer <span class="cites"><a href="#ref34">[34]</a></span></span></li><li><span class="coming-up-date">12 Dec 2026</span><span>Sinclair AMP Sports and NHTSA host impaired-driving event at American Dream Mall <span class="cites"><a href="#ref35">[35]</a></span></span></li></ul>
+    </section>
+    <hr class="rule">
+
+    <section class="block sources">
+      <div class="block-title">Sources</div>
+      <ol><li id="ref1"><a href="https://www.broadbandtvnews.com/2026/12/07/itv-expands-programmatic-advertising-with-roku-and-index-exchange/" rel="noopener">ITV expands programmatic advertising with Roku and Index Exchange</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref2"><a href="https://www.advanced-television.com/2026/12/07/itv-agrees-ad-deals-with-index-exchange-roku/" rel="noopener">ITV agrees ad deals with Index Exchange, Roku</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref3"><a href="https://videoweek.com/2026/12/07/itv-opens-up-programmatic-sales-with-index-exchange-partnership/" rel="noopener">ITV Opens Up Programmatic Sales with Index Exchange Partnership</a><br><span class="source-outlet">VideoWeek &middot; UK</span></li><li id="ref4"><a href="https://www.broadbandtvnews.com/2026/12/08/bbc-iplayer-closes-gap-on-netflix-in-uk-streaming-rankings/" rel="noopener">BBC iPlayer closes gap on Netflix in UK streaming rankings</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref5"><a href="https://www.advanced-television.com/2026/12/08/survey-iplayer-gains-ground-on-netflix-in-uk-streaming-rankings/" rel="noopener">Survey: iPlayer gains ground on Netflix in UK streaming rankings</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref6"><a href="https://www.advanced-television.com/2026/12/10/zee-5-launches-on-sky-uk/" rel="noopener">Zee 5 launches on Sky UK</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref7"><a href="https://www.broadbandtvnews.com/2026/12/10/zee5-launches-on-sky-in-first-european-pay-tv-platform-deal/" rel="noopener">Zee5 launches on Sky in first European pay-TV platform deal</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref8"><a href="https://www.broadbandtvnews.com/2026/12/10/ad-supported-streaming-overtakes-ad-free-as-uk-subscriptions-reach-record-60-8m/" rel="noopener">Ad-supported streaming overtakes ad-free as UK subscriptions reach record 60.8m</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref9"><a href="https://www.broadbandtvnews.com/2026/12/07/high-court-upholds-ofcoms-100000-fine-against-gb-news/" rel="noopener">High Court upholds Ofcom’s £100,000 fine against GB News</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref10"><a href="https://www.tvbeurope.com/media-management/rivals-becomes-first-disney-uk-series-preserved-in-bfi-national-archive" rel="noopener">Rivals becomes first Disney+ UK series preserved in BFI National Archive</a><br><span class="source-outlet">TVBEurope &middot; UK</span></li><li id="ref11"><a href="https://www.advanced-television.com/2026/12/08/bfi-disney-announce-archive-collaboration/" rel="noopener">BFI, Disney+ announce archive collaboration</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref12"><a href="https://www.broadbandtvnews.com/2026/12/10/disney-uk-originals-to-enter-bfi-national-archive/" rel="noopener">Disney+ UK originals to enter BFI National Archive</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref13"><a href="https://www.advanced-television.com/2026/12/09/bbc-deepwatch-rollsout-first-slate-of-youtube-films/" rel="noopener">BBC deepwatch rolls out first slate of YouTube films</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref14"><a href="https://www.c21media.net/news/bbc-unveils-first-slate-for-ad-free-factual-youtube-channel-deepwatch/" rel="noopener">BBC unveils first slate for ad-free factual YouTube channel deepwatch</a><br><span class="source-outlet">C21Media &middot; UK</span></li><li id="ref15"><a href="https://www.broadbandtvnews.com/2026/12/09/bbc-deepwatch-launches-first-original-youtube-commissions/" rel="noopener">BBC deepwatch launches first original YouTube commissions</a><br><span class="source-outlet">Broadband TV News &middot; UK</span></li><li id="ref16"><a href="https://radioink.com/2026/12/07/nielsen-co-restructuring-amilcar-perez-ceo-dv-radio-ratings/" rel="noopener">Nielsen Splits Into Four, Putting Ratings Under New CEO</a><br><span class="source-outlet">Radio Ink &middot; Americas</span></li><li id="ref17"><a href="https://tvnewscheck.com/business/article/nielsen-restructures-into-four-businesses-after-doubleverify-deal/" rel="noopener">Nielsen Restructures Into Four Businesses After DoubleVerify Deal</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref18"><a href="https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/" rel="noopener">Nielsen Splits Into Four Units, Separating TV Data From Other Businesses</a><br><span class="source-outlet">Adweek &middot; Americas</span></li><li id="ref19"><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" rel="noopener">Nvidia, Microsoft, and OpenAI team up to connect AI agents</a><br><span class="source-outlet">The Verge &middot; Americas</span></li><li id="ref20"><a href="https://tvnewscheck.com/regulation/article/supreme-court-unanimously-rules-against-paramount-in-dispute-over-scope-of-1980s-video-privacy-law/" rel="noopener">Supreme Court Unanimously Rules Against Paramount In Dispute Over Scope Of 1980s Video Privacy Law</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref21"><a href="https://playbackonline.ca/2026/12/09/bell-media-inks-multi-year-love-island-deal-with-itv-studios/" rel="noopener">Bell Media inks multi-year Love Island deal with ITV Studios</a><br><span class="source-outlet">Playback &middot; Americas</span></li><li id="ref22"><a href="https://cartt.ca/crtc-approves-community-fm-station-licences-in-golden-parry-sound/" rel="noopener">CRTC approves community FM station licences in Golden, Parry Sound</a><br><span class="source-outlet">Cartt.ca &middot; Americas</span></li><li id="ref23"><a href="https://broadcastdialogue.com/crtc-approves-new-community-fm-stations-in-golden-parry-sound/" rel="noopener">CRTC approves new community FM stations in Golden, Parry Sound</a><br><span class="source-outlet">Broadcast Dialogue &middot; Americas</span></li><li id="ref24"><a href="https://variety.com/2026/tv/news/amc-global-media-lionsgate-fast-channels-advertising-sales-1236970971/" rel="noopener">AMC Global Media Will Manage Ad Sales for Lionsgate U.S. FAST Channels</a><br><span class="source-outlet">Variety &middot; Americas</span></li><li id="ref25"><a href="https://tvnewscheck.com/ai/article/microsoft-calls-for-ai-slowdown-unveils-safety-framework/" rel="noopener">Microsoft Calls For AI Slowdown, Unveils Safety Framework</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref26"><a href="https://www.advanced-television.com/2026/12/10/sky-media-makes-2-senior-appointments/" rel="noopener">Sky Media makes 2 senior appointments</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref27"><a href="https://www.c21media.net/news/three-non-executive-directors-to-leave-channel-4-in-early-2027/" rel="noopener">Three non-executive directors to leave Channel 4 in early 2027</a><br><span class="source-outlet">C21Media &middot; UK</span></li><li id="ref28"><a href="https://www.advanced-television.com/2026/12/07/channel-4-ending-terms-with-4-non-executive-directors/" rel="noopener">Channel 4 ending terms with 4 non-executive directors</a><br><span class="source-outlet">Advanced Television &middot; UK</span></li><li id="ref29"><a href="https://radiotoday.co.uk/2026/12/claire-carter-to-host-bbc-radio-london-breakfast/" rel="noopener">Claire Carter to host BBC Radio London breakfast</a><br><span class="source-outlet">RadioToday &middot; UK</span></li><li id="ref30"><a href="https://tvnewscheck.com/business/article/sinclair-names-adam-ware-evp-of-programming-content-strategy/" rel="noopener">Sinclair Names Adam Ware EVP Of Programming &amp; Content Strategy</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref31"><a href="https://tvnewscheck.com/programming/article/parul-agrawal-exits-as-warner-bros-tv-head-of-drama-ahead-of-merger-with-paramount-tv-studios/" rel="noopener">Parul Agrawal Exits As WB TV Head Of Drama Ahead Of Merger With Paramount TV Studios</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref32"><a href="https://tvnewscheck.com/journalism/article/meteorologist-john-nodar-signing-off-after-41-years-at-nexstars-gulf-coast-station/" rel="noopener">Meteorologist John Nodar Signing Off After 41 Years At Nexstar’s Gulf Coast Station</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref33"><a href="https://radiotoday.co.uk/2026/12/radio-1-names-twenty-presenters-christmas-takeover-2026/" rel="noopener">Radio 1 names twenty presenters for Christmas takeover</a><br><span class="source-outlet">RadioToday &middot; UK</span></li><li id="ref34"><a href="https://tvnewscheck.com/programming/article/dig-pilot-to-get-special-airing-on-nbc/" rel="noopener">Amy Poehler’s ‘Dig’ Pilot To Get Special Airing On NBC</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li><li id="ref35"><a href="https://tvnewscheck.com/promotion/article/sinclair-nhtsa-plan-holiday-impaired-driving-event-before-army-navy-game/" rel="noopener">Sinclair, NHTSA Plan Holiday Impaired Driving Event Before Army-Navy Game</a><br><span class="source-outlet">TVNewsCheck &middot; Americas</span></li></ol>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>An independent personal project.</strong> Not affiliated with, endorsed by,
+      or representing any employer. Built and maintained in a personal capacity.
+      <br><br>Built from 35 cited articles across 14 outlets. Written by gemini-3.5-flash.
+    </div>
+    <div class="footer-col">
+      <strong>Every summary here is generated by AI</strong> from the linked sources, and
+      may contain errors or omissions. Follow the links for the full stories, and check
+      other reputable outlets before relying on anything you read here.
+    </div>
+  </div>
+</footer>
+
+<script>
+  var root = document.body.getAttribute('data-root') || '';
+  var currentIso = document.body.getAttribute('data-current') || '';
+
+  /* ---- reading preferences, remembered between visits ---- */
+  function setMode(mode, remember) {
+    document.documentElement.setAttribute('data-mode', mode);
+    document.getElementById('modeStandard').classList.toggle('active', mode === 'standard');
+    document.getElementById('modeEasy').classList.toggle('active', mode === 'easy');
+    if (remember !== false) {
+      try { localStorage.setItem('digest-mode', mode); } catch (e) {}
+    }
+  }
+  function applyTheme(theme, remember) {
+    document.documentElement.setAttribute('data-theme', theme);
+    // Keep the phone's browser chrome in step with the chosen theme,
+    // otherwise a dark page sits under a light status bar.
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#10151A' : '#F7F8F3');
+    if (remember !== false) {
+      try { localStorage.setItem('digest-theme', theme); } catch (e) {}
+    }
+  }
+  function toggleTheme() {
+    var now = document.documentElement.getAttribute('data-theme');
+    applyTheme(now === 'dark' ? 'light' : 'dark');
+  }
+  (function restore() {
+    var mode = null, theme = null;
+    try {
+      mode = localStorage.getItem('digest-mode');
+      theme = localStorage.getItem('digest-theme');
+    } catch (e) {}
+    if (mode) setMode(mode, false);
+    if (theme) {
+      applyTheme(theme, false);
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      applyTheme('dark', false);
+    }
+  })();
+
+  /* ---- mobile drawer ---- */
+  function openNav() {
+    document.getElementById('editions').classList.add('open');
+    document.getElementById('scrim').classList.add('open');
+    document.querySelector('.burger').setAttribute('aria-expanded', 'true');
+  }
+  function closeNav() {
+    document.getElementById('editions').classList.remove('open');
+    document.getElementById('scrim').classList.remove('open');
+    document.querySelector('.burger').setAttribute('aria-expanded', 'false');
+  }
+  function toggleNav() {
+    document.getElementById('editions').classList.contains('open') ? closeNav() : openNav();
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeNav();
+  });
+
+  /* ---- sidebar, built from manifest.json ---- */
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  fetch(root + 'manifest.json', { cache: 'no-cache' })
+    .then(function (r) {
+      if (!r.ok) throw new Error('manifest ' + r.status);
+      return r.json();
+    })
+    .then(function (editions) {
+      var target = document.getElementById('editionList');
+      if (!editions.length) {
+        target.innerHTML = '<div class="sidebar-status">No editions yet.</div>';
+        return;
+      }
+      var html = '';
+      var lastMonth = null;
+      var first = true;
+      editions.forEach(function (ed) {
+        if (ed.month !== lastMonth) {
+          html += '<div class="month-label' + (first ? ' first' : '') + '">'
+                + escapeHtml(ed.month) + '</div>';
+          lastMonth = ed.month;
+          first = false;
+        }
+        var isCurrent = ed.iso === currentIso;
+        html += '<a class="epg-item' + (isCurrent ? ' current' : '') + '" href="'
+              + escapeHtml(root + ed.path) + '">'
+              + '<div class="epg-date">' + escapeHtml(ed.label) + '</div>'
+              + '<div class="epg-teaser">' + escapeHtml(ed.teaser || ed.headline) + '</div>'
+              + '</a>';
+      });
+      target.innerHTML = html;
+      target.querySelectorAll('.epg-item').forEach(function (a) {
+        a.addEventListener('click', closeNav);
+      });
+    })
+    .catch(function (err) {
+      document.getElementById('editionList').innerHTML =
+        '<div class="sidebar-status">Couldn\'t load previous editions.</div>';
+      console.error(err);
+    });
+</script>
+
+</body>
+</html>
