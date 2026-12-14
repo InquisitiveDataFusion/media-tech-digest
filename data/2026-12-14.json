@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "iso": "2026-12-14",
+  "headline": "Netflix dominates global headlines with record subscriptions and major sports deal",
+  "date_line": "Monday 14 December 2026 · covering Thu 10 Dec to Sun 13 Dec",
+  "footer_note": "Built from 32 cited articles across 11 outlets. Written by gemini-3-flash-preview, gemini-3.1-flash-lite.",
+  "model": "gemini-3-flash-preview, gemini-3.1-flash-lite",
+  "backfilled": false,
+  "generated_at": "2026-12-14T15:39:31+00:00",
+  "digest": {
+    "headline": "Netflix dominates global headlines with record subscriptions and major sports deal",
+    "lead": "In the United Kingdom, Prime Minister Andy Burnham has ruled out a Netflix tax as streaming subscriptions hit a record high. Meanwhile, Netflix is nearing a four billion dollar deal for FIFA World Cup rights in North America as Spotify begins a significant workforce restructuring programme.",
+    "glance": [
+      {
+        "text": "Paid streaming subscriptions in Great Britain reached 60.8 million as ad-supported tiers overtook ad-free options for the first time.",
+        "section": "audience",
+        "refs": [
+          1,
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Prime Minister Andy Burnham ruled out a supplementary Netflix tax but may extend the licence fee to all households.",
+        "section": "regulation",
+        "refs": [
+          3,
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The BBC accounted for seven of the ten most-watched television series in the UK during 2026.",
+        "section": "audience",
+        "refs": [
+          5,
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sky has partnered with Zee5 to bring the Indian streaming service to its UK platforms as an add-on subscription.",
+        "section": "deals",
+        "refs": [
+          7,
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Ofcom is considering sanctions against Talk after finding hate speech during a discussion on Mike Graham's show.",
+        "section": "radio",
+        "refs": [
+          9
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Virgin Media has integrated the Welsh-language streaming service S4C Clic into its TV 360 and Stream platforms.",
+        "section": "deals",
+        "refs": [
+          10,
+          11
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Netflix is close to securing U.S. rights for the 2030 and 2034 FIFA World Cup tournaments for four billion dollars.",
+        "section": "deals",
+        "refs": [
+          12
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Spotify is cutting five per cent of its workforce, affecting 400 employees, with more redundancies planned for 2027.",
+        "section": "results",
+        "refs": [
+          13,
+          14
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "A federal appellate court has declined to limit an injunction preventing the merger between Nexstar and Tegna.",
+        "section": "regulation",
+        "refs": [
+          15
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "CBC/Radio-Canada and NBC News have both reported cyberattacks involving email breaches and phishing campaigns.",
+        "section": "tech",
+        "refs": [
+          16,
+          17
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Nielsen reports that radio still reaches 92 per cent of adults as it launches its new Media Landscape Report.",
+        "section": "audience",
+        "refs": [
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Apple and Samsung have seen strong consumer interest in their new passport-sized foldable handsets.",
+        "section": "tech",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Warner Bros. Television Studios and Paramount Television Studios will combine to form Skydance TV in early 2027.",
+        "section": "deals",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "Prime Minister Andy Burnham has dismissed rumours of a Netflix top-up tax as a scare story. He confirmed the government will not introduce a supplementary levy on streaming subscriptions to fund the BBC.",
+          "The government is still considering how to replace the current licence fee. One proposal includes a household levy, though reports suggest switching off terrestrial television could cost taxpayers an additional 45 pounds per year."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "The UK streaming market has reached a new peak of 60.8 million subscriptions. Ad-supported tiers have now overtaken ad-free subscriptions for the first time in Great Britain.",
+          "BBC programmes continue to dominate domestic viewing, securing seven of the top ten most-watched series this year. The Celebrity Traitors led the rankings with 16.5 million viewers."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "Bauer Media Audio is trialling new dashboard messages and advertisements for Absolute Radio in connected cars. The test uses the Xperi RAPID platform across multiple markets.",
+          "Ofcom has confirmed plans to issue three new AM radio licences following high interest in analogue community services. The regulator received 98 expressions of interest, including two requests for Long Wave."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Ofcom research shows that half of British adults believe the risks of artificial intelligence outweigh the benefits. The regulator has also issued guidance for social media firms to use effective age checks for users under 16.",
+          "Roku has introduced a new digital art feature called Backdrops in the UK. This allows users to display photography and paintings on their television screens when not watching content."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Netflix is reportedly finalising a deal worth nearly 4 billion dollars for the 2030 and 2034 FIFA World Cup rights. Rival bidder Fox Sports issued a statement regarding the negotiations, though Netflix has declined to comment.",
+          "AMC Global Media will now manage advertising sales for the free streaming channels operated by Lionsgate. This agreement covers dozens of FAST channels featuring popular franchises like Hunger Games.",
+          "Warner Bros. Television Studios has unveiled its new structure ahead of its merger with Paramount Television Studios. The combined entity will operate as Skydance TV starting in early 2027."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The merger between Nexstar and Tegna remains on hold after a federal appellate court refused to limit an existing injunction. This ruling represents a significant setback for the creation of a new broadcast giant.",
+          "The National Association of Broadcasters is urging the FCC to change its broadcast ownership rule proposals. The group argues that certain considerations regarding newsroom staffing and retransmission fees exceed the commission's authority.",
+          "FCC Commissioner Carr has announced plans to expand national security restrictions on technology. The agency intends to add more products to its covered list and promote domestic manufacturing."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Meta and Nvidia have partnered to improve PyTorch training performance for the Muse AI agent. They claim software optimisations can double performance, with further gains possible on the latest Vera Rubin GPUs.",
+          "OpenAI has released data showing that a single ChatGPT query uses approximately 0.33 watt-hours of energy. However, critics argue these figures do not reflect the full environmental toll of data centres on local communities.",
+          "Nscale has halted construction on a data center intended for Anthropic. The delay comes as Nvidia enters a period of austerity that is impacting infrastructure projects across the sector."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "PBS has expanded its partnership with Nielsen to include streaming platform and content ratings. The multiyear deal also covers national and local television measurement across the network.",
+          "Nielsen's new Media Landscape Report shows that radio reach remains steady at 92 per cent of adults. While mobile phones dominate media consumption, audio continues to lead during the middle of the workday.",
+          "South Park has seen a 21 per cent increase in ratings for its 29th season. The show averaged over five million multiplatform viewers per episode across Comedy Central and Paramount+."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Jennifer Prince, Head of Commercial Partnerships, The Walt Disney Company",
+        "refs": [
+          21
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Pippa Scaife, Sales Director, Sky Media",
+        "refs": [
+          22
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Garmon Rhys, Director, BBC Cymru Wales",
+        "refs": [
+          23,
+          24
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Claire Carter, Breakfast Host, BBC Radio London",
+        "refs": [
+          25
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Channing Dungey, President, Skydance TV",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Matt Thunell, President, Skydance TV",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Jennifer Prince, Head of Commercial Partnerships, Disney",
+        "refs": [
+          26,
+          27
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Georgie Jeffreys, Chief Marketing Officer, OpenAI",
+        "refs": [
+          28
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "25 Dec 2026",
+        "text": "Nippon TV adventure format The Tetsuwan Dash begins streaming globally on Netflix",
+        "refs": [
+          29
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "20 Dec 2026",
+        "text": "Matthew Wright presents his final weekend breakfast show on LBC",
+        "refs": [
+          30
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "01 Feb 2027",
+        "text": "Claire Carter takes over the BBC Radio London breakfast show",
+        "refs": [
+          25
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "01 Jan 2027",
+        "text": "Ofcom to begin licensing rounds for new analogue community radio services",
+        "refs": [
+          31
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "10 Dec 2026",
+        "text": "NBC airs a primetime special to celebrate its 100th anniversary",
+        "refs": [
+          32
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "Research: GB streaming at record 60.8m subscriptions",
+      "link": "https://www.advanced-television.com/2026/12/11/research-gb-streaming-at-record-60-8m-subscriptions/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Ad-supported streaming overtakes ad-free as UK subscriptions reach record 60.8m",
+      "link": "https://www.broadbandtvnews.com/2026/12/10/ad-supported-streaming-overtakes-ad-free-as-uk-subscriptions-reach-record-60-8m/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "Burnham rules out BBC ‘Netflix top-up tax’",
+      "link": "https://www.broadbandtvnews.com/2026/12/14/burnham-rules-out-bbc-netflix-top-up-tax/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "PM rules out Netflix tax",
+      "link": "https://www.advanced-television.com/2026/12/14/pm-rules-out-netflix-tax/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "BBC claims seven of UK’s ten most-watched series in 2026",
+      "link": "https://www.broadbandtvnews.com/2026/12/11/bbc-claims-seven-of-uks-ten-most-watched-series-in-2026/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Barb: Audiences choose BBC above all TV services in 2026",
+      "link": "https://www.advanced-television.com/2026/12/11/barb-audiences-choose-bbc-above-all-tv-services-in-2026/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "Zee 5 launches on Sky UK",
+      "link": "https://www.advanced-television.com/2026/12/10/zee-5-launches-on-sky-uk/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "Zee5 launches on Sky in first European pay-TV platform deal",
+      "link": "https://www.broadbandtvnews.com/2026/12/10/zee5-launches-on-sky-in-first-european-pay-tv-platform-deal/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "Ofcom finds hate speech on Mike Graham’s Talk show",
+      "link": "https://radiotoday.co.uk/2026/12/ofcom-finds-hate-speech-on-mike-grahams-talk-show/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 10,
+      "title": "Virgin Media adds S4C Clic to UK TV platforms",
+      "link": "https://www.broadbandtvnews.com/2026/12/14/virgin-media-adds-s4c-clic-to-uk-tv-platforms/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 11,
+      "title": "Virgin Media TV adds S4C Clic",
+      "link": "https://www.advanced-television.com/2026/12/14/virgin-media-tv-adds-s4c-clic/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 12,
+      "title": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+      "link": "https://tvnewscheck.com/business/article/netflix-closes-in-on-u-s-world-cup-rights-deal-worth-almost-4b/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "Spotify cuts 5% of workforce in first stage of restructuring: New leadership for industry shift",
+      "link": "https://rainnews.com/spotify-cuts-5-of-workforce-in-first-stage-of-restructuring-new-leadership-for-industry-shift/",
+      "outlet": "RAIN News",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "Spotify announces around 400 job cuts",
+      "link": "https://podnews.net/update/spotify-job-cuts-26",
+      "outlet": "Podnews",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "Nexstar & Tegna Merger Remains On Hold As Appellate Court Declines To Limit Injunction",
+      "link": "https://tvnewscheck.com/business/article/nexstar-tegna-merger-remains-on-hold-as-appellate-court-declines-to-limit-injunction/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "CBC/Radio-Canada confirms email breach and phishing campaign",
+      "link": "https://broadcastdialogue.com/cbc-radio-canada-confirms-email-breach-and-phishing-campaign/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Ticker: CNN Mourns Tragic Passing of Field Producer Kareem Khadder",
+      "link": "https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/",
+      "outlet": "Adweek",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Nielsen: Radio Reaches 92% of Adults as Phones Own Media",
+      "link": "https://radioink.com/2026/12/14/nielsen-media-landscape-report-2026-radio-reach/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Apple and Samsung Stole the Show With Their Passport-Size Foldables. Will 2027 Bring More?",
+      "link": "https://www.cnet.com/tech/mobile/foldable-phones-2027-apple-samsung/",
+      "outlet": "CNET News",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Warner Bros. TV Studios Sets Structure Under Channing Dungey & Matt Thunell With Executive Departures",
+      "link": "https://tvnewscheck.com/business/article/warner-bros-tv-studios-sets-structure-under-channing-dungey-matt-thunell-with-executive-departures/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Disney hires former Twitter, Google exec Jennifer Prince as head of commercial partnerships",
+      "link": "https://www.c21media.net/news/disney-hires-former-twitter-google-exec-jennifer-prince-as-head-of-commercial-partnerships/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 22,
+      "title": "Sky Media makes 2 senior appointments",
+      "link": "https://www.advanced-television.com/2026/12/10/sky-media-makes-2-senior-appointments/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 23,
+      "title": "Rhys appointed BBC Cymru Wales Director",
+      "link": "https://www.advanced-television.com/2026/12/11/rhys-appointed-bbc-cymru-wales-director/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 24,
+      "title": "Garmon Rhys confirmed as director of BBC Cymru Wales, Tern TV wins tender",
+      "link": "https://www.c21media.net/news/garmon-rhys-confirmed-as-director-of-bbc-cymru-wales-tern-tv-wins-tender/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 25,
+      "title": "Claire Carter to host BBC Radio London breakfast",
+      "link": "https://radiotoday.co.uk/2026/12/claire-carter-to-host-bbc-radio-london-breakfast/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 26,
+      "title": "Disney Names Jennifer Prince As First Head Of Commercial Partnerships",
+      "link": "https://tvnewscheck.com/business/article/disney-names-jennifer-price-as-first-head-of-commercial-partnerships/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 27,
+      "title": "Disney Names Rams Exec Jennifer Prince To New Commercial Partnerships Role",
+      "link": "https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/",
+      "outlet": "Adweek",
+      "region": "americas"
+    },
+    {
+      "ref": 28,
+      "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+      "link": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+      "outlet": "Adweek",
+      "region": "americas"
+    },
+    {
+      "ref": 29,
+      "title": "Netflix picks up Nippon TV’s adventure variety show The Tetsuwan Dash",
+      "link": "https://www.c21media.net/news/netflix-picks-up-nippon-tvs-adventure-variety-show-the-tetsuwan-dash/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 30,
+      "title": "Matthew Wright to retire and leave LBC",
+      "link": "https://radiotoday.co.uk/2026/12/matthew-wright-to-retire-and-leave-lbc/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 31,
+      "title": "Ofcom confirms plans for three new AM radio licences",
+      "link": "https://radiotoday.co.uk/2026/12/ofcom-confirms-plans-for-three-new-am-radio-licences/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 32,
+      "title": "11 Must-See Items From The NBC Archives",
+      "link": "https://tvnewscheck.com/programming/article/11-must-see-items-from-the-nbc-archives/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    }
+  ]
+}
