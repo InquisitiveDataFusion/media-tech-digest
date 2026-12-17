@@ -1,6 +1,555 @@
 {
- "updated": "2026-12-17T01:55:14+00:00",
+ "updated": "2026-12-17T10:32:54+00:00",
  "items": [
+  {
+   "key": "givelocalmediaafightingchance",
+   "title": "Give Local Media a Fighting Chance",
+   "summary": "(John Zimmer) Much of the discussion on ownership reform focuses on our industry's largest broadcasters. Having spent my career acquiring, rebuilding, and operating radio stations in smaller markets, midsize operators may have just as much, if not more, at stake.",
+   "link": "https://radioink.com/2026/12/17/john-zimmer-op-ed-fcc-radio-ownership-caps-local-media/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:30:22+00:00"
+  },
+  {
+   "key": "oneengineroommultiplevehicleshowcbsnewsisrethinkingitsoperationalfutur",
+   "title": "One Engine Room, Multiple Vehicles: How CBS News Is Rethinking Its Operational Future",
+   "summary": "Ross Dagan of CBS News and Stations told a NewsTECHForum audience Tuesday that meaningful transformation is not about buzzwords but about connecting editorial, technology, video, analytics and data through a unified infrastructure while keeping humans central to journalism. The post One Engine Room, Multiple...",
+   "link": "https://tvnewscheck.com/journalism/article/one-engine-room-multiple-vehicles-how-cbs-news-is-rethinking-its-operational-future/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:30:00+00:00"
+  },
+  {
+   "key": "thefutureofradiohassomethingtosaytothecsuite",
+   "title": "The Future of Radio Has Something to Say to the C-Suite",
+   "summary": "Radio's youngest professionals will live with the decisions being made about its future longer than anyone. They have watched the cuts, the consolidation of duties, and the pressure on the bottom line. What do they want the people in charge to hear?",
+   "link": "https://radioink.com/2026/12/17/young-radio-leaders-we-cant-cost-cut-to-relevance/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:28:00+00:00"
+  },
+  {
+   "key": "fromstorycentrictoagentreadychartingthenewsroomsnextchapter",
+   "title": "From Storycentric To Agent-Ready: Charting The Newsroom’s Next Chapter",
+   "summary": "DPP CEO Rowan de Pomerai told a NewsTECHForum audience Tuesday that AI held a surprising place on CTO’s priority list. The post From Storycentric To Agent-Ready: Charting The Newsroom’s Next Chapter appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/journalism/article/from-storycentric-to-agent-ready-charting-the-newsrooms-next-chapter/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:25:00+00:00"
+  },
+  {
+   "key": "denisvilleneuvesaysrobertpattinsonwillbearockstarjamesbond",
+   "title": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
+   "summary": "Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be “a rock star James Bond.” Villeneuve, who worked with the British actor recently on “Dune: Part Three,” told the BBC that Pattinson will be “someone that will be extremely magnetic and someone that will have that inner darkness...",
+   "link": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:24:49+00:00"
+  },
+  {
+   "key": "thepoliticalrisk",
+   "title": "The Political Risk",
+   "summary": "(Bob Lawrence) When I was growing up, no one ever talked about politics – ever! My parents never talked about it and frankly, they even never told each other who they voted for. Now in truth, my wife and I talk politics all the time although, I am probably much more vocal about it than she. Thank goodness we are...",
+   "link": "https://radioink.com/2026/12/17/bob-lawrence-politics-on-a-music-station/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:24:38+00:00"
+  },
+  {
+   "key": "62kshowerkeepsboldgoldsstantoninthetubforcharity",
+   "title": "$62K Shower Keeps Bold Gold’s Stanton in the Tub for Charity",
+   "summary": "Michael G. Stanton put his annual shower on the line this year, and Honesdale made sure he'll be back next year. His 25th Shower for Charity raised a record for Bold Gold Media's Pocono Lake Region stations, as listeners packed truck after truck with toys for local kids.",
+   "link": "https://radioink.com/2026/12/17/bold-gold-michael-g-stanton-shower-for-charity-2026-toy-drive/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:21:24+00:00"
+  },
+  {
+   "key": "poundlandrescuedinlastminutedealthatwillsavemorethan10000jobs",
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T10:20:02+00:00"
+  },
+  {
+   "key": "ndraddsregionalpublictvchannelstodttinnortherngermany",
+   "title": "NDR adds regional public TV channels to DTT in northern Germany",
+   "summary": "German public broadcaster NDR will expand the range of regional public television channels available via DTT in northern Germany from 25 January 2027, adding two additional third-party ARD channels in […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/17/ndr-adds-regional-public-tv-channels-to-dtt-in-northern-germany/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-17T10:19:21+00:00"
+  },
+  {
+   "key": "windowskeptorphanednotificationiconshangingaroundtoshamebadlybehavedap",
+   "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+   "summary": "Must have been a lot of red faces in Redmond...",
+   "link": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-17T10:15:00+00:00"
+  },
+  {
+   "key": "owencooperconfirmedasleadinridleyscottstreasureislandmoviewithhughjack",
+   "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
+   "summary": "\"I am beyond excited for this and can’t wait to show the world,\" Cooper tells The Hollywood Reporter.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T10:10:05+00:00"
+  },
+  {
+   "key": "acompanyhasbeenhackedandmydatahasbeenstolenwhatshouldido",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-17T10:07:16+00:00"
+  },
+  {
+   "key": "all3mediaalumsabrinaduguettoheadapacdistributionforbbcstudios",
+   "title": "All3Media alum Sabrina Duguet to head APAC distribution for BBC Studios",
+   "summary": "BBC Studios has appointed Sabrina Duguet to the newly created role of executive VP of distribution for Asia Pacific (APAC). Based in Sydney, Duguet will take up the position in January, reporting to Sa...",
+   "link": "https://www.c21media.net/news/all3media-alum-sabrina-duguet-to-head-apac-distribution-for-bbc-studios/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-17T10:03:25+00:00"
+  },
+  {
+   "key": "todaysnytwordlehintsanswerandhelpforfridaydec182008",
+   "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 18, #2008",
+   "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2008 on Friday, Dec. 18, then the answer, plus yesterday’s word.",
+   "link": "https://www.cnet.com/tech/gaming/odays-wordle-hints-answer-december-18-puzzle-2008/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "key": "superrtltolaunchtoggojuniorpaytvchannel",
+   "title": "SUPER RTL to launch TOGGO Junior pay-TV channel",
+   "summary": "German broadcaster SUPER RTL will launch TOGGO Junior, the first pay-TV channel within its TOGGO brand, on 2 February 2027. The new channel will initially be available on Sky Deutschland […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/17/super-rtl-to-launch-toggo-junior-pay-tv-channel/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:55:13+00:00"
+  },
+  {
+   "key": "skyitaliaappointsformeritalianstatebroadcasterraichieffabriziosalinias",
+   "title": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
+   "summary": "Sky Italia has appointed Fabrizio Salini, a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027. Salini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels,...",
+   "link": "https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T09:50:14+00:00"
+  },
+  {
+   "key": "bitpressenablesondemandautomationwithrallyintegration",
+   "title": "Bitpress enables on-demand automation with Rally integration",
+   "summary": "The integration aims to enable Rally users to add Bitpress automation across a range of production steps The post Bitpress enables on-demand automation with Rally integration appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/media-management/bitpress-enables-on-demand-automation-with-rally-integration",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:47:22+00:00"
+  },
+  {
+   "key": "portugalbroadcastersseekdttshutdownby2031",
+   "title": "Portugal: Broadcasters seek DTT shutdown by 2031",
+   "summary": "Portugal’s three main FTA broadcasters have jointly asked the government to shut down DTT permanently in 2031. Public broadcaster RTP and commercial networks SIC and TVI submitted their proposal to the government, telco regulator Anacom and media regulator ERC. They want to end terrestrial broadcasts when the...",
+   "link": "https://www.advanced-television.com/2026/12/17/portugal-broadcasters-seek-dtt-shutdown-by-2031/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:41:48+00:00"
+  },
+  {
+   "key": "risingdemandforcharitysfoodandfuelvouchers",
+   "title": "Rising demand for charity's food and fuel vouchers",
+   "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
+   "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:36:04+00:00"
+  },
+  {
+   "key": "talpasnet5andsbsinozpickupjamieolivercontentfromfremantle",
+   "title": "Talpa’s Net5 and SBS in Oz pick up Jamie Oliver content from Fremantle",
+   "summary": "Talpa in the Netherlands and SBS in Australia have acquires programming from the Jamie Oliver portfolio from distributor Fremantle. In a multi-year deal, Talpa channel Net5 will acquire all first-run p...",
+   "link": "https://www.c21media.net/news/talpas-net5-and-sbs-in-oz-pick-up-jamie-oliver-content-from-fremantle/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:31:28+00:00"
+  },
+  {
+   "key": "kidscarddetailscaughtupinhyperjarpaymentprocessorbreach",
+   "title": "Kids' card details caught up in HyperJar payment processor breach",
+   "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
+   "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-17T09:30:00+00:00"
+  },
+  {
+   "key": "jimmykimmelthankstrumpforabcshowrenewalwithoutyouiwouldbeathomeenjoyin",
+   "title": "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
+   "summary": "Jimmy Kimmel had someone unexpected to thank for his latest contract renewal at ABC, President Donald Trump. Hours after news broke Wednesday that the late-night host had signed a one-year extension to his deal, Kimmel celebrated the news during his opening monologue, taking a few jabs at Trump in the process....",
+   "link": "https://variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T09:16:16+00:00"
+  },
+  {
+   "key": "framecasticintroducescompactsdicodecforremoteproduction",
+   "title": "Framecastic introduces Compact SDI Codec for remote production",
+   "summary": "The small desktop unit includes eight SDI ports that work as an encoder or decoder The post Framecastic introduces Compact SDI Codec for remote production appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/live-production/framecastic-introduces-compact-sdi-codec-for-remote-production",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-17T09:10:40+00:00"
+  },
+  {
+   "key": "sophiedukertohostinternationalformatawardsatcontenteuropeinlisbon",
+   "title": "Sophie Duker to host International Format Awards at Content Europe in Lisbon",
+   "summary": "Comedian and writer Sophie Duker is to host the gala final of the 20th International Format Awards, which will be held in Lisbon on April 21 as part of Content Europe. To find out more about the Intern...",
+   "link": "https://www.c21media.net/department/marketing/sophie-duker-to-host-international-format-awards-at-content-europe-in-lisbon/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-17T08:48:00+00:00"
+  },
+  {
+   "key": "undergroundslatestreamerkicksoffwithsoccerdoc",
+   "title": "Underground Slate streamer kicks off with soccer doc",
+   "summary": "NEWS BRIEF: UK independent film distributor Underground Slate has launched direct-to-consumer streaming platform UGSTV with the exclusive premiere of feature documentary It's The Hope That Kills Us –...",
+   "link": "https://www.c21media.net/news/underground-slate-streamer-kicks-off-with-soccer-doc/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-17T08:42:57+00:00"
+  },
+  {
+   "key": "the25bestfilmperformancesof2026",
+   "title": "The 25 Best Film Performances of 2026",
+   "summary": "From John Turturro’s career-best showing to a plum big-screen role for a 'Widow’s Bay' scene-stealer to the standout among several Sandra Hüller turns, these were THR critics’ favorite pieces of acting this year.",
+   "link": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T08:23:13+00:00"
+  },
+  {
+   "key": "unaccustomedearthreviewfreidapintoleadsamasterfuldramaaboutlovelossand",
+   "title": "‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship",
+   "summary": "The lives we hope to live aren’t always the lives we’re expected to live. Inspired by Jhumpa Lahiri’s beloved short story collection and adapted for television by Madhuri Shekar, Netflix’s “Unaccustomed Earth” is a gorgeously textured narrative about friendship, longing, loss and the courage to go after what you...",
+   "link": "https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T08:01:00+00:00"
+  },
+  {
+   "key": "unaccustomedearthreviewfreidapintoandsarayublueleadnetflixslistlessgra",
+   "title": "‘Unaccustomed Earth’ Review: Freida Pinto and Sarayu Blue Lead Netflix’s Listless, Graceless Jhumpa Lahiri Adaptation",
+   "summary": "A woman moves with her husband and son from Bombay to Boston after a cancer diagnosis in a miniseries based on the acclaimed 2008 short story collection.",
+   "link": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T08:01:00+00:00"
+  },
+  {
+   "key": "bbcdgwelcomesuniversalfee",
+   "title": "BBC DG welcomes universal fee",
+   "summary": "BBC Director-General Matt Brittin has welcomed the UK government’s proposal of rolling out a £150 (€178.51) per year ‘universal fee‘ to replace the licence fee in funding the corporation. The universal fee would apply to all UK households (with some concessions) if passed by Parliament. Writing on the BBC website,...",
+   "link": "https://www.advanced-television.com/2026/12/17/bbc-dg-welcomes-universal-fee/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T07:44:40+00:00"
+  },
+  {
+   "key": "koreedahirokazuimanakakoheiandsunadamamigobehindarashisfarewelltourinp",
+   "title": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)",
+   "summary": "Palme d’Or winner Kore-eda Hirokazu has turned his camera on Arashi, the Japanese idol group that ended more than a quarter-century of activity with a final concert at Tokyo Dome on May 31. The resulting documentary, “5 – Our Time as Arashi,” is now streaming worldwide on Prime Video. Kore-eda, who took the top...",
+   "link": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T07:42:37+00:00"
+  },
+  {
+   "key": "whatweknowaboutandyburnhams10yearplan",
+   "title": "What we know about Andy Burnham's 10-year plan",
+   "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+   "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T07:10:05+00:00"
+  },
+  {
+   "key": "shinkaimakotorevealssuzumefollowupistitledwindowbetweenussets2027japan",
+   "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
+   "summary": "Shinkai Makoto’s follow-up to “Suzume” is titled “Window Between Us,” and the Japanese animation filmmaker’s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films and Story Inc. revealed the title together with a teaser visual, a synopsis and the Japanese voice cast. Shinkai wrote and...",
+   "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T06:59:20+00:00"
+  },
+  {
+   "key": "ofcomextendsimpartialityrulestomajorstreamers",
+   "title": "Ofcom extends impartiality rules to major streamers",
+   "summary": "Netflix, Amazon Prime Video and Disney+ have a year to prepare for new Ofcom rules covering news and programme standards",
+   "link": "https://radiotoday.co.uk/2026/12/ofcom-extends-impartiality-rules-to-major-streamers/",
+   "outlet": "RadioToday",
+   "feed_region": "uk",
+   "published": "2026-12-17T06:46:38+00:00"
+  },
+  {
+   "key": "adiviseshsagentgopilookinspysequelg2unveiledbyemraanhashmiwamiqagabbi",
+   "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
+   "summary": "Bollywood star Emraan Hashmi and actor Wamiqa Gabbi have joined the producers of Indian spy thriller “G2” in releasing a new poster of their co-star Adivi Sesh as intelligence operative Gopi, timed to mark Sesh’s birthday. The image has Sesh dressed entirely in black, wearing a leather jacket and holding a gun as...",
+   "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T06:39:07+00:00"
+  },
+  {
+   "key": "lifesaversoftplaycentrescloseascostsrise",
+   "title": "'Life saver' soft play centres close as costs rise",
+   "summary": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T06:31:34+00:00"
+  },
+  {
+   "key": "indiaandeusignmotherofalldealsastrumpreshapesglobaltrade",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T06:22:05+00:00"
+  },
+  {
+   "key": "risingfoodpricesdeepenpressureonfamilies",
+   "title": "Rising food prices deepen pressure on families",
+   "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+   "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T06:15:52+00:00"
+  },
+  {
+   "key": "themomentirealisedicouldntfeedmyfamily",
+   "title": "'The moment I realised I couldn't feed my family'",
+   "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+   "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T06:09:28+00:00"
+  },
+  {
+   "key": "merylstreepsaslanisastonishingsaysnarniadirectorgretagerwigastrailerig",
+   "title": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
+   "summary": "The first full trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew” hit the internet on Tuesday, and no other part of the technicolored preview is drawing more opinions than the long-anticipated reveal of Meryl Streep’s Aslan, the mythical lion who creates the fantasy world. Streep voices the character in...",
+   "link": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T06:07:35+00:00"
+  },
+  {
+   "key": "presidenttrumpvetoesepsteinfilesbillminutesbeforemidnightdeadline",
+   "title": "President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline",
+   "summary": "The GOP-majority House overwhelmingly voted to pass the Epstein Files Transparency Act II weeks prior The post President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/media-platforms/politics/president-trump-vetoes-epstein-files-transparency-act-minutes-before-deadline/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:30:46+00:00"
+  },
+  {
+   "key": "crunchyrollrevealstitleofmakotoshinkaisnextanimefeature",
+   "title": "Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature",
+   "summary": "The next film from the visionary filmmaker behind the blockbuster hits 'Your Name,' 'Weathering with You' and 'Suzume' debuts in 2027.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:24:44+00:00"
+  },
+  {
+   "key": "kimmelgetsstandingovationthankstrumpaftershowgetsrenewed",
+   "title": "Kimmel Gets Standing Ovation, Thanks Trump After Show Gets Renewed",
+   "summary": "\"Without you, I would be at home enjoying my life right now,\" the late night host says sarcastically The post Kimmel Gets Standing Ovation, Thanks Trump After Show Gets Renewed appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/tv-shows/kimmel-gets-standing-ovation-thanks-trump-after-show-gets-renewed/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:05:53+00:00"
+  },
+  {
+   "key": "robinwilliamsanddustinhoffmantoldhookchildactortogetoutofhollywoodwhil",
+   "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+   "summary": "“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter Pan’s Neverland homecoming with the mission to rescue his children from Captain Hook (played by Dustin Hoffman). “Robin Williams...",
+   "link": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:02:48+00:00"
+  },
+  {
+   "key": "whycheeriosisreturningtothesuperbowlafter13yearsaway",
+   "title": "Why Cheerios is returning to the Super Bowl after 13 years away",
+   "summary": "Brands like General Mills' Cheerios are returning to the Super Bowl after a long hiatus—even as scrutiny grows around sports marketing spend.",
+   "link": "https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:01:00+00:00"
+  },
+  {
+   "key": "dentsuisautomatingyoutubecampaignsetuptolaythegroundworkforagenticbuyi",
+   "title": "Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying",
+   "summary": "The holdco's U.K. media agency worked with Google to mechanize video buys – the project is a precursor to total agentic control of campaign activation.",
+   "link": "https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:01:00+00:00"
+  },
+  {
+   "key": "mediabriefinggooglezeroailicensingconsolidation2026inreview",
+   "title": "Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review",
+   "summary": "How publishers adapted to Google Zero, AI licensing, shrinking traffic and changing advertising economics in 2026.",
+   "link": "https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:01:00+00:00"
+  },
+  {
+   "key": "2026inagenciesintegrationandaicontributetochanginglandscape",
+   "title": "2026 in agencies: Integration and AI contribute to changing landscape",
+   "summary": "The traditional agency model continued to evolve, with consolidation, AI and principal media dominating conversation.",
+   "link": "https://uk.themedialeader.com/2026-in-agencies-integration-and-ai-contribute-to-changing-landscape/",
+   "outlet": "The Media Leader",
+   "feed_region": "uk",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "2026intvconsolidationimminentasbroadcastersseekscaletocompeteagainstbi",
+   "title": "2026 in TV: Consolidation imminent as broadcasters seek scale to compete against Big Tech",
+   "summary": "The TV ad market is trying to spur growth from stagnation, as local broadcasters merge and embrace outcomes measurement to compete with global giants.",
+   "link": "https://uk.themedialeader.com/2026-in-tv-consolidation-imminent-as-broadcasters-seek-scale-to-compete-against-big-tech/",
+   "outlet": "The Media Leader",
+   "feed_region": "uk",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "makotoshinkaiunveilshisnextanimefilmwindowbetweenus",
+   "title": "Makoto Shinkai Unveils His Next Anime Film, ‘Window Between Us’",
+   "summary": "The \"Your Name\" director says his upcoming fantasy is inspired by the fans he has met around the world The post Makoto Shinkai Unveils His Next Anime Film, ‘Window Between Us’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/makoto-shinkai-unveils-new-anime-film-window-between-us/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "key": "howhiggsfieldbuiltafastgrowingbusinessaroundaivideo",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-17T04:53:24+00:00"
+  },
+  {
+   "key": "tomhollandsfredastairebiopicdelayedduetoscripteverybodysstillworkingon",
+   "title": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
+   "summary": "Sony Pictures’ Motion Picture Group Chairman and CEO Tom Rothman is setting the record straight on why the studio’s Tom Holland-led Fred Astaire biopic was recently delayed until fall 2027. While some fans believed production had to be pushed because of Holland’s rumored commitment to reprise his role as Spider-Man...",
+   "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-17T04:21:55+00:00"
+  },
+  {
+   "key": "secondnarniatrailersparksbacklashovermerylstreepsaslan",
+   "title": "Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan",
+   "summary": "A fan petition calls on Netflix to recast the lion with a male actor after the second look at Greta Gerwig's 'The Magician's Nephew' hit the internet.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T03:57:04+00:00"
+  },
+  {
+   "key": "redisrecoveringafterattackerscreamedcredsboostedbackups",
+   "title": "Redis recovering after attackers creamed creds, boosted backups",
+   "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+   "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-17T03:56:04+00:00"
+  },
+  {
+   "key": "survivorall49winnerswhooutwittedoutplayedandoutlastedtheircompetition",
+   "title": "‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
+   "summary": "The Hollywood Reporter has gathered together the full slate of former castaways who have won the show.",
+   "link": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T03:54:57+00:00"
+  },
+  {
+   "key": "denisvilleneuvesayspattinsonsjamesbondwillbemoreofarockandrollstar",
+   "title": "Denis Villeneuve Says Pattinson’s James Bond Will Be More of a ‘Rock and Roll Star’",
+   "summary": "\"He will be someone that will be extremely magnetic,\" the director says of the next 007 The post Denis Villeneuve Says Pattinson’s James Bond Will Be More of a ‘Rock and Roll Star’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/denis-villeneuve-says-robert-pattinson-james-bond-will-be-rock-and-roll-star/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-17T03:49:28+00:00"
+  },
+  {
+   "key": "survivorseason51finalecrownsfirstopenerawinnerafterhistoricfiremakings",
+   "title": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
+   "summary": "An improbable immunity win upended the endgame before three finalists with vastly different approaches to gameplay made their case for $1 million.",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-17T03:42:37+00:00"
+  },
+  {
+   "key": "ussenateapprovesbanoncarsmadebychineseautomakers",
+   "title": "US Senate approves ban on cars made by Chinese automakers",
+   "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+   "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-17T03:41:54+00:00"
+  },
+  {
+   "key": "microsoftandamazonjointrumpsaipactastechbosswarnsofmountingcyberattack",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-17T03:28:01+00:00"
+  },
+  {
+   "key": "marriedlocalcbsnewsanchorstodepartafter20yearstogetherondesk",
+   "title": "Married Local CBS News Anchors to Depart After 20 Years Together on Desk",
+   "summary": "\"We wanted you to hear it from us and we are excited for this new chapter,\" Amelia Santaniello says The post Married Local CBS News Anchors to Depart After 20 Years Together on Desk appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/tv-shows/married-news-anchors-amelia-santaniello-frank-vascellaro-to-depart-wcoo/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-17T02:54:01+00:00"
+  },
+  {
+   "key": "disneysabcrenewsjimmykimmelliveforanextrayear",
+   "title": "Disney’s ABC renews Jimmy Kimmel Live! for an extra year",
+   "summary": "US broadcaster ABC has extended Jimmy Kimmel Live! for an additional year, taking the long-running talkshow through to 2028. The Jimmy Kimmel-led late-night show will see budget cuts in its 2027/28 sea...",
+   "link": "https://www.c21media.net/news/disneys-abc-renews-jimmy-kimmel-live-for-an-extra-year/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-17T02:46:42+00:00"
+  },
+  {
+   "key": "rivkinrenewsatmpa",
+   "title": "Rivkin renews at MPA",
+   "summary": "The Motion Picture Association (MPA) has renewed the contract of Chairman and CEO Charles H Rivkin for a fourth term, marking a historic milestone for the association. Rivkin is the longest-serving MPA chairman since Jack Valenti and the first to be appointed to a fourth term in nearly 40 years. The Board’s...",
+   "link": "https://www.advanced-television.com/2026/12/17/rivkin-renews-at-mpa/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T02:00:48+00:00"
+  },
   {
    "key": "doomsdayexplosionhowdidmarvelstudiosignitetheboxofficeafterfatiguedeba",
    "title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
@@ -20,6 +569,15 @@
    "published": "2026-12-17T01:39:32+00:00"
   },
   {
+   "key": "eutelsatonewebwillrivalstarshield",
+   "title": "Eutelsat: “OneWeb will rival Starshield”",
+   "summary": "Starshield is the military/governmental version of SpaceX’s Starlink. Eutelsat’s OneWeb is a rival satellite system that’s already up and running and now being replaced with more modern satellites. A December 16th interview with Eutelsat’s CEO Jean-François Fallacher by Reuters reported him saying that OneWeb could...",
+   "link": "https://www.advanced-television.com/2026/12/17/eutelsat-oneweb-will-rival-starshield/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T01:33:34+00:00"
+  },
+  {
    "key": "applesvisionprofeelslikeadeadproducttoitsownretailstaff",
    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
    "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
@@ -29,6 +587,15 @@
    "published": "2026-12-17T01:25:21+00:00"
   },
   {
+   "key": "globalappointsflintaschiefcommercialofficer",
+   "title": "Global appoints Flint as Chief Commercial Officer",
+   "summary": "Global, the Media and Entertainment group, has announced the appointment of Stuart Flint as its new Chief Commercial Officer. Flint will join Global in February 2027, succeeding Mike Gordon, who announced in September that he was stepping down as CCO after 18 years at the helm of Global’s commercial operation....",
+   "link": "https://www.advanced-television.com/2026/12/17/global-appoints-flint-as-chief-commercial-officer/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T01:21:59+00:00"
+  },
+  {
    "key": "metasmusecannowmakeimagesandvideossobraceforholidayaislop",
    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -36,6 +603,15 @@
    "outlet": "TechCrunch",
    "feed_region": "global",
    "published": "2026-12-17T01:09:22+00:00"
+  },
+  {
+   "key": "summitridgetohandleuscbandrelocationpayments",
+   "title": "Summit Ridge to handle US C-band relocation payments",
+   "summary": "Specialist space and satellite consultancy Summit Ridge Group has been selected as the body which will handle the payments and financial elements of those satellite operators which are clearing spectrum for the US reallocation of Upper C-band for 5G usage. Summit Ridge says: “We’re honored by the selection (subject...",
+   "link": "https://www.advanced-television.com/2026/12/17/summit-ridge-to-handle-us-c-band-relocation-payments/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T01:03:34+00:00"
   },
   {
    "key": "tiredofgenerativeaiadobejustaddedanoffswitchtophotoshopandlightroom",
@@ -155,6 +731,15 @@
    "published": "2026-12-17T00:09:42+00:00"
   },
   {
+   "key": "spainsarquimeabuildingnewleosatellites",
+   "title": "Spain’s Arquimea building new LEO satellites",
+   "summary": "Spanish science and technology business Arquimea is investing in two Low Earth orbiting (LEO) satellites, from design to production at a cost of €50 million. The eventual aim is to then build a constellation of 288 satellites. The two prototypes are scheduled to launch in 2028. The mission, led by subsidiary...",
+   "link": "https://www.advanced-television.com/2026/12/17/spains-arquimea-building-new-leo-satellites/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T00:07:58+00:00"
+  },
+  {
    "key": "interestratevoteonknifeedgeaheadofdecision",
    "title": "Interest rate vote on knife-edge ahead of decision",
    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
@@ -162,6 +747,33 @@
    "outlet": "BBC Business",
    "feed_region": "uk",
    "published": "2026-12-17T00:07:29+00:00"
+  },
+  {
+   "key": "howtrumpstariffsarereshapingtheirishwhiskeysalesmarket",
+   "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+   "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-17T00:01:02+00:00"
+  },
+  {
+   "key": "degieitculturecreativityconnectinnovationandinvestmenttofutureofhomeen",
+   "title": "DEGI, EIT Culture & Creativity connect innovation and investment to future of Home Entertainment",
+   "summary": "DEGI: The Digital Entertainment Group International is highlighting the role of cross-sector collaboration in unlocking new opportunities for Home Entertainment following the contribution of strategic partner EIT Culture & Creativity to its 2026 European Roadshow programme. Introduced as a new sponsor and strategic...",
+   "link": "https://www.advanced-television.com/2026/12/17/degi-eit-culture-creativity-connect-innovation-and-investment-to-future-of-home-entertainment/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T00:00:56+00:00"
+  },
+  {
+   "key": "socketsrisingjoysignmoutocreateverticalmicroanime",
+   "title": "Sockets, RisingJoy sign MOU to create vertical micro-anime",
+   "summary": "Sockets has signed a memorandum of understanding (MOU) with RisingJoy, a Singapore-based vertical IP house and international distributor specialising in micro-entertainment. Together they will adapt Japanese manga and light novels for audiences around the world. The partnership will focus mainly on vertical micro...",
+   "link": "https://www.advanced-television.com/2026/12/17/sockets-risingjoy-sign-mou-to-create-vertical-micro-anime/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-17T00:00:44+00:00"
   },
   {
    "key": "hbomaxtostreamharrypotterwithsignlanguage",
@@ -265,6 +877,15 @@
   {
    "key": "fintechvcribbitcapitaleyes15bacrossthreenewfunds",
    "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+   "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-16T22:40:04+00:00"
+  },
+  {
+   "key": "fintechvcribbitcapitaleyes15bacross3newfunds",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
    "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
    "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
    "outlet": "TechCrunch",
@@ -495,6 +1116,15 @@
    "outlet": "CNET News",
    "feed_region": "global",
    "published": "2026-12-16T21:35:34+00:00"
+  },
+  {
+   "key": "newbbc150licencefeeplanforeveryhouseholdsetoutbyculturesecretary",
+   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-16T21:27:42+00:00"
   },
   {
    "key": "rainnotesdecember16",
@@ -6840,6 +7470,15 @@
    "outlet": "Hollywood Reporter",
    "feed_region": "americas",
    "published": "2026-12-14T21:30:08+00:00"
+  },
+  {
+   "key": "businessdaily",
+   "title": "Business Daily",
+   "summary": "Billions are left unspent on gift cards worldwide. But who profits?",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-14T21:30:00+00:00"
   },
   {
    "key": "bignumbersbigmoneyglobalreachlibsyns2026podcaststats",
@@ -25389,636 +26028,6 @@
    "outlet": "C21Media",
    "feed_region": "uk",
    "published": "2026-12-07T10:35:26+00:00"
-  },
-  {
-   "key": "skydancemediawanagreefiveyearscriptedproductiondeal",
-   "title": "Skydance, Mediawan agree five-year scripted production deal",
-   "summary": "US media group Skydance and French production giant Mediawan have signed a five-year partnership to develop and produce scripted series across seven territories. Under the agreement, David Ellison's Sk...",
-   "link": "https://www.c21media.net/news/skydance-mediawan-agree-five-year-scripted-production-deal/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T10:31:46+00:00"
-  },
-  {
-   "key": "radioremainsthemostreliableplayforlocalsportsfans",
-   "title": "Radio Remains the Most Reliable Play for Local Sports Fans",
-   "summary": "Rights deals may keep fans in a streaming platform shell game, and the reliable solution for hometown fans remains the weekly radio broadcast. New research from Crowd React Media shows AM/FM still out-pulls podcasts for sports audio, even with a younger audience.",
-   "link": "https://radioink.com/2026/12/07/crowd-react-media-state-of-sports-media-2026-am-fm-radio/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:30:16+00:00"
-  },
-  {
-   "key": "whatthedec17fccvotemeansforlocalbroadcastersandwhattoaskfornext",
-   "title": "What The Dec. 17 FCC Vote Means For Local Broadcasters And What To Ask For Next",
-   "summary": "The old regulatory framework is giving way to case-by-case review. Broadcasters should welcome the flexibility but also push for the regulatory predictability necessary to make meaningful, long-term investments. The post What The Dec. 17 FCC Vote Means For Local Broadcasters And What To Ask For Next appeared first...",
-   "link": "https://tvnewscheck.com/business/article/what-the-dec-17-fcc-vote-means-for-local-broadcasters-and-what-to-ask-for-next/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:30:00+00:00"
-  },
-  {
-   "key": "radiosseasonofgivingtallypasses6mafterweekfive",
-   "title": "Radio’s Season of Giving Tally Passes $6M After Week Five",
-   "summary": "Radio's Season of Giving Tally crossed a milestone in week five as stations closed out Thanksgiving drives and turned to Giving Tuesday. Record-setting radiothons in Detroit, the Bay Area, and La Crosse led a week of food, hospital, and wish-granting campaigns from coast to coast.",
-   "link": "https://radioink.com/2026/12/07/radios-2026-season-of-giving-tally-6m-after-week-five/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:28:09+00:00"
-  },
-  {
-   "key": "inflationraisesradiosfccfeesfor2027",
-   "title": "Inflation Raises Radio’s FCC Fees For 2027",
-   "summary": "Cost-of-living increases have hit grocery stores, utilities, and retail. Now broadcasters will feel that pain with their FCC filings. The Commission's new inflation adjustment lifts every AM and FM application fee, with renewals and call sign changes seeing steep jumps.",
-   "link": "https://radioink.com/2026/12/07/inflation-raises-radios-fcc-fees-for-2027/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:27:00+00:00"
-  },
-  {
-   "key": "whatisyourbuyerreadytotalkabout",
-   "title": "What Is Your Buyer Ready to Talk About?",
-   "summary": "(Loyd Ford) A local business owner says, “We’re already doing some advertising.” The temptation is to tell them what your stations can do. Try asking what they wanted their advertising to accomplish and how they know whether it’s working. Their answer tells you where to begin.",
-   "link": "https://radioink.com/2026/12/07/loyd-ford-what-is-your-buyer-ready-to-talk-about/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:25:00+00:00"
-  },
-  {
-   "key": "analysisyoutubeviewingovertakesfreetoairbroadcastacrosseuropeanmajorma",
-   "title": "Analysis: YouTube viewing overtakes free-to-air broadcast across European major markets",
-   "summary": "Ampere Analysis surveyed internet users aged 18–64, counting both broadcasters’ linear channels and their on-demand services The post Analysis: YouTube viewing overtakes free-to-air broadcast across European major markets appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/media-consumption/analysis-youtube-viewing-overtakes-free-to-air-broadcast-across-european-major-markets",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-07T10:20:58+00:00"
-  },
-  {
-   "key": "tensionsflareinpaneldebateaboutairegulationandethicsinthecreativeindus",
-   "title": "Tensions flare in panel debate about AI regulation and ethics in the creative industries",
-   "summary": "Execs clashed during an industry panel at Content London last week over the urgency of AI regulation and who bears responsibility for ethical technology use in film and television. Strong differences o...",
-   "link": "https://www.c21media.net/news/tensions-flare-in-panel-debate-about-ai-regulation-and-ethics-in-the-creative-industries/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T10:20:06+00:00"
-  },
-  {
-   "key": "itvopensupprogrammaticsaleswithindexexchangepartnership",
-   "title": "ITV Opens Up Programmatic Sales with Index Exchange Partnership",
-   "summary": "UK broadcaster ITV announced this morning that it has chosen Index Exchange as its supply-side partner, powering programmatic sales of inventory across ITV's own ad-funded streaming service ITVX. Simultaneously, ITV has unveiled a partnership with streaming TV business Roku to sell its ad inventory in the UK, and...",
-   "link": "https://videoweek.com/2026/12/07/itv-opens-up-programmatic-sales-with-index-exchange-partnership/",
-   "outlet": "VideoWeek",
-   "feed_region": "uk",
-   "published": "2026-12-07T10:15:55+00:00"
-  },
-  {
-   "key": "beholdabluescreenofbusstop",
-   "title": "Behold a Blue Screen of Bus Stop",
-   "summary": "It wasn't me. I just drive the bus",
-   "link": "https://www.theregister.com/offbeat/2026/12/07/behold-a-blue-screen-of-bus-stop/5314713",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T10:15:00+00:00"
-  },
-  {
-   "key": "mindykalinglaughsoffcommentsaboutherglp1weightlossinrosnewcampaign",
-   "title": "Mindy Kaling Laughs Off Comments About Her GLP-1 Weight Loss in Ro’s New Campaign",
-   "summary": "Mindy Kaling speaks publicly about her GLP-1 use for the first time as Ro's newest celebrity patient ambassador.",
-   "link": "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:00:00+00:00"
-  },
-  {
-   "key": "whatdoesreasonableprivacymeanintheeraofbigdata",
-   "title": "What does “reasonable” privacy mean in the era of big data?",
-   "summary": "Plus: How to secure your company in this cyber-insecurity crisis. The post What does “reasonable” privacy mean in the era of big data? first appeared on BetaKit .",
-   "link": "https://betakit.com/what-does-reasonable-privacy-mean-in-the-era-of-big-data/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-07T10:00:00+00:00"
-  },
-  {
-   "key": "byronallenrebrandinglocalnowottplatformasbuzzfeedtv",
-   "title": "Byron Allen rebranding Local Now OTT platform as BuzzFeed TV",
-   "summary": "US media mogul Byron Allen is rebranding his Local Now streaming platform as BuzzFeed TV, having taken control of the millennial-skewing digital publisher earlier this year. With the rebrand taking eff...",
-   "link": "https://www.c21media.net/news/byron-allen-rebranding-local-now-ott-platform-as-buzzfeed-tv/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:59:38+00:00"
-  },
-  {
-   "key": "threenonexecutivedirectorstoleavechannel4inearly2027",
-   "title": "Three non-executive directors to leave Channel 4 in early 2027",
-   "summary": "Channel 4 is shaking up its line-up of non-executive directors, with Tom Adeyoola, Sebastian James and Debbie Wosskow OBE departing in early 2027. The UK commercially funded public service broadcaster ...",
-   "link": "https://www.c21media.net/news/three-non-executive-directors-to-leave-channel-4-in-early-2027/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:52:06+00:00"
-  },
-  {
-   "key": "ebulauncheslatestphaseofitsaimtoshapeasharedmediaecosystem",
-   "title": "EBU launches latest phase of its aim to shape a shared media ecosystem",
-   "summary": "Building on two recent studies, the EBU has set a strategic aim to strengthen cooperation, resilience and digital sovereignty through a shared ecosystem for European media The post EBU launches latest phase of its aim to shape a shared media ecosystem appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/ip-migration/ebu-launches-latest-phase-of-its-aim-to-shape-a-shared-media-ecosystem",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:50:15+00:00"
-  },
-  {
-   "key": "troubadourstudiossettooperatenewscottishfacilityrevealsplansforextraso",
-   "title": "Troubadour Studios set to operate new Scottish facility, reveals plans for extra sound stage",
-   "summary": "Stirling Council has invested £16 million to redevelop the 34-acre former Ministry of Defence site The post Troubadour Studios set to operate new Scottish facility, reveals plans for extra sound stage appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/production-post/troubadour-studios-set-to-operate-new-scottish-faciltity-reveals-plans-for-extra-sound-stage",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:48:56+00:00"
-  },
-  {
-   "key": "newzealandpodcastawardsannouncewinners",
-   "title": "New Zealand Podcast Awards announce winners",
-   "summary": "Something different - perhaps a podcast from a ten year-old?. Sponsored by David Senra. David Senra: Conversations with the greatest living founders like Sam Altman, Michael Dell, Daniel Ek and Tobi Lütke. Listen now https://podnews.net/cc/3862 Visit https://podnews.net/update/nz-podcast-awards-win-26 for the story...",
-   "link": "https://podnews.net/update/nz-podcast-awards-win-26",
-   "outlet": "Podnews",
-   "feed_region": "global",
-   "published": "2026-12-07T09:43:11+00:00"
-  },
-  {
-   "key": "exclusiveentertainmenttonightintrainingmodeaheadofawardsseason",
-   "title": "Exclusive: Entertainment Tonight ‘In Training Mode’ Ahead of Awards Season",
-   "summary": "This is the first time a topic-style brand campaign has been developed for the entertainment news magazine show.",
-   "link": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-07T09:43:01+00:00"
-  },
-  {
-   "key": "researchyoutubeonlyviewersoutnumberbroadcastonlyineurope",
-   "title": "Research: YouTube-only viewers outnumber broadcast-only in Europe",
-   "summary": "The proportion of viewers watching YouTube without using local free-to-air broadcast services has nearly doubled since 2019. Over the same period, the share using those broadcast services without watching YouTube fell by nine percentage points, according to research from Ampere Analysis. A Q3 2026 survey asked...",
-   "link": "https://www.advanced-television.com/2026/12/07/research-youtube-only-viewers-outnumber-broadcast-only/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:37:58+00:00"
-  },
-  {
-   "key": "bbconthebrink",
-   "title": "BBC on the brink?",
-   "summary": "Is the BBC on the brink of a new funding regime? Here’s hoping. The newspapers here say PM Andy Burnham is about to make up his mind on what to put into a White Paper that will propose how the national public broadcaster is to be funded over the next ten-year charter. Burnham has said […]",
-   "link": "https://www.advanced-television.com/2026/12/07/bbc-on-the-brink/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:33:31+00:00"
-  },
-  {
-   "key": "claudeandchumsmathmanglinganticswillchangenotkillencryptionandmathemat",
-   "title": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
-   "summary": "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex",
-   "link": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T09:33:00+00:00"
-  },
-  {
-   "key": "distilleriessaytaxrisesforcingthemtochangehowtheywork",
-   "title": "Distilleries say tax rises forcing them to change how they work",
-   "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:30:42+00:00"
-  },
-  {
-   "key": "francedisneyofferforligue1rightsdeemedtoolow",
-   "title": "France: Disney+ offer for Ligue 1 rights deemed too low",
-   "summary": "The French Professional Football League (LFP) has decided to continue discussions with interested parties in the coming days, after Disney+ offered a reported €280 million per year for Ligue 1 broadcast rights in the country – higher than beIN Sports. The Qatari pay-TV outfit is said to have submitted between €220...",
-   "link": "https://www.advanced-television.com/2026/12/07/france-disney-offer-for-ligue-1-rights-deemed-too-low/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:30:04+00:00"
-  },
-  {
-   "key": "sphereabacussrocketboosterlaunchesthreeyoutubechannelshiresfromlittled",
-   "title": "Sphere Abacus’s Rocket Booster launches three YouTube channels, hires from Little Dot",
-   "summary": "Rocket Booster, the digital distribution rights experts recently acquired by Bell Media's Sphere Abacus, is launching three new owned-and-operated YouTube channels. The three factual-focused channels w...",
-   "link": "https://www.c21media.net/news/sphere-abacuss-rocket-booster-launches-three-youtube-channels-hires-from-little-dot/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:30:03+00:00"
-  },
-  {
-   "key": "ukcreativeindustriesmustnotbecollateraldamageinbbcfundingfightwarnsbec",
-   "title": "UK creative industries must not be collateral damage in BBC funding fight, warns Bectu",
-   "summary": "UK media and entertainment union Bectu has warned that political party Reform UK's plans to defund the BBC would be a “crippling blow” to the nation's creative industries. Outgoing Bectu head Phili...",
-   "link": "https://www.c21media.net/news/uk-creative-industries-must-not-be-collateral-damage-in-bbc-funding-fight-warns-bectu/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:28:17+00:00"
-  },
-  {
-   "key": "survey75oflowincomehouseholdsopposefreeviewswitchoff",
-   "title": "Survey: 75% of low-income households oppose Freeview switch-off",
-   "summary": "As families prepare to gather around the TV this Christmas, three-quarters (75 per cent) of people on low incomes or without reliable internet access oppose switching off terrestrial television in 2034, according to research from the Digital Poverty Alliance (DPA). Four in five (80 per cent) said they would not be...",
-   "link": "https://www.advanced-television.com/2026/12/07/survey-75-of-low-income-households-oppose-freeview-switch-off/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:23:08+00:00"
-  },
-  {
-   "key": "skydancemediawansignscriptedproductiondeal",
-   "title": "Skydance, Mediawan sign scripted production deal",
-   "summary": "Skydance and Mediawan have announced a multi-year partnership to develop and produce scripted series across Europe and the UK, Mexico and Australia. Under the five-year deal, Skydance will work closely with Mediawan’s portfolio of companies in seven territories: the UK, France, Germany, Italy, Spain, Mexico and...",
-   "link": "https://www.advanced-television.com/2026/12/07/skydance-mediawan-sign-scripted-production-deal/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:14:02+00:00"
-  },
-  {
-   "key": "areyoualreadyspendingtoomuchhereshowtostop",
-   "title": "Are you already spending too much? Here's how to stop",
-   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:11:39+00:00"
-  },
-  {
-   "key": "talpastudiossingwithmesecuresfirstinternationalcommissioninitaly",
-   "title": "Talpa Studios’ Sing With Me secures first international commission in Italy",
-   "summary": "Italian commercial broadcaster Mediaset has ordered a primetime adaptation of Dutch format Sing With Me for Canale 5 following its strong performance in the Netherlands. The move represents the first i...",
-   "link": "https://www.c21media.net/news/talpa-studios-sing-with-me-secures-first-international-commission-in-italy/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:10:08+00:00"
-  },
-  {
-   "key": "warningticketpriceswillriseifmorebudgetairlinescollapse",
-   "title": "Warning ticket prices will rise if more budget airlines collapse",
-   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:09:20+00:00"
-  },
-  {
-   "key": "postquantumcryptographywhenbroadcastersshouldcareandwhentheyshouldnt",
-   "title": "Post-quantum cryptography: when broadcasters should care, and when they shouldn’t",
-   "summary": "As post-quantum cryptography becomes an immediate priority, broadcasters must secure contribution networks and data streams against future decryption threats The post Post-quantum cryptography: when broadcasters should care, and when they shouldn’t appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/media-delivery/post-quantum-cryptography-when-broadcasters-should-care-and-when-they-shouldnt",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:04:21+00:00"
-  },
-  {
-   "key": "mattiasolssononhow100knivesfounditscuttingedge",
-   "title": "Mattias Olsson on how 100 Knives found its cutting edge",
-   "summary": "Swedish unscripted pioneer Mattias Olsson worked on Expedition Robinson before going on to launch dozens of formats and several companies. Now at Mastiff Sweden, he discusses new show 100 Knives and wh...",
-   "link": "https://www.c21media.net/department/creative-leadership-insights/mattias-olsson-on-how-100-knives-found-its-cutting-edge/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T09:00:44+00:00"
-  },
-  {
-   "key": "powerisntenoughtheshifttoaiinferencemeansenterprisesneedtofocusonmaxim",
-   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
-   "summary": "SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for efficient AI operation",
-   "link": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T09:00:00+00:00"
-  },
-  {
-   "key": "willmorebudgetairlinesgobustandticketpricesgoup",
-   "title": "Will more budget airlines go bust and ticket prices go up?",
-   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T08:56:57+00:00"
-  },
-  {
-   "key": "anjalipatilsanahatfilmsfollowsbusanwinnerselviwithscificrimethrilleran",
-   "title": "Anjali Patil’s Anahat Films Follows Busan Winner ‘Selvi’ With Sci-Fi, Crime Thriller and Documentaries (EXCLUSIVE)",
-   "summary": "Fresh off the festival run of Tamil-language film “Selvi,” Anjali Patil’s Indian outfit Anahat Films has set out its next slate, pairing sci-fi feature “Average Girl” and crime thriller “Goliath” with two documentaries from India, “Songs and Sequins” and “A Tree Under a Mountain.” Directed by Sailesh Rathnakumar,...",
-   "link": "https://variety.com/2026/film/news/anjali-patil-anahat-films-new-slate-1236967483/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T08:43:20+00:00"
-  },
-  {
-   "key": "spendingtoomuchalreadythismonthhereare3waystostop",
-   "title": "Spending too much already this month? Here are 3 ways to stop",
-   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T08:43:14+00:00"
-  },
-  {
-   "key": "skydanceteamswithmediawantoproducetvdramasacross7markets",
-   "title": "Skydance Teams With Mediawan to Produce TV Dramas Across 7 Markets",
-   "summary": "The deal, announced Monday, will see Skydance team with the 'Adolescence' and 'Slow Horses' outfit to develop and produce local scripted series in the U.K., France, Germany, Italy, Spain, Mexico and Australia.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/skydance-mediawan-team-to-produce-international-tv-dramas-1236770540/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-07T08:27:47+00:00"
-  },
-  {
-   "key": "spidermanbeyondthespiderversetrailerseesmilesmoralesinthewronguniverse",
-   "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father",
-   "summary": "The final installment in the 'Spider-Verse' trilogy hits theaters on June 18, 2027.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-07T08:23:32+00:00"
-  },
-  {
-   "key": "ukglobalscreenfunddoublesdownongrowth",
-   "title": "UK Global Screen Fund doubles down on growth",
-   "summary": "Created to help plug the gap left by the UK’s exit from Creative Europe, the UK Global Screen Fund has more than doubled its budget. C21 looks at what it has backed and where the new money is goi...",
-   "link": "https://www.c21media.net/department/fundamentals/uk-global-screen-fund-more-than-doubled/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-07T07:40:52+00:00"
-  },
-  {
-   "key": "koreaboxofficemysterythrillerwhiteblastcrossesonemillionadmissionstoho",
-   "title": "Korea Box Office: Mystery Thriller ‘White Blast’ Crosses One Million Admissions to Hold Top Spot Over ‘Crayon Shin-chan’",
-   "summary": "Showbox’s snowbound mystery thriller “White Blast” retained the No. 1 position at the South Korean box office over the weekend of Dec. 4–6, claiming its third consecutive weekend crown while crossing the one million admissions milestone. According to data from KOBIS, the tracking service operated by the Korean Film...",
-   "link": "https://variety.com/2026/film/box-office/korea-box-office-white-blast-crayon-shin-chan-1236967464/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T07:38:27+00:00"
-  },
-  {
-   "key": "techiereadthemanualandlearnedhowtoanonymouslytrollahorribleboss",
-   "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
-   "summary": "Even other managers thought this was not unreasonable",
-   "link": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T07:34:00+00:00"
-  },
-  {
-   "key": "exolaplexceoamandabaldwinjoinsunileverasbeautyandpersonalcarecgmo",
-   "title": "Ex-Olaplex CEO Amanda Baldwin Joins Unilever as Beauty and Personal Care CGMO",
-   "summary": "Amanda Baldwin, also previously CEO of Supergoop, will start in January 2027 as the CPG giant reorganizes.",
-   "link": "https://www.adweek.com/brand-marketing/ex-olaplex-ceo-amanda-baldwin-joins-unilever-as-beauty-and-personal-care-cgmo/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-07T07:28:31+00:00"
-  },
-  {
-   "key": "chinaboxofficedcsclayfacetakestopspotaheadofdisneyshexedinsluggishmark",
-   "title": "China Box Office: DC’s ‘Clayface’ Takes Top Spot Ahead of Disney’s ‘Hexed’ in Sluggish Market",
-   "summary": "Warner Bros. Pictures’ DC Studios body-horror thriller “Clayface” climbed to first place at the mainland China box office during the Dec. 4–6 weekend, grossing RMB15 million ($2.2 million) in its second weekend, according to data from Artisan Gateway. Directed by James Watkins (“Speak No Evil”) from a screenplay by...",
-   "link": "https://variety.com/2026/film/box-office/china-box-office-clayface-hexed-1236967460/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T07:05:35+00:00"
-  },
-  {
-   "key": "mediawanbosspierreantoinecaptononlandmarkskydancedealandbecominganatur",
-   "title": "Mediawan Boss Pierre-Antoine Capton on Landmark Skydance Deal and Becoming a ‘Natural Partner’ for Hollywood’s International Ambitions",
-   "summary": "After kicking off 2026 with the acquisition of Peter Chernin’s North Road, Mediawan is wrapping the year with a major international production deal with Skydance. While the financial terms of the five-year deal were not disclosed by the two companies, it’s worth noting that it’s Skydance’s first major strategic...",
-   "link": "https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T07:00:00+00:00"
-  },
-  {
-   "key": "eutelsatoneweblaunchdelayedtodec7",
-   "title": "Eutelsat OneWeb launch delayed to Dec 7",
-   "summary": "Paris-based satellite operator Eutelsat has slipped by 24 hours the first launch of its replacement programme for its OneWeb low Earth orbiting subsidiary. A SpaceX rocket is now expected to launch the first 32 satellites on Monday December 7th as part of the OneWeb constellation’s renewal programme. Eutelsat says...",
-   "link": "https://www.advanced-television.com/2026/12/07/eutelsat-oneweb-launch-delayed-to-dec-7/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T06:27:23+00:00"
-  },
-  {
-   "key": "isave10kayearinchildcarebycrossingtheborder",
-   "title": "I save £10k a year in childcare by crossing the border",
-   "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
-   "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T06:19:22+00:00"
-  },
-  {
-   "key": "dovereturnstosuperbowl61withamessageaboutrealbeauty",
-   "title": "Dove Returns to Super Bowl 61 With a Message About Real Beauty",
-   "summary": "The Unilever brand tells ADWEEK its fourth consecutive Big Game ad will feature dozens of real women.",
-   "link": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-07T06:00:00+00:00"
-  },
-  {
-   "key": "hardwareshortagessawdocusignshift300tbfromonpremtothecloud",
-   "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
-   "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope",
-   "link": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T05:50:29+00:00"
-  },
-  {
-   "key": "rampothinenirevealstitlefirstglimpseofdirectorialdebutwithriteishdeshm",
-   "title": "Ram Pothineni Reveals Title, First Glimpse of Directorial Debut With Riteish Deshmukh, Jackie Shroff (EXCLUSIVE)",
-   "summary": "Telugu cinema star Ram Pothineni has unveiled the title and a first look for his directorial debut, which will be called “Eka Vrika – The Story of a Lone Wolf.” The psychological action thriller, which he has also written and headlines, is now scheduled to hit theaters in summer 2027. The film features BRiteish...",
-   "link": "https://variety.com/2026/film/news/ram-pothineni-title-first-glimpse-directorial-debut-1236967146/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:37:00+00:00"
-  },
-  {
-   "key": "varietyscores13firstplacewinsatthe19thannualnationalartsandentertainme",
-   "title": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
-   "summary": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles Press Club on Sunday night in downtown Los Angeles. Reporter Ethan Shanfeld earned no less than five trophies in top categories for his signature feature writing built around sharp...",
-   "link": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:22:44+00:00"
-  },
-  {
-   "key": "channel4endingtermswith4nonexecutivedirectors",
-   "title": "Channel 4 ending terms with 4 non-executive directors",
-   "summary": "Channel 4 has confirmed that, in mid-November, four non-executive directors – Tom Adeyoola, Alex Burford, Sebastian James and Debbie Wosskow – were informed that their terms of service would end in early 2027 at the conclusion of their fixed three-year term of service. ” […] we would like to thank [Adeyoola, James...",
-   "link": "https://www.advanced-television.com/2026/12/07/channel-4-ending-terms-with-4-non-executive-directors/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T05:15:01+00:00"
-  },
-  {
-   "key": "governmentpublishescreativeindustriesjobsplan",
-   "title": "Government publishes Creative Industries Jobs Plan",
-   "summary": "The UK government has published its Creative Industries Jobs Plan, setting out how government, businesses, trade unions and regional leaders will work together over the next three years to build “a skilled, resilient workforce in one of the UK’s fastest-growing sectors, creating pathways into high-quality creative...",
-   "link": "https://www.advanced-television.com/2026/12/07/government-publishes-creative-industries-jobs-plan/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T05:02:05+00:00"
-  },
-  {
-   "key": "loriflowerstoleadmentoringandinspiringwomeninradioasnewboardpresident",
-   "title": "Lori Flowers To Lead Mentoring and Inspiring Women In Radio As New Board President",
-   "summary": "Mentoring and Inspiring Women in Radio, a nonprofit focused on advancing female leadership in radio broadcasting, said Lori Flowers will become board president on Jan. 1, 2027. Flowers succeeds Sheila … The post Lori Flowers To Lead Mentoring and Inspiring Women In Radio As New Board President appeared first on TV...",
-   "link": "https://tvnewscheck.com/people/article/lori-flowers-to-lead-mentoring-and-inspiring-women-in-radio-as-new-board-president/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "mediabuyingbriefingsocialandsearcharesettorisein2027evenasglobaladspen",
-   "title": "Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools",
-   "summary": "Multiple forecasts suggest global investment in media to grow 7-8.5% next year, as historically high ad spend cools off.",
-   "link": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "ultabeautysignsonasthenflsfirstexclusivebeautyretailpartner",
-   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
-   "summary": "Ulta Beauty joins a growing number of retailers and brands with professional sports partnerships.",
-   "link": "https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "tiktoksimpressionsandcreatorledsalestelldifferentstories",
-   "title": "TikTok’s impressions and creator-led sales tell different stories",
-   "summary": "Creators and measurement companies are saying impressions are down, but creator sales are up. What odes this mean for the platform's future?",
-   "link": "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "performancectvisbullshitoverheardatthedigidayprogrammaticmarketingsumm",
-   "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
-   "summary": "Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers.",
-   "link": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "velocitymediagroupaimstoconsolidatesmalldoohplatformsandtapsjohnpartil",
-   "title": "Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO",
-   "summary": "The new company plans to consolidate and scale several DOOH firms into one sellable option to make it easier for agencies and brands.",
-   "link": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "outlet": "Digiday",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:01:00+00:00"
-  },
-  {
-   "key": "skydanceandmediawanstrikefiveyearinternationalscriptedproductiondeal",
-   "title": "Skydance and Mediawan Strike Five-Year International Scripted Production Deal",
-   "summary": "Skydance is teaming up with European production powerhouse Mediawan (“Adolescence,” “Slow Horses”) to ramp up its international scripted slate. The two companies have struck a five-year deal to develop and produce series across seven markets, in the U.K., France, Germany, Italy, Spain, Mexico and Australia....",
-   "link": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:00:00+00:00"
-  },
-  {
-   "key": "watchthegoldenglobesnominationslivestream",
-   "title": "Watch the Golden Globes Nominations Livestream",
-   "summary": "Cara Delevingne and Mike Colter will reveal the nominees early Monday morning.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/watch-2027-golden-globes-nominations-livestream-online-1236769197/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-07T05:00:00+00:00"
-  },
-  {
-   "key": "linustorvaldsplanstodragmyfeetonnextkernelduetoholidayfoodcomahibernat",
-   "title": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
-   "summary": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
-   "link": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T04:40:39+00:00"
-  },
-  {
-   "key": "itvagreesaddealswithindexexchangeroku",
-   "title": "ITV agrees ad deals with Index Exchange, Roku",
-   "summary": "ITV has announced that Index Exchange will be its Supply-Side Platform (SSP) partner, powering programmatic sales of advertising inventory on Roku and ITVX, ITV’s ad-funded, free streaming service. Index Exchange, am independent SSP powering intelligent decisioning, will exist alongside Planet V (ITV’s proprietary...",
-   "link": "https://www.advanced-television.com/2026/12/07/itv-agrees-ad-deals-with-index-exchange-roku/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T04:38:02+00:00"
-  },
-  {
-   "key": "californiaonlocationawardsfalloutfurthermisadventuresofcliffboothtaket",
-   "title": "California On Location Awards: ‘Fallout,’ ‘Further Mis-Adventures of Cliff Booth’ Take Top Honors",
-   "summary": "The Prime Video series “Fallout,” which relocated to California from New York, and Netflix’s “The Further Mis-Adventures of Cliff Booth,” which recreates the world of 1977 Hollywood, won four awards at the California On Location Awards Sunday. Location manager Mandi Dillon won Location Manager of the Year for...",
-   "link": "https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T04:30:00+00:00"
-  },
-  {
-   "key": "galileobroadwayreviewralesparzaledrockmusicalfallsshortoftheheavens",
-   "title": "‘Galileo’ Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens",
-   "summary": "The new musical “Galileo,” like the late astronomer’s hot-take on the cosmos, revolves around a central star. Raúl Esparza, returning to Broadway after a 12-year absence, duly makes up for lost time, turning more often than not directly toward the audience and belting with gruff abandon. Bask in his prickly...",
-   "link": "https://variety.com/2026/legit/reviews/galileo-broadway-review-raul-esparza-1236964843/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T04:30:00+00:00"
-  },
-  {
-   "key": "new23houradaywallstreettradingkicksoffinasia",
-   "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-   "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-07T04:25:00+00:00"
-  },
-  {
-   "key": "nielsenunveilsnewcompanystructure",
-   "title": "Nielsen unveils new company structure",
-   "summary": "Nielsen has announced a new organisational structure, which will bring together under a Nielsen parent company, four focused businesses: Nielsen, DV (formerly DoubleVerify), Gracenote and Jascent, a new AI-focused business. Nielsen will be led by CEO Karthik Rao, who held the same title for Nielsen previously....",
-   "link": "https://www.advanced-television.com/2026/12/07/nielsen-unveils-new-company-structure/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T04:15:57+00:00"
-  },
-  {
-   "key": "netflixunveilsslateofnewfamilycontent",
-   "title": "Netflix unveils slate of new family content",
-   "summary": "Netflix has announced a range of new kids and family content and games, including Eddie and the Beanstalk, a Sing holiday short, a new Mark Rober game, and a podcast from Salish Matter. “It’s been a huge year for Kids and Family stories on Netflix, and we can’t wait to keep that momentum going in […]",
-   "link": "https://www.advanced-television.com/2026/12/07/netflix-unveils-slate-of-new-family-content/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-07T04:14:13+00:00"
-  },
-  {
-   "key": "losjavisoninspiringanewgenerationofspanishfilmmakersandlabolanegrastar",
-   "title": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
-   "summary": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo doesn’t know if he’ll be watching the announcement in real time. “Let me see where I am going to be,” he says as he grabs his phone. Calvo and his creative partner and […]",
-   "link": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-07T03:44:35+00:00"
-  },
-  {
-   "key": "vmwaresuesriministreetforallegedlicensebreaches",
-   "title": "VMware sues Rimini Street for alleged license breaches",
-   "summary": "With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla",
-   "link": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-07T03:04:15+00:00"
-  },
-  {
-   "key": "marshalsbossonkayceduttonsdemonsandmidseasonromancepeoplearerootingfor",
-   "title": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
-   "summary": "The 'Yellowstone' spinoff ended with a major move in the relationship department for the widow played by Luke Grimes. Showrunner Spencer Hudnut weighs in on what comes next when the series returns in 2017.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-07T02:00:00+00:00"
   }
  ]
 }
