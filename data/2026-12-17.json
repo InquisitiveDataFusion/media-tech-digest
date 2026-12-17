@@ -1,0 +1,574 @@
+{
+  "schema": 1,
+  "iso": "2026-12-17",
+  "headline": "Major Regulatory Shifts Reshape Broadcasting Landscapes in the UK and North America",
+  "date_line": "Thursday 17 December 2026 · covering Mon 14 Dec to Wed 16 Dec",
+  "footer_note": "Built from 34 cited articles across 11 outlets. Written by gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.5-flash.",
+  "model": "gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-12-17T07:20:23+00:00",
+  "digest": {
+    "headline": "Major Regulatory Shifts Reshape Broadcasting Landscapes in the UK and North America",
+    "lead": "The United Kingdom has announced a universal household levy to fund the BBC alongside new streaming regulations. Meanwhile, the Canadian regulator the CRTC has overhauled broadcast carriage dispute rules and launched a rate review to address ongoing industry tensions.",
+    "glance": [
+      {
+        "text": "The BBC licence fee will be replaced by a universal 150 pound annual household levy from 2028.",
+        "section": "regulation",
+        "refs": [
+          1,
+          2,
+          3
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Ofcom will apply television-style content standards to Netflix, Disney+ and Prime Video starting in late 2027.",
+        "section": "regulation",
+        "refs": [
+          4,
+          5,
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The BBC plans to move its primary headquarters outside London and open iPlayer to rival British broadcasters.",
+        "section": "tech",
+        "refs": [
+          7,
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Freely has officially become a regulated Electronic Programme Guide under Ofcom's existing regulatory framework.",
+        "section": "regulation",
+        "refs": [
+          9,
+          10
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sky's NOW streaming service has launched on Titan OS smart TVs across the UK, Ireland and Italy.",
+        "section": "tech",
+        "refs": [
+          11,
+          12
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "HBO Max has expanded its distribution by launching on YouTube Primetime Channels in the UK.",
+        "section": "deals",
+        "refs": [
+          13
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Virgin Media O2 reported a 12 percent increase in broadband traffic during 2026.",
+        "section": "audience",
+        "refs": [
+          14
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The CRTC has introduced mandatory mediation and arbitration timelines for television carriage negotiations while launching a rate review.",
+        "section": "regulation",
+        "refs": [
+          15,
+          16
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Disney+ and Hulu are adding monthly rotating selections of Hallmark films, beginning with holiday titles.",
+        "section": "deals",
+        "refs": [
+          17
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Disney+ is incorporating fan and creator TikTok videos, starting with content related to Avengers: Doomsday.",
+        "section": "deals",
+        "refs": [
+          18,
+          19
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Nielsen reported a 20 per cent lift in radio audience figures following the adoption of one-minute PPM qualifiers.",
+        "section": "radio",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Former AI researchers claimed OpenAI and Anthropic relaxed safety protocols due to commercial competition.",
+        "section": "tech",
+        "refs": [
+          21
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Hubbard Media will expand Eastlan Ratings across its entire radio footprint starting in 2027.",
+        "section": "radio",
+        "refs": [
+          22
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Comcast is considering renaming its Peacock streaming platform as part of a wider corporate restructuring.",
+        "section": "deals",
+        "refs": [
+          23
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The UK government has abandoned plans for a Netflix tax in favour of a universal household levy. This new 150 pound charge will apply to every UK household regardless of whether they own a television.",
+          "Ofcom is set to gain significant new powers over global streaming services. Major platforms must comply with new codes regarding impartiality and programme standards by December 2027.",
+          "Freely has also been brought under Ofcom regulation as a designated Electronic Programme Guide. All channels on the platform must hold appropriate licences by October 2027."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "The BBC is preparing for a major technological overhaul during the next Charter period. This includes moving its headquarters out of London and opening the iPlayer platform to other British content providers.",
+          "Streaming distribution continues to expand through new hardware partnerships. Sky has integrated its NOW service into Titan OS for Philips and Sharp televisions.",
+          "Samsung TV Plus is growing its free ad-supported offering in the UK market. New additions include a dedicated Ligue 1 football channel and expanded Kardashian-themed content."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "Data consumption in the UK reached new heights in 2026. Virgin Media O2 recorded a 12 percent rise in broadband traffic and a 26 percent jump in mobile data use.",
+          "Streaming services are introducing new accessibility features for major releases. HBO Max will offer British Sign Language versions of its Harry Potter series simultaneously with the standard episodes.",
+          "Terrestrial television remains a target for digital-first brands. The factual service wedotv Big Stories has transitioned from an internet-only stream to a broadcast channel on Freeview."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "The government has ruled out introducing advertising to BBC radio and audio services. This decision was confirmed in the Charter Review White Paper.",
+          "BBC Radio 4 has announced its line-up of Christmas guest editors for the Today programme. Participants include Heston Blumenthal and Jacqueline Wilson.",
+          "Commercial sports radio is expanding its live coverage. talkSPORT has secured rights for England's cricket tour of South Africa with Jimmy Anderson joining the commentary team."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The Canadian Radio-television and Telecommunications Commission has updated its dispute resolution framework for commercial television negotiations. The changes introduce mandatory mediation and arbitration timelines for disputes between programming services and distribution undertakings.",
+          "The regulator has also opened public consultations regarding emergency alert targeting and an operational plan for the Indigenous Music Fund. Separately, the US Federal Communications Commission is preparing to vote on radio broadcast ownership rules, supported by the National Association of Broadcasters."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Streaming platforms are expanding content partnerships to drive engagement. Disney+ and Hulu have agreed to stream rotating monthly selections of Hallmark movies. Disney+ is also integrating TikTok user videos into its platform, beginning with coverage of Avengers: Doomsday.",
+          "Comcast is evaluating a name change for its Peacock streaming service during a larger corporate restructuring. Meanwhile, global advertiser Unilever has put its 5.6 billion dollar media account up for review, with MediaSense assisting the process."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "CBS soap opera Beyond the Gates reached a record audience average of 1.864 million viewers between 30 November and 4 December. The show narrowly surpassed General Hospital in total viewership for the first time.",
+          "NBC broadcast a live celebration special that drew 4.7 million viewers across its broadcast network and Peacock platform. In Canada, CBC expressed encouragement over initial viewer figures for its updated Hockey Night in Canada broadcasts featuring the PWHL."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "Early data from Nielsen shows that moving to a one-minute PPM qualifier generates a 20 per cent lift in reported radio audiences. The increase stems primarily from existing listeners spending longer with stations.",
+          "Hubbard Media will introduce Eastlan Ratings across all its radio markets in 2027, including Chicago, Seattle, and the Twin Cities. The broadcaster will continue using Nielsen Audio alongside the new measurement service."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Sworn statements from former researchers at OpenAI and Anthropic allege that both companies compromised internal AI safety standards under market pressures.",
+          "Google has released its new Gemini AI agent for free. The automated tool can draft emails, manage schedules, and place phone calls to businesses on behalf of users."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Jennifer Prince, head of commercial partnerships, The Walt Disney Company",
+        "refs": [
+          24
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Carlyn Klebuc, founder, Water Tower Studios",
+        "refs": [
+          25
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Faye Dicker, commercial voice coach, Bristol Academy of Voice Acting",
+        "refs": [
+          26
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Rima Ahmed, presenter, BBC 5 Live Lates",
+        "refs": [
+          27
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Carlyn Klebuc and Rachel Goldstein-Couto, departing executives at Bell Media, launching independent production company Water Tower Studios",
+        "refs": [
+          28,
+          29
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Alex Kurtzman, executive producer, leaving CBS Studios at the end of the year upon completion of his overall deal",
+        "refs": [
+          30
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Mark Starowicz, veteran producer, named 2027 CBC News Hall of Fame inductee",
+        "refs": [
+          31
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "25 Dec 2026",
+        "text": "Harry Potter and the Philosopher's Stone series premieres on HBO Max with sign language support",
+        "refs": [
+          13,
+          32
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "01 Jan 2027",
+        "text": "The Traitors season five and two iPlayer exclusives launch on the BBC",
+        "refs": [
+          33
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "Mar 2027",
+        "text": "Rima Ahmed begins presenting late nights on BBC 5 Live",
+        "refs": [
+          27
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "Oct 2027",
+        "text": "All channels on Freely must hold an Ofcom licence",
+        "refs": [
+          34
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "16 Dec 2027",
+        "text": "New Ofcom content standards for major streaming services come into force",
+        "refs": [
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "2028",
+        "text": "Universal household levy replaces the BBC licence fee",
+        "refs": [
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "2027",
+        "text": "Hubbard Media brings Eastlan Ratings to its complete radio market footprint",
+        "refs": [
+          22
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027",
+        "text": "Mark Starowicz to be formally inducted into the CBC News Hall of Fame",
+        "refs": [
+          31
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "BBC licence fee to be replaced with £150 household levy after ‘Netflix tax’ plan scrapped",
+      "link": "https://www.c21media.net/news/bbc-licence-fee-to-be-replaced-with-150-household-levy-after-netflix-tax-plan-scrapped/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "BBC licence fee to be replaced by £150 universal household levy",
+      "link": "https://www.broadbandtvnews.com/2026/12/16/bbc-licence-fee-to-be-replaced-by-150-universal-household-levy/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "Burnham confirms £150 universal BBC levy for all UK households",
+      "link": "https://www.broadbandtvnews.com/2026/12/16/burnham-confirms-150-universal-bbc-levy-for-all-uk-households/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "Ofcom introduces TV-style content rules for Netflix, Prime Video and Disney+",
+      "link": "https://www.broadbandtvnews.com/2026/12/16/ofcom-introduces-tv-style-content-rules-for-netflix-prime-video-and-disney/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Ofcom sets new standards for streamers",
+      "link": "https://www.advanced-television.com/2026/12/16/ofcom-sets-new-standards-for-streamers/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Ofcom extends impartiality rules to major streamers",
+      "link": "https://radiotoday.co.uk/2026/12/ofcom-extends-impartiality-rules-to-major-streamers/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "BBC iPlayer to open to rival networks; staff to relocate",
+      "link": "https://www.broadbandtvnews.com/2026/12/16/bbc-iplayer-to-open-to-rival-broadcasters-staff-to-relocate/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "BBC to move HQ out of London during the next Charter period",
+      "link": "https://www.tvbeurope.com/business/nandy-bbc-to-move-hq-out-of-london-during-the-charter-period",
+      "outlet": "TVBEurope",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "Freely gains regulated EPG status in IPTV milestone",
+      "link": "https://www.broadbandtvnews.com/2026/12/15/freely-gains-regulated-epg-status-in-iptv-milestone/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 10,
+      "title": "Freely becomes Regulated EPG",
+      "link": "https://www.advanced-television.com/2026/12/15/freely-becomes-regulated-epg/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 11,
+      "title": "Sky’s NOW launches on Titan OS smart TVs in three markets",
+      "link": "https://www.broadbandtvnews.com/2026/12/15/skys-now-launches-on-titan-os-smart-tvs-in-three-markets/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 12,
+      "title": "Sky’s NOW streaming service on Titan OS",
+      "link": "https://www.advanced-television.com/2026/12/15/skys-now-streaming-service-on-titan-os/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 13,
+      "title": "HBO Max expands YouTube Primetime Channels partnership to Europe and Australia",
+      "link": "https://www.broadbandtvnews.com/2026/12/16/hbo-max-expands-youtube-primetime-channels-partnership-to-europe-and-australia/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 14,
+      "title": "Virgin Media O2: Broadband traffic up 12% in 2026",
+      "link": "https://www.advanced-television.com/2026/12/15/virgin-media-o2-broadband-traffic-up-12-in-2026/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 15,
+      "title": "CRTC overhauls TV carriage dispute rules, launches rate review",
+      "link": "https://broadcastdialogue.com/crtc-overhauls-tv-carriage-dispute-rules-launches-rate-review/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "CRTC makes mediation and arbitration during carriage disputes mandatory",
+      "link": "https://cartt.ca/crtc-makes-mediation-and-arbitration-in-carriage-disputes-mandatory/",
+      "outlet": "Cartt.ca",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Hallmark Movies Come to Disney+ And Hulu",
+      "link": "https://tvnewscheck.com/programming/article/hallmark-movies-come-to-disney-and-hulu/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "TikTok Creators Bring ‘Avengers: Doomsday’ Videos to Disney Plus",
+      "link": "https://www.cnet.com/tech/services-and-software/tiktok-avengers-doomsday-videos-disney-plus/",
+      "outlet": "CNET News",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "outlet": "TechCrunch",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Nielsen’s One-Minute PPM Data Arrives With a 20% Lift",
+      "link": "https://radioink.com/2026/12/16/nielsens-one-minute-ppm-data-arrives-with-a-20-lift/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "outlet": "TechCrunch",
+      "region": "americas"
+    },
+    {
+      "ref": 22,
+      "title": "Hubbard Adds Eastlan Ratings in All Its Radio Markets",
+      "link": "https://radioink.com/2026/12/16/hubbard-media-that-connects-eastlan-ratings-eight-markets-nielsen/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 23,
+      "title": "Comcast Weighs Peacock Name Change Amid Larger Restructuring",
+      "link": "https://tvnewscheck.com/business/article/comcast-weighs-peacock-name-change-amid-larger-restructuring/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 24,
+      "title": "Disney hires former Twitter, Google exec Jennifer Prince as head of commercial partnerships",
+      "link": "https://www.c21media.net/news/disney-hires-former-twitter-google-exec-jennifer-prince-as-head-of-commercial-partnerships/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 25,
+      "title": "Carlyn Klebuc sets up Water Tower Studios with investment from Bell Media",
+      "link": "https://www.c21media.net/news/carlyn-klebuc-sets-up-water-tower-studios-with-investment-from-bell-media/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 26,
+      "title": "Former BBC Radio Bristol presenter Faye Dicker joins BRAVA",
+      "link": "https://radiotoday.co.uk/2026/12/faye-dicker-joins-brava-as-commercial-voice-coach/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 27,
+      "title": "Rima Ahmed takes over late nights on BBC 5 Live",
+      "link": "https://radiotoday.co.uk/2026/12/rima-ahmed-takes-over-late-nights-on-bbc-5-live/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 28,
+      "title": "Departing Bell Media exec Carlyn Klebuc launches new prodco Water Tower Studios",
+      "link": "https://cartt.ca/departing-bell-media-exec-carlyn-klebuc-launches-new-prodco-water-tower-studios/",
+      "outlet": "Cartt.ca",
+      "region": "americas"
+    },
+    {
+      "ref": 29,
+      "title": "Bell Media execs Carlyn Klebuc, Rachel Goldstein-Couto exit to launch new prodco",
+      "link": "https://broadcastdialogue.com/bell-media-execs-carlyn-klebuc-rachel-goldstein-couto-exit-to-launch-new-prodco/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 30,
+      "title": "Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter",
+      "link": "https://tvnewscheck.com/programming/article/alex-kurtzman-leaving-cbs-studios-after-15-years-8-star-trek-series-as-he-eyes-next-chapter/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 31,
+      "title": "Mark Starowicz named 2027 CBC News Hall of Fame inductee",
+      "link": "https://broadcastdialogue.com/mark-starowicz-named-2027-cbc-news-hall-of-fame-inductee/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 32,
+      "title": "HBO Max to stream Harry Potter with sign language",
+      "link": "https://www.advanced-television.com/2026/12/17/hbo-max-to-stream-harry-potter-with-sign-language/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 33,
+      "title": "BBC stays faithful to The Traitors with raft of bonus content for S5",
+      "link": "https://www.c21media.net/news/bbc-stays-faithful-to-the-traitors-with-raft-of-bonus-content-for-s5/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 34,
+      "title": "Freely’s EPG now sits under Ofcom regulation",
+      "link": "https://www.tvbeurope.com/media-consumption/freelys-epg-now-sits-under-ofcom-regulation",
+      "outlet": "TVBEurope",
+      "region": "uk"
+    }
+  ]
+}
