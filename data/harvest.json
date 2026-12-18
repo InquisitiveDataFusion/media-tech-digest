@@ -1,6 +1,897 @@
 {
- "updated": "2026-12-18T05:54:36+00:00",
+ "updated": "2026-12-18T13:22:47+00:00",
  "items": [
+  {
+   "key": "womanstrugglestoraisecashtokeepelderlywarm",
+   "title": "Woman struggles to raise cash to keep elderly warm",
+   "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T13:17:13+00:00"
+  },
+  {
+   "key": "howtoadjusttheonscreenkeyboardonyouripad",
+   "title": "How to adjust the onscreen keyboard on your iPad",
+   "summary": "The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.",
+   "link": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T13:15:00+00:00"
+  },
+  {
+   "key": "anthropicwantsscientiststotestclaudesthousandsofbiologydiscoveries",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday,...",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-18T13:00:03+00:00"
+  },
+  {
+   "key": "foldablephonesfinallywentmainstreamin2026",
+   "title": "Foldable phones finally went mainstream in 2026",
+   "summary": "2026 has been a banner year for big, book-style foldable phones.",
+   "link": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T13:00:00+00:00"
+  },
+  {
+   "key": "joshhorowitzlaunchesgamingfocusedhappysadconfusedspinoff",
+   "title": "Josh Horowitz Launches Gaming-Focused ‘Happy Sad Confused’ Spinoff",
+   "summary": "Winston Duke and Josh Hutcherson are the first guests on 'the show'Happy Sad Continue,' which features celebrities playing games while being interviewed.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/josh-horowitz-happy-sad-continue-winston-duke-1236779646/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-18T13:00:00+00:00"
+  },
+  {
+   "key": "everyonescomingtocontentamericas",
+   "title": "Everyone’s coming to Content Americas",
+   "summary": "Content Americas is heading for another sell-out event in January, with all the major channels, platforms, studios and distributors coming together for three days of business between January 18-21 in M...",
+   "link": "https://www.c21media.net/department/marketing/everyones-coming-to-content-americas-3/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:59:16+00:00"
+  },
+  {
+   "key": "michiganpassesbillbindingpoliticianstodisclosepaymentstoinfluencers",
+   "title": "Michigan Passes Bill Binding Politicians To Disclose Payments To Influencers",
+   "summary": "The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media. The post Michigan Passes Bill Binding Politicians To Disclose Payments To Influencers appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/regulation/article/michigan-passes-bill-binding-politicians-to-disclose-payments-to-influencers/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:49:22+00:00"
+  },
+  {
+   "key": "nfltransformschristmasdayintostreamingsbiggestviewingday",
+   "title": "NFL transforms Christmas Day into streaming’s biggest viewing day",
+   "summary": "Christmas Day has become the busiest day of the year for subscription streaming services, with viewing hours increasing by 48% between 2023 and 2025, according to new research from Digital […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/nfl-transforms-christmas-day-into-streamings-biggest-viewing-day/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:46:37+00:00"
+  },
+  {
+   "key": "nosandvodafoneseekeuapprovalfortargetedtvadvertisingventure",
+   "title": "NOS and Vodafone seek EU approval for targeted TV advertising venture",
+   "summary": "Portuguese operators NOS and Vodafone Portugal have sought European Commission approval to establish a jointly owned company specialising in targeted advertising across their pay-TV services. The proposed joint venture, which […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/nos-and-vodafone-seek-eu-approval-for-targeted-tv-advertising-venture/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:43:13+00:00"
+  },
+  {
+   "key": "michaeljordanstartedatvarmsracethestockpilesareshrinking",
+   "title": "Michael Jordan Started A TV Arms Race. The Stockpiles Are Shrinking",
+   "summary": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of The Last Dance , about the Chicago Bulls dynasty. The post Michael Jordan Started A TV Arms Race. The Stockpiles Are Shrinking appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/programming/article/michael-jordan-started-a-tv-arms-race-the-stockpiles-are-shrinking/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:40:19+00:00"
+  },
+  {
+   "key": "youcanseeeverythingselizabethholmesfilesmotiontovacateconvictionibelie",
+   "title": "‘You Can See Everything’s’ Elizabeth Holmes Files Motion to Vacate Conviction: ‘I Believe to This Day Our Inventions Worked’",
+   "summary": "Elizabeth Holmes, the star of buzzy documentary “You Can See Everything,” has filed a motion to vacate her conviction for fraud. Holmes was found guilty of eight counts of fraud in 2022 after her biotech company Theranos was exposed as a con. The case centered around claims its proprietary blood analysis machines...",
+   "link": "https://variety.com/2026/politics/global/elizabeth-holmes-files-motion-vacate-conviction-1236978720/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:39:54+00:00"
+  },
+  {
+   "key": "techflationwillswallowmuchofnextyearsitbudgetincreases",
+   "title": "'Techflation' will swallow much of next year's IT budget increases",
+   "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
+   "link": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T12:29:00+00:00"
+  },
+  {
+   "key": "metaloseslegalchallengeagainstofcomsonlinesafetyactfines",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:26:05+00:00"
+  },
+  {
+   "key": "netflixconfirmsusworldcuprightsfor2030and2034",
+   "title": "Netflix confirms US World Cup rights for 2030 and 2034",
+   "summary": "Netflix and FIFA have formally confirmed their agreement for the exclusive US rights to the 2030 and 2034 World Cups, ending a week of speculation over a deal reportedly worth […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/netflix-confirms-us-world-cup-rights-for-2030-and-2034/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:25:37+00:00"
+  },
+  {
+   "key": "weekinreviewtiktokfacesrecordeufineforaddictivedesignofcomintroducesco",
+   "title": "Week in Review: TikTok Faces Record EU Fine for “Addictive Design”, Ofcom Introduces Codes for Streaming Services, and Global Streaming Revenues to Surpass Pay-TV This Year",
+   "summary": "In this week's Week in Review: European Commission fines TikTok €1.91 billion, Ofcom introduces \"TV-like content standards\" for streaming services, and Ampere forecasts global streaming revenues to surpass pay-TV this year. Top Stories European Commission Fines TikTok €1.91 Billion for \"Addictive Design\" The...",
+   "link": "https://videoweek.com/2026/12/18/week-in-review-tiktok-faces-record-eu-fine-for-addictive-design-ofcom-introduces-codes-for-streaming-services-and-global-streaming-revenues-to-surpass-pay-tv-this-year/",
+   "outlet": "VideoWeek",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:21:51+00:00"
+  },
+  {
+   "key": "cartelofbuildingfirmsoverchargedforschoolsandhospitalsregulatorsays",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T12:20:42+00:00"
+  },
+  {
+   "key": "willsmithopensuponaisketchypressandwhyjadapinkettsmithisgreatestpartne",
+   "title": "Will Smith Opens Up on AI, “Sketchy Press” and Why Jada Pinkett Smith is “Greatest Partner” During Revealing 90-Minute Interview With His Brother",
+   "summary": "For 'The Creative Executive,' the Oscar winner dishes on fear, family, perfectionist tendencies and rising to box office challenges: \"I want a $200 million movie and it's only my face on the poster and it fails, I'm done. I love that.\"",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/will-smith-interview-brother-harry-youtube-series-fear-family-1236779910/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:16:12+00:00"
+  },
+  {
+   "key": "quentintarantinosachabaroncohenposeforcompanyportraitinthepopinjaycava",
+   "title": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
+   "summary": "Quentin Tarantino has shared the first behind-the-scenes rehearsal footage from his upcoming West End play “The Popinjay Cavalier.” Starring Sacha Baron Cohen in the title role, the swashbuckling comedy is set in 1830s Europe and described as “a sweeping celebration of theatre and its heightened romance.” It is set...",
+   "link": "https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:13:56+00:00"
+  },
+  {
+   "key": "rocketreporteuropereuseplanskeepflailingcanwefixthelaunchcrisis",
+   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+   "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-18T12:00:01+00:00"
+  },
+  {
+   "key": "in2026weaskedwhattvswerereallydoingwithourdata",
+   "title": "In 2026, we asked what TVs were really doing with our data",
+   "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",
+   "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "key": "rivianthinksitcanshrinkteslasselfdrivingleadhereshow",
+   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the...",
+   "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "key": "fedstapstablecorptobuildcryptoevidencelockerprototypeforthercmp",
+   "title": "Feds tap Stablecorp to build crypto evidence locker prototype for the RCMP",
+   "summary": "Stablecorp is developing a made-in-Canada way of safeguarding seized cryptocurrencies. The post Feds tap Stablecorp to build crypto evidence locker prototype for the RCMP first appeared on BetaKit .",
+   "link": "https://betakit.com/feds-tap-stablecorp-to-build-crypto-evidence-locker-prototype-for-the-rcmp/",
+   "outlet": "BetaKit",
+   "feed_region": "americas",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "key": "wehaveneverseenthismanycyberattacksthisiswhytheyrehappening",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:56:13+00:00"
+  },
+  {
+   "key": "netflixannouncesfifamensworldcupdeal20302034tournamentstostreamonallsu",
+   "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 & 2034 Tournaments To Stream On All Subscriber Tiers In U.S.",
+   "summary": "Company set to pay nearly $4 billion for English- and Spanish-language rights to soccer events. The post Netflix Announces FIFA Men’s World Cup Deal; 2030 & 2034 Tournaments To Stream On All Subscriber Tiers In U.S. appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/programming/article/netflix-announces-fifa-mens-world-cup-deal-2030-2034-tournaments-to-stream-on-all-subscriber-tiers-in-u-s/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:56:13+00:00"
+  },
+  {
+   "key": "tplinkchangeditsnametoarqoremintheus",
+   "title": "TP-Link changed its name to Arqorem in the US",
+   "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US...",
+   "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-18T11:55:56+00:00"
+  },
+  {
+   "key": "metaquestexpands3dfilmofferingsvianbcupartnership",
+   "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+   "summary": "The post Meta Quest Expands 3D Film Offerings Via NBCU Partnership appeared first on TV News Check .",
+   "link": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?edition=144777",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:51:45+00:00"
+  },
+  {
+   "key": "moneyheistcreatorlexpinatokeynoteatcontentamericas2027",
+   "title": "Money Heist creator Álex Pina to keynote at Content Americas 2027",
+   "summary": "Versión en español abajo Spanish writer, showrunner and producer Álex Pina, creator of the hit series Money Heist and founder of Vancouver Media, will be among the headline speakers at Content Ameri...",
+   "link": "https://www.c21media.net/department/marketing/money-heist-creator-alex-pina-to-keynote-at-content-americas-2027/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:48:37+00:00"
+  },
+  {
+   "key": "threeukcouncilssufferdisruptionamidsuspectednemesiisfallout",
+   "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+   "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+   "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T11:45:00+00:00"
+  },
+  {
+   "key": "germancompetitionauthorityapprovesjointardzdfstreamingventure",
+   "title": "German competition authority approves joint ARD/ZDF streaming venture",
+   "summary": "Germany’s Federal Cartel Office has cleared the creation of a joint technology company by public broadcasters ARD, ZDF and Deutschlandradio to develop and operate a shared technical platform for their […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/german-competition-authority-approves-joint-ard-zdf-streaming-venture/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:39:28+00:00"
+  },
+  {
+   "key": "lumotvcallsfordeafledprogrammingundernewofcomstreamingrules",
+   "title": "LumoTV calls for deaf-led programming under new Ofcom streaming rules",
+   "summary": "LumoTV has welcomed Ofcom’s new accessibility requirements for major streaming services but warned that the regulations could allow platforms to meet their signing obligations without commissioning any original British Sign […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/lumotv-calls-for-deaf-led-programming-under-new-ofcom-streaming-rules/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:35:30+00:00"
+  },
+  {
+   "key": "aiconsolidationandshortformopportunitiesandthreatsin2027",
+   "title": "AI, consolidation and shortform – opportunities and threats in 2027",
+   "summary": "Execs from Ample Entertainment, Banijay Rights, Lightbox and IPX pick out the challenges and opportunities ahead in 2027 and each offers their one big idea to boost a troubled industry. How will 2027 b...",
+   "link": "https://www.c21media.net/department/thought-leadership/ai-consolidation-and-shortform-key-opportunities-and-threats-in-2027/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:32:26+00:00"
+  },
+  {
+   "key": "hansbeimlerwriterproduceronstartrekthenextgenerationdeepspaceninediesa",
+   "title": "Hans Beimler, Writer-Producer On ‘Star Trek: The Next Generation’ & ‘Deep Space Nine,’ Dies At 73",
+   "summary": "The post Hans Beimler, Writer-Producer On ‘Star Trek: The Next Generation’ & ‘Deep Space Nine,’ Dies At 73 appeared first on TV News Check .",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/hans-beimler-dead-star-trek-next-generation-deep-space-nine-1236779480/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:32:00+00:00"
+  },
+  {
+   "key": "elizabethholmeslaunchesnewbidforprisonrelease",
+   "title": "Elizabeth Holmes launches new bid for prison release",
+   "summary": "Elizabeth Holmes - the disgraced Theranos founder who was jailed for defrauding investors in her blood-testing start-up - is seeking to have her conviction vacated.",
+   "link": "https://news.sky.com/story/elizabeth-holmes-launches-new-bid-for-prison-release-13625289",
+   "outlet": "Sky News Tech",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:31:00+00:00"
+  },
+  {
+   "key": "5bringsdiscoverychannelsintostreamingservicefollowingskydancetakeover",
+   "title": "5 brings Discovery channels into streaming service following Skydance takeover",
+   "summary": "Channel 5’s streaming service is to add thousands of hours of programming from the former Warner Bros. Discovery portfolio, in one of the first significant examples of content integration following […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/5-brings-discovery-channels-into-streaming-service-following-skydance-takeover/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:25:19+00:00"
+  },
+  {
+   "key": "redbeemediacompletesmajorupgradetoukplayoutplatform",
+   "title": "Red Bee Media completes major upgrade to UK playout platform",
+   "summary": "Red Bee Media has completed a major rebuild of its UK Managed Playout Platform using Skyline Communications’ DataMiner technology, introducing a distributed architecture designed to improve operational resilience and automate […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/red-bee-media-completes-major-upgrade-to-uk-playout-platform/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:20:33+00:00"
+  },
+  {
+   "key": "anthropicputsup100millionforscientiststotestpossibleaibiologydiscoveri",
+   "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+   "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
+   "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T11:19:43+00:00"
+  },
+  {
+   "key": "housedemocrattellsnetflixtocutthecrapcommittofreeworldcupaccess",
+   "title": "House Democrat Tells Netflix To ‘Cut The Crap,’ Commit To Free World Cup Access",
+   "summary": "Rep. Pat Ryan of New York made the demand to co-CEOs of Netflix and the head of FIFA. The post House Democrat Tells Netflix To ‘Cut The Crap,’ Commit To Free World Cup Access appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/programming/article/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:16:52+00:00"
+  },
+  {
+   "key": "amazonfiretvexpandscreatorcontentto75000videos",
+   "title": "Amazon Fire TV expands creator content to 75,000 videos",
+   "summary": "Amazon has expanded its integration of creator-produced video and podcasts on Fire TV, with more than 500 creators and podcast brands now offering over 75,000 videos through the connected TV […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/amazon-fire-tv-expands-creator-content-to-75000-videos/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:14:10+00:00"
+  },
+  {
+   "key": "podcasthostingcompaniesgivewrapupstatsfortheyear",
+   "title": "Podcast hosting companies give wrapup stats for the year",
+   "summary": "How have you done in 2026. Sponsored by David Senra. David Senra: Conversations with the greatest living founders like Sam Altman, Michael Dell, Daniel Ek and Tobi Lütke. Listen now https://podnews.net/cc/3862 Visit https://podnews.net/update/wrapup-stats-26 for the story links in full, and to get our daily newsletter.",
+   "link": "https://podnews.net/update/wrapup-stats-26",
+   "outlet": "Podnews",
+   "feed_region": "global",
+   "published": "2026-12-18T11:09:40+00:00"
+  },
+  {
+   "key": "n1slovenijafacesredundanciesdespitealpactvexpansion",
+   "title": "N1 Slovenija faces redundancies despite Alpac TV expansion",
+   "summary": "Alpac Capital is facing opposition from Slovenian journalists’ organisations over plans for potentially substantial redundancies at N1 Slovenija, despite announcing an expansion into television broadcasting in 2027. The Portuguese investment […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/18/n1-slovenija-faces-redundancies-despite-alpac-tv-expansion/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-18T11:09:38+00:00"
+  },
+  {
+   "key": "kdfwnewsdirectorbrucesmithtoretirenextmarch",
+   "title": "KDFW News Director Bruce Smith To Retire Next March",
+   "summary": "Smith was promoted to VP-news director at Fox's Dallas O&O in March 2025 after spending 18 years as the station's assistant news director. He succeeded Robin Whitmeyer, who retired this month following 13 years with the station. The post KDFW News Director Bruce Smith To Retire Next March appeared first on TV News...",
+   "link": "https://tvnewscheck.com/journalism/article/kdfw-news-director-bruce-smith-to-retire-next-march/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:04:59+00:00"
+  },
+  {
+   "key": "foundationstarcassianbiltonsetsdirectorialdebutthemissingpiecestarring",
+   "title": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+   "summary": "Cassian Bilton, best known for playing Brother Dawn in Apple TV’s sci-fi series “Foundation,” has unveiled his directorial debut, “The Missing Piece,” starring Honor Swinton Byrne (“War,” “The Souvenir”) and Mila Jankovic (“Bridget Jones: Mad About The Boy,” “Banquet”). Written, directed and produced by Bilton,...",
+   "link": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:03:43+00:00"
+  },
+  {
+   "key": "yamadayojistokyotaxikenwatanabessamuraivengeancesetforrecordjapanfound",
+   "title": "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
+   "summary": "Yamada Yoji, the 95-year-old director of Japan’s long-running “Tora-san” film series, will have his latest feature, “Tokyo Taxi,” on the road across Britain early next year as part of the Japan Foundation’s largest touring film program to date. The 24th edition will run Feb. 5 to March 31, 2027, and will reach 37...",
+   "link": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "key": "imeldastauntonjoinstanyareynoldsjamesnortonandhughbonnevilleindogperso",
+   "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
+   "summary": "“Sex Education” and “Ted Lasso” star Tanya Reynolds has wrapped principal photography on her feature directorial debut “Dog Person,” with Oscar nominee Imelda Staunton (“The Crown,” “Vera Drake”) revealed as joining the cast. Staunton joins the previously announced lineup of Reynolds, James Norton (“Happy Valley,”...",
+   "link": "https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "key": "jessicachajoinswfaadallasnews",
+   "title": "Jessica Cha Joins WFAA Dallas News",
+   "summary": "The post Jessica Cha Joins WFAA Dallas News appeared first on TV News Check .",
+   "link": "https://mikemcguff.blogspot.com/2026/12/jessica-cha-joins-wfaa-8-dfw.html",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "key": "enterpriseseyepostgresqlescaperoutefromoracle",
+   "title": "Enterprises eye PostgreSQL escape route from Oracle",
+   "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
+   "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "key": "agenticaiisexposingthecostofcanadasopenbankingdelays",
+   "title": "Agentic AI is exposing the cost of Canada’s open banking delays",
+   "summary": "Rebecca Mulholland writes that agentic AI isn’t a reason for policymakers to pause their work, but to accelerate it. The post Agentic AI is exposing the cost of Canada’s open banking delays first appeared on BetaKit .",
+   "link": "https://betakit.com/agentic-ai-is-exposing-the-cost-of-canadas-open-banking-delays/",
+   "outlet": "BetaKit",
+   "feed_region": "americas",
+   "published": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "key": "radioessextobereplacedbynewstationinjanuary",
+   "title": "Radio Essex to be replaced by new station in January",
+   "summary": "Breakfast presenters Ross, John and Lauren have said goodbye as CCUK prepares to close Radio Essex",
+   "link": "https://radiotoday.co.uk/2026/12/radio-essex-to-be-replaced-by-new-station-in-january/",
+   "outlet": "RadioToday",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:58:35+00:00"
+  },
+  {
+   "key": "clarebaldingwinsradio4interviewoftheyear",
+   "title": "Clare Balding wins Radio 4 interview of the year",
+   "summary": "Radio 4’s Feedback listeners voted Clare Balding’s conversation with defibrillator campaigner David Sullivan interview of the year",
+   "link": "https://radiotoday.co.uk/2026/12/clare-balding-wins-radio-4-interview-of-the-year/",
+   "outlet": "RadioToday",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:57:48+00:00"
+  },
+  {
+   "key": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviews",
+   "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
+   "summary": "'Doomsday' received the lowest ratings ever for an 'Avengers' film in China, but has also landed with a thud with critics in the U.K., France, Mexico and South Korea.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:56:15+00:00"
+  },
+  {
+   "key": "opiniontomorrowstvstartswithstreamingtoday",
+   "title": "Opinion: Tomorrow’s TV starts with streaming today",
+   "summary": "As the transition to IP television gathers pace, Richard Lindsay-Davies, CEO of the Digital TV Group, believes the industry must look beyond technical readiness and focus on viewer confidence, usability, and independent access The post Opinion: Tomorrow’s TV starts with streaming today appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/media-delivery/opinion-tomorrows-tv-starts-with-streaming-today",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:54:10+00:00"
+  },
+  {
+   "key": "bigbrotherisuksmostcomplainedaboutshowof2026thankstocontestantsomarand",
+   "title": "‘Big Brother’ is U.K.’s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna’s ‘Toxic’ Relationship",
+   "summary": "ITV2’s “Big Brother” has achieved the dubious honor of being the U.K.’s most complained about show of the year. An Oct. 19 episode of the series, which was resurrected by ITV in 2023 following a five-year hiatus, saw 20,276 complaints to media regulator Ofcom over a relationship between contestants Omar El Mayer...",
+   "link": "https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:51:57+00:00"
+  },
+  {
+   "key": "channel40orders53episodesofsavagesundaysstrand",
+   "title": "Channel 4.0 orders 53 episodes of Savage Sundays strand",
+   "summary": "UK pubcaster Channel 4's digital entertainment channel, Channel 4.0, has commissioned 53 new episodes of its Savage Sundays strand from prodco After Party Studios. Savage Sundays is home to formats suc...",
+   "link": "https://www.c21media.net/news/channel-4-0-orders-53-episodes-of-savage-sundays-strand/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:38:02+00:00"
+  },
+  {
+   "key": "youhavethreesecondshowcnnnbcuniversalarerewritingtherulesofverticalvid",
+   "title": "You Have Three Seconds: How CNN & NBCUniversal Are Rewriting The Rules Of Vertical Video",
+   "summary": "Leaders from CNN and NBCUniversal Local explained how they’re learning to hook viewers and reengineer workflows to meet the moment’s massive demand for vertical video in a panel this week at TVNewsCheck ’s NewsTECHForum conference. The post You Have Three Seconds: How CNN & NBCUniversal Are Rewriting The Rules Of...",
+   "link": "https://tvnewscheck.com/journalism/article/you-have-three-seconds-how-cnn-nbcuniversal-are-rewriting-the-rules-of-vertical-video/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:30:00+00:00"
+  },
+  {
+   "key": "biacapchangescomelateamvaluesmaypaytheprice",
+   "title": "BIA: Cap Changes Come Late, AM Values May Pay the Price",
+   "summary": "Lifting radio's ownership caps may open the door to new deals, but don't expect a stampede through it. With the FCC's new case-by-case ownership rules approved, Radio Ink asked BIA Advisory Services what they see next for station transactions.",
+   "link": "https://radioink.com/2026/12/18/bia-fcc-radio-ownership-caps-station-deals-am-values/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:28:57+00:00"
+  },
+  {
+   "key": "floodofconsolesalesforgta6drivesupukshopsales",
+   "title": "Flood of console sales for GTA 6 drives up UK shop sales",
+   "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:28:56+00:00"
+  },
+  {
+   "key": "andrewneilsayslicencefeeoverhaulmeansbbcexistencenowatthreat",
+   "title": "Andrew Neil says licence fee overhaul means BBC ‘existence now at threat’",
+   "summary": "The UK government's proposed national media licence has put “the very existence of the BBC now at threat,” according to Andrew Neil, broadcaster and former chairman of Sky TV. Neil’s view has...",
+   "link": "https://www.c21media.net/news/andrew-neil-says-licence-fee-overhaul-means-bbc-existence-now-at-threat/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:28:45+00:00"
+  },
+  {
+   "key": "samarakrouktakesonexpandedroleacrosscontentandproductionatmbc",
+   "title": "Samar Akrouk takes on expanded role across content and production at MBC",
+   "summary": "Saudi Arabia’s MBC Group has expanded Samar Akrouk’s leadership remit, appointing her as group director of content and production. Akrouk will have responsibility for content and production...",
+   "link": "https://www.c21media.net/news/samar-akrouk-takes-on-expanded-role-across-content-and-production-at-mbc/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:28:20+00:00"
+  },
+  {
+   "key": "carrimstayingthrough2029asdemsreadyfccoversight",
+   "title": "Carr: ‘I’m Staying Through 2029’ as Dems Ready FCC Oversight",
+   "summary": "Brendan Carr is not going anywhere, and neither is the scrutiny. The FCC Chairman says he plans to serve out his term as a Democratic Congress prepares to take over oversight, while the Commission's lone Democrat says that attention is overdue after two years of delegated decisions.",
+   "link": "https://radioink.com/2026/12/18/carr-gomez-fcc-oversight-2027-thumann-severs-nomination/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:26:12+00:00"
+  },
+  {
+   "key": "verticalvideodigitaltwinsaigraphicsjournalistschartanewpathfornewsstor",
+   "title": "Vertical Video, Digital Twins & AI Graphics: Journalists Chart A New Path For News Storytelling",
+   "summary": "Cutting-edge journalists showed a NewsTECHForum audience how they’re reshaping news storytelling through vertical video, AI-generated digital avatars and automated graphics — while keeping authenticity, trust and human editorial judgment at the center. The post Vertical Video, Digital Twins & AI Graphics:...",
+   "link": "https://tvnewscheck.com/journalism/article/vertical-video-digital-twins-ai-graphics-journalists-chart-a-new-path-for-news-storytelling/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:25:00+00:00"
+  },
+  {
+   "key": "yearendperformancereview",
+   "title": "Year-End Performance Review",
+   "summary": "(Randy Lane) A productive year-end review can resolve lingering issues, strengthen relationships, and renew everyone’s sense of purpose for the new year. Create an environment where people feel comfortable sharing their goals, frustrations, ideas, and aspirations one-on-one.",
+   "link": "https://radioink.com/2026/12/18/randy-lane-year-end-performance-review/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:25:00+00:00"
+  },
+  {
+   "key": "pastasauceand1mkfispastathondeliversagain",
+   "title": "Pasta, Sauce, and $1M: KFI’s PastaThon Delivers Again",
+   "summary": "A Los Angeles talk station spent a Monday asking listeners for pasta, and they answered by the ton. KFI's 16th annual PastaThon cleared its seven-figure goal again for Caterina's Club, the charity feeding thousands of kids across the region every week, while stocking its shelves with sauce.",
+   "link": "https://radioink.com/2026/12/18/kfi-pastathon-2026-caterinas-club-iheartmedia-los-angeles/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:22:42+00:00"
+  },
+  {
+   "key": "blastfromthepastjaygilbertwqwk1970",
+   "title": "Blast From The Past: Jay Gilbert; WQWK, 1970",
+   "summary": "Happy Friday! This week’s Radio Ink Blast From The Past comes from Jay Gilbert, who sent us a 3:34 a.m. look at the late shift at WQWK in State College.",
+   "link": "https://radioink.com/2026/12/18/blast-from-the-past-jay-gilbert-wqwk-state-college-1970/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-18T10:17:00+00:00"
+  },
+  {
+   "key": "whenchangingawindowsnetworksettingcouldsetyourlaptoponfire",
+   "title": "When changing a Windows network setting could set your laptop on fire",
+   "summary": "One developer needed ten computers to fix a bug with a hardware body count",
+   "link": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T10:15:00+00:00"
+  },
+  {
+   "key": "netflixconfirmsusfifaworldcupdeal",
+   "title": "Netflix confirms US FIFA World Cup deal",
+   "summary": "Following much speculation, Netflix has now confirmed that it has acquired the exclusive rights in the US to the FIFA World Cup 2030 and 2034 to the streaming platfrom. The agreement also includes Puerto Rico. All matches will be available across all Netflix subscription tiers in both English and Spanish. Netflix...",
+   "link": "https://www.advanced-television.com/2026/12/18/netflix-confirms-us-fifa-world-cup-deal/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:14:21+00:00"
+  },
+  {
+   "key": "hulutobringcurtaindownonchadpowerswiths3prepssteviewondermlkdoc",
+   "title": "Hulu to bring curtain down on Chad Powers with S3, preps Stevie Wonder MLK doc",
+   "summary": "Hulu has renewed Glen Powell comedy series Chad Powers for a third and final season and will launch documentary film Stevie Wonder & a Dream: The Making of MLK Day next month. Powell will return as...",
+   "link": "https://www.c21media.net/news/hulu-to-bring-curtain-down-on-chad-powers-with-s3-preps-stevie-wonder-mlk-doc/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T10:10:17+00:00"
+  },
+  {
+   "key": "wheretostreameveryfirstroundgameofthe2026collegefootballplayoff",
+   "title": "Where to stream every first-round game of the 2026 College Football Playoff",
+   "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
+   "link": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T10:00:00+00:00"
+  },
+  {
+   "key": "palestinefilmshowcasesetforcopenhagenscphdoxfestivalprogram",
+   "title": "Palestine Film Showcase Set for Copenhagen’s CPH:DOX Festival Program",
+   "summary": "A new curated program, which will \"spotlight three different countries/regions,\" has been unveiled for the CPH:INDUSTRY event in 2027.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-18T09:59:00+00:00"
+  },
+  {
+   "key": "uks5addsskydancechannelsboxsetstoitsstreamingservice",
+   "title": "UK’s 5 adds Skydance channels box sets to its streaming service",
+   "summary": "UK broadcaster 5 is adding a library of box sets from parent company Skydance to its streaming platform, eventually amounting to thousands of hours of content. Beginning this week, 5 has added over 170...",
+   "link": "https://www.c21media.net/news/uks-5-adds-skydance-channels-box-sets-to-its-streaming-service/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:53:05+00:00"
+  },
+  {
+   "key": "betgreenlightscomedyseriesisawthisontheinternetwithhostkevinkevonstage",
+   "title": "BET greenlights comedy series I Saw This on the Internet with host Kevin ‘KevOnStage’ Fredericks",
+   "summary": "Skydance TV-owned BET has greenlit a comedy series titled I Saw This on the Internet, in which comedian, producer and digital creator Kevin ‘KevOnStage' Fredericks and guests react to viral internet ...",
+   "link": "https://www.c21media.net/news/bet-greenlights-comedy-series-i-saw-this-on-the-internet-with-host-kevin-kevonstage-fredericks/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:35:40+00:00"
+  },
+  {
+   "key": "primevideoprepsdoconcareerofveteranussportscasteralmichaels",
+   "title": "Prime Video preps doc on career of veteran US sportscaster Al Michaels",
+   "summary": "Amazon-owned streamer Prime Video is gearing up to launch a feature-length documentary about the career of US sports broadcaster Al Michaels. Al Michaels Was There will premiere on January 14 exclusive...",
+   "link": "https://www.c21media.net/news/prime-video-preps-doc-on-career-of-veteran-us-sportscaster-al-michaels/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:34:46+00:00"
+  },
+  {
+   "key": "capitalnetworkbreakfastheadsnorthoftheborder",
+   "title": "Capital network breakfast heads north of the border",
+   "summary": "Fat Brestovci and Robyn Richford are leaving Capital Scotland as the station prepares to take the network breakfast show",
+   "link": "https://radiotoday.co.uk/2026/12/capital-network-breakfast-heads-north-of-the-border/",
+   "outlet": "RadioToday",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:34:09+00:00"
+  },
+  {
+   "key": "advancedtelevisionscolinmanntoretire",
+   "title": "Advanced-Television’s Colin Mann to retire",
+   "summary": "Colin Mann, longtime managing editor of Advanced-Television, is retiring at the end of 2026. Joining Advanced TV with its acquisition of Euromedia magazine in 2003, Colin has written on every subject within the digital-media-delivery orbit. Stepping back after a long and distinguished career in the communications...",
+   "link": "https://www.advanced-television.com/2026/12/18/advanced-televisions-colin-mann-to-retire/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:30:17+00:00"
+  },
+  {
+   "key": "bluebadgeholderspersonaldetailsexposedinparkingsupplierbreach",
+   "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+   "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+   "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T09:30:00+00:00"
+  },
+  {
+   "key": "beyondtraditionalproductionthefilmmakerembracingartificialintelligence",
+   "title": "Beyond traditional production: the filmmaker embracing artificial intelligence",
+   "summary": "Filmmaker Perry Bhandal talks to TVBEurope about his move from traditional feature shoots to solo AI production for film Okay, It's Time to Go, maintaining character consistency across 111 minutes The post Beyond traditional production: the filmmaker embracing artificial intelligence appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/artificial-intelligence/beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:29:00+00:00"
+  },
+  {
+   "key": "bankledcoalitionbackscmaplantochallengeapplepaydominance",
+   "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
+   "summary": "A coalition led by the UK's biggest banks is urging the competition regulator to step up efforts to challenge Apple's dominance of digital wallets among British consumers.",
+   "link": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
+   "outlet": "Sky News Tech",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:20:00+00:00"
+  },
+  {
+   "key": "netflixmade5bninrevenuefromjapaneseanimein2025parrotresearchfinds",
+   "title": "Netflix made $5bn in revenue from Japanese anime in 2025, Parrot research finds",
+   "summary": "Japanese anime contributed US$5.04bn in global streaming revenue to Netflix in 2025, equivalent to 11.1% of the company's US$45.18bn reported annual revenue, according to research by Parrot Analytics. ...",
+   "link": "https://www.c21media.net/news/netflix-made-5bn-in-revenue-from-japanese-anime-in-2025-parrot-research-finds/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:17:22+00:00"
+  },
+  {
+   "key": "metaslegalchallengeagainstofcomfails",
+   "title": "Meta's legal challenge against Ofcom fails",
+   "summary": "Meta's legal challenge over how Britain's media ​regulator ⁠calculates ⁠fees and potential ‌fines has been dismissed.",
+   "link": "https://news.sky.com/story/metas-legal-challenge-against-ofcom-fails-13625228",
+   "outlet": "Sky News Tech",
+   "feed_region": "uk",
+   "published": "2026-12-18T09:12:00+00:00"
+  },
+  {
+   "key": "chatgptontheapplewatchgivesyouaccesstoopenaisdotspersonalagents",
+   "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+   "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+   "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T09:02:13+00:00"
+  },
+  {
+   "key": "globalboxofficetoslipto349billionin2027aschinareboundsgowerstreetpredi",
+   "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
+   "summary": "Worldwide box office will reach $34.9 billion in 2027, according to an early estimate from Gower Street Analytics. That’s a dip of under 2% from the firm’s current figure for 2026, but it would still be higher than any year since 2019. Gower Street built the projection from the current release calendar, running it...",
+   "link": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T09:00:00+00:00"
+  },
+  {
+   "key": "nodunesdaynoproblem2027boxofficeforecasttohit35b",
+   "title": "No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B",
+   "summary": "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic, with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-18T09:00:00+00:00"
+  },
+  {
+   "key": "telosallianceupdatesorchestrationandroutingcontrolsystem",
+   "title": "Telos Alliance updates orchestration and routing control system",
+   "summary": "Axia Pathfinder Core PRO Version 2.0 introduces an Open Container Initiative (OCI) compliant containerised release alongside an HTML5 browser-based remote user interface The post Telos Alliance updates orchestration and routing control system appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/media-management/telos-alliance-updates-orchestration-and-routing-control-system",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-18T08:52:56+00:00"
+  },
+  {
+   "key": "beebleagentaimstosimplifyproductionprocesses",
+   "title": "Beeble Agent aims to simplify production processes",
+   "summary": "Blending proprietary VFX technology, generative AI and post production tools, the agent enables complex VFX, editing and compositing workflows using simple language instructions The post Beeble Agent aims to simplify production processes appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/production-post/beeble-agent-aims-to-simplify-production-processes",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-18T08:41:05+00:00"
+  },
+  {
+   "key": "twasthenightbeforechristmasandtheangryclientcouldntidentifyanethernetc",
+   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+   "summary": "Support chap missed team drinks and made sure the client got a dose of humbug",
+   "link": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T08:30:00+00:00"
+  },
+  {
+   "key": "francejoinseuropescoprofundasfifthcallsettoopen",
+   "title": "France joins Europe’s copro fund as fifth call set to open",
+   "summary": "With France joining and a new call for grant applications opening in January, the Council of Europe’s copro programme has already put €11.1m into 29 series in 26 languages, and now sits alongsi...",
+   "link": "https://www.c21media.net/department/fundamentals/france-joins-europes-copro-fund-as-fifth-call-set-to-open/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-18T08:19:55+00:00"
+  },
+  {
+   "key": "bigbrothertopsofcomtvcomplaintsin2026",
+   "title": "Big Brother tops Ofcom TV complaints in 2026",
+   "summary": "ITV’s Big Brother reality series tops the list of programmes generating the most complaints to media watchdog Ofcom in 2026, as complaint volumes more than doubled compared to 2025. Ofcom reports that it received around 110,000 complaints about approximately 7,725 TV and radio programmes, up from 49,635 complaints...",
+   "link": "https://www.advanced-television.com/2026/12/18/big-brother-tops-ofcom-tv-complaints-in-2026/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T08:14:39+00:00"
+  },
+  {
+   "key": "japanliftsinterestrateagainendingtheyearwithmosthikessince1989",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T08:12:12+00:00"
+  },
+  {
+   "key": "prstocutbroadcastroyaltyadministrationrates",
+   "title": "PRS to cut broadcast royalty administration rates",
+   "summary": "PRS for Music will cut administration rates on broadcast and other public performance royalties from January 2027",
+   "link": "https://radiotoday.co.uk/2026/12/prs-to-cut-broadcast-royalty-administration-rates/",
+   "outlet": "RadioToday",
+   "feed_region": "uk",
+   "published": "2026-12-18T07:49:44+00:00"
+  },
+  {
+   "key": "elizabethholmesseekstooverturnfraudconvictionsayingevidencewasconceale",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T07:48:21+00:00"
+  },
+  {
+   "key": "goldenevemovestobiggerroomasalpacinocarolburnettandsamuelljacksonceleb",
+   "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+   "summary": "The Golden Globes needed a bigger room for Sly and Melissa. Demand for Thursday night’s second annual “Golden Eve” celebration at the Beverly Hilton was so high that organizers moved the event to a larger space, Variety has learned exclusively. Even then, every seat was filled as the industry gathered to honor...",
+   "link": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T07:38:23+00:00"
+  },
+  {
+   "key": "animewasworth5billiontonetflixin2025matchingmorethanathirdofitsrevenue",
+   "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
+   "summary": "Japanese anime contributed an estimated $5.04 billion to Netflix’s global streaming revenue in 2025, according to new figures from research firm Parrot Analytics. That sum is equivalent to 11.1% of the $45.18 billion the streamer reported for the year. Parrot Analytics also compared 2025 with the year before. It...",
+   "link": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T07:38:13+00:00"
+  },
+  {
+   "key": "lawsuitaccusesgrokofencouraginggamblingandgivingsuicideinstructions",
+   "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+   "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+   "link": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T07:09:56+00:00"
+  },
+  {
+   "key": "asianstreamerviulinesup2000plushoursofmicrodramasandmidformseriesfor20",
+   "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+   "summary": "PCCW’s streaming service Viu plans to carry more than 2,000 hours of premium microdrama and mid-form drama in 2027. The streamer is pinning the push partly on new alliances with two award-winning studios. Through its partnerships with Judian Group and Hongzhou Film and Television Culture, Viu will debut 20 mid-form...",
+   "link": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-18T06:58:19+00:00"
+  },
+  {
+   "key": "6bigbrandaihiresfrom2026elftargetyummore",
+   "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
+   "summary": "ADWEEK rounds up six of the year's biggest AI appointments across brands.",
+   "link": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/",
+   "outlet": "Adweek",
+   "feed_region": "americas",
+   "published": "2026-12-18T06:52:29+00:00"
+  },
+  {
+   "key": "threecriticalvmwarevulnsallowattackerstoexecutecodeonthehost",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+   "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T06:11:16+00:00"
+  },
+  {
+   "key": "blockisfinednearly1billionforallowingcashapptobecomeafastlanefordirtym",
+   "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
+   "summary": "The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.",
+   "link": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-18T06:11:10+00:00"
+  },
+  {
+   "key": "judgemeonthecostoflivingsayspm",
+   "title": "'Judge me on the cost of living' says PM",
+   "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+   "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T06:00:23+00:00"
+  },
+  {
+   "key": "7agencyholidaycardsthatpayitforwardandpokefunatadlandin2026",
+   "title": "7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026",
+   "summary": "Unwrap ADWEEK’s countdown of the best agency holiday cards of 2026.",
+   "link": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
+   "outlet": "Adweek",
+   "feed_region": "americas",
+   "published": "2026-12-18T06:00:00+00:00"
+  },
+  {
+   "key": "adsoftheweek7campaignsthatcaughtoureyefromubertochatgpt",
+   "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT",
+   "summary": "Uber Courier, ChatGPT, Kraft, and more are behind the week’s most notable ads.",
+   "link": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt/",
+   "outlet": "Adweek",
+   "feed_region": "americas",
+   "published": "2026-12-18T06:00:00+00:00"
+  },
   {
    "key": "kimmelclaimsmagafeverhasfinallybrokenaftergopoverridestrumpsveto",
    "title": "Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto",
@@ -9,6 +900,15 @@
    "outlet": "The Wrap",
    "feed_region": "americas",
    "published": "2026-12-18T05:30:58+00:00"
+  },
+  {
+   "key": "micronsaysmemorypriceswillkeeprisingdramsupplywillgetworseanditssoldne",
+   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+   "summary": "No wonder revenue grew 366 percent and margins were vast",
+   "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-18T05:24:13+00:00"
   },
   {
    "key": "howthcbrandsarepivotingfollowingthefederalhempban",
@@ -56,6 +956,15 @@
    "published": "2026-12-18T05:00:00+00:00"
   },
   {
+   "key": "polandwbdreclaims1incontentdistributorrankings",
+   "title": "Poland: WBD reclaims #1 in content distributor rankings",
+   "summary": "Warner Bros Discovery (WBD) reclaimed the #1 spot in Poland’s distributor rankings for the first time in two months, capturing an 18.33 per cent audience share, reports Nielsen. The distributor’s return to the top was primarily propelled by Eurosport’s coverage of the FIS Ski Jumping World Cup – a perennial winter...",
+   "link": "https://www.advanced-television.com/2026/12/18/poland-wbd-reclaims-1-in-content-distributor-rankings/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T04:16:32+00:00"
+  },
+  {
    "key": "justintimberlakewashurtbybritneyspearswritingaboutherabortionwebothagr",
    "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
    "summary": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake was caught off guard when he learned that Britney Spears had written about her abortion in her 2023 memoir “The Woman in Me.” In the third epsiode of the Apple TV docuseries about his...",
@@ -72,6 +981,15 @@
    "outlet": "The Wrap",
    "feed_region": "americas",
    "published": "2026-12-18T03:44:29+00:00"
+  },
+  {
+   "key": "5toairseniorsbritishsnookeropen",
+   "title": "5 to air Seniors British Snooker Open",
+   "summary": "The BetGoodwin Seniors British Snooker Open will be broadcast live on 5, bringing some of the most celebrated names in snooker into the homes of viewers across the UK. Coverage will be live across 5 and 5Star on December 27th and 28th. Eight of the biggest names in snooker will compete for the Seniors British […]",
+   "link": "https://www.advanced-television.com/2026/12/18/5-to-air-seniors-british-snooker-open/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T03:32:14+00:00"
   },
   {
    "key": "avengersdoomsdaycastallthedeathsandwhosurvivesforsecretwars",
@@ -155,6 +1073,15 @@
    "published": "2026-12-18T02:01:55+00:00"
   },
   {
+   "key": "couldmusks1millionsatelliteplancomeunstuck",
+   "title": "Could Musk’s 1 million satellite plan come unstuck?",
+   "summary": "Elon Musk wants to place 1 million AI-based satellites into orbit over the next decade. But US public interest groups are urging the incoming US Congress to overturn the Federal Communications Commission’s (FCC) Nov 25 authorisation of SpaceX’s Starmind orbital data centre constellation for up to 1 million...",
+   "link": "https://www.advanced-television.com/2026/12/18/could-musks-1-million-satellite-plan-come-unstuck/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T02:01:34+00:00"
+  },
+  {
    "key": "justintimberlakerevealshewassexuallyabusedasachildididntknowhowtoproce",
    "title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
    "summary": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about being abused when he was a child, recounting his experience in an emotional moment during the third episode of Apple TV’s “Timberlake.” The four-part documentary...",
@@ -200,6 +1127,15 @@
    "published": "2026-12-18T01:45:38+00:00"
   },
   {
+   "key": "lumotvcallsonstreamerstoinvestindeafledcontent",
+   "title": "LumoTV calls on streamers to invest in deaf-led content",
+   "summary": "LumoTV, the UK’s deaf-led broadcaster and programme commissioner, has welcomed Ofcom’s publication of the Tier 1 Accessibility Code, marking a significant step towards bringing the UK’s most-used VoD platforms in line with linear television. Under the new regulatory framework established through the Media Act 2024,...",
+   "link": "https://www.advanced-television.com/2026/12/18/lumotv-calls-on-streamers-to-invest-in-deaf-led-content/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T01:41:58+00:00"
+  },
+  {
    "key": "narniapetitionseekstorecastmerylstreepsaslanwithmaleactor",
    "title": "‘Narnia’ Petition Seeks to Recast Meryl Streep’s Aslan With Male Actor",
    "summary": "The religiously-motivated campaign aims to \"preserve Aslan's identity and theological significance\" in Greta Gerwig's Netflix film The post ‘Narnia’ Petition Seeks to Recast Meryl Streep’s Aslan With Male Actor appeared first on TheWrap .",
@@ -211,6 +1147,15 @@
   {
    "key": "thinkingmachineslaunchesitsrealtimeaimodelinlimitedpreviewaboutsevenmo",
    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-18T01:32:25+00:00"
+  },
+  {
+   "key": "thinkingmachineslaunchesitsrealtimeaimodelinlimitedpreview",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "outlet": "TechCrunch",
@@ -281,6 +1226,33 @@
    "published": "2026-12-18T01:00:00+00:00"
   },
   {
+   "key": "birddog4thewalljoinaims",
+   "title": "BirdDog, 4TheWall join AIMS",
+   "summary": "The Alliance for IP Media Solutions (AIMS) have announced that 4TheWall and BirdDog have joined the organisation as its newest members. With the addition of an integrated display, signal management, and distribution solutions provider and a professional camera manufacturer, AIMS continues to diversify its...",
+   "link": "https://www.advanced-television.com/2026/12/18/birddog-4thewall-join-aims/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T00:55:59+00:00"
+  },
+  {
+   "key": "cantheavengersassemblemorejobopportunitiesintheuksfilmindustry",
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-18T00:42:47+00:00"
+  },
+  {
+   "key": "globalstreamingdistributionischangingtheproductionofkoreanperioddramas",
+   "title": "Global streaming distribution is changing the production of Korean period dramas",
+   "summary": "Korean period dramas were once developed primarily around domestic broadcasting schedules, with international distribution arranged after production. Global streaming services have gradually reversed that order. Producers now consider overseas audiences, distribution agreements and international release schedules...",
+   "link": "https://www.advanced-television.com/2026/12/18/global-streaming-distribution-is-changing-the-production-of-korean-period-dramas/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T00:35:33+00:00"
+  },
+  {
    "key": "australiaapprovesanewspaceportwaydownsouthwithgoodaccesstodesirableorb",
    "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
    "summary": "Also helpfully close to ‘world’s busiest’ re-entry range",
@@ -306,6 +1278,15 @@
    "outlet": "The Register",
    "feed_region": "global",
    "published": "2026-12-18T00:30:30+00:00"
+  },
+  {
+   "key": "channel40ordersmoresavagesundays",
+   "title": "Channel 4.0 orders more Savage Sundays",
+   "summary": "Channel 4’s digital entertainment channel, Channel 4.0 has ordered 53 new episodes of Savage Sundays from creator-founded production company After Party Studios. The order will see Savage Sundays continue to showcase a different format each week, spanning everything from dating and relationships to identity,...",
+   "link": "https://www.advanced-television.com/2026/12/18/channel-4-0-orders-more-savage-sundays/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-18T00:22:16+00:00"
   },
   {
    "key": "robertpattinsonmattreevestoproducethehiddenremakeatnewlineexclusive",
@@ -25929,942 +26910,6 @@
    "outlet": "BBC Business",
    "feed_region": "uk",
    "published": "2026-12-08T13:37:16+00:00"
-  },
-  {
-   "key": "canoutofhomebecomeanoutcomeschannel",
-   "title": "Can out-of-home become an outcomes channel?",
-   "summary": "How Perion is building the infrastructure to buy ads based on performance. Read More",
-   "link": "https://mediaincanada.com/2026/12/08/can-out-of-home-become-an-outcomes-channel/",
-   "outlet": "Media in Canada",
-   "feed_region": "americas",
-   "published": "2026-12-08T13:22:44+00:00"
-  },
-  {
-   "key": "linustorvaldsplanstodeliverlinux74forchristmaswithonerequest",
-   "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas – with one request",
-   "summary": "He specifically said, ‘I expect everybody to relax over the holidays. Including me.’",
-   "link": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-08T13:19:35+00:00"
-  },
-  {
-   "key": "nexstarsnewsnationreleasesnewpromosfeaturingrealpeopleshonestfeedback",
-   "title": "Nexstar’s NewsNation Releases New Promos Featuring Real People’s Honest Feedback",
-   "summary": "The post Nexstar’s NewsNation Releases New Promos Featuring Real People’s Honest Feedback appeared first on TV News Check .",
-   "link": "https://newsblues.com/2026/12/08/nexstars-newsnation-releases-new-promos-featuring-real-peoples-honest-feedback/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T13:18:08+00:00"
-  },
-  {
-   "key": "radio1namestwentypresentersforchristmastakeover",
-   "title": "Radio 1 names twenty presenters for Christmas takeover",
-   "summary": "Twenty presenters will take over Radio 1 shows from Boxing Day, following a live Christmas Day breakfast show with Greg James",
-   "link": "https://radiotoday.co.uk/2026/12/radio-1-names-twenty-presenters-christmas-takeover-2026/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-08T13:17:29+00:00"
-  },
-  {
-   "key": "adcockfaithwetmoreleadcrs2027newfacesclass",
-   "title": "Adcock, Faith, Wetmore Lead CRS 2027 New Faces Class",
-   "summary": "Five acts are headed to one of Country radio's most revered stages next March in Nashville. Gavin Adcock, Carter Faith, Greylan James, Shane Profitt, and Tucker Wetmore will perform in the CRS 2027 New Faces of Country Music Show, earning the honor from a field of 13.",
-   "link": "https://radioink.com/2026/12/08/crs-2027-new-faces-of-country-music-class/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T13:16:17+00:00"
-  },
-  {
-   "key": "raspberrypicannowentersuspendedanimation",
-   "title": "Raspberry Pi can now enter suspended animation",
-   "summary": "Can we set a wake-up call for when RAM prices go down?",
-   "link": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T13:15:00+00:00"
-  },
-  {
-   "key": "searchisfootingretailmediasbillin2027",
-   "title": "Search Is Footing Retail Media’s Bill in 2027",
-   "summary": "59% of buyers feel pressured to buy retail ads, according to a study by NewtonX.",
-   "link": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T13:00:00+00:00"
-  },
-  {
-   "key": "trumpgivennbachampionshipring",
-   "title": "Trump given NBA championship ring",
-   "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-   "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-08T12:59:47+00:00"
-  },
-  {
-   "key": "radiocarolinereturnstorossrevengeforchristmas",
-   "title": "Radio Caroline returns to Ross Revenge for Christmas",
-   "summary": "Radio Caroline will broadcast live from Ross Revenge on Christmas Day and Boxing Day, with programmes from 6am until midnight on both days",
-   "link": "https://radiotoday.co.uk/2026/12/radio-caroline-ross-revenge-christmas-boxing-day-2026/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-08T12:56:02+00:00"
-  },
-  {
-   "key": "toriespledgetoscrapstampdutyonsharesformostcompanies",
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-08T12:40:14+00:00"
-  },
-  {
-   "key": "netflixexpandsfamilyofferingwithnewfilmsseriesandgames",
-   "title": "Netflix expands family offering with new films, series and games",
-   "summary": "Netflix is expanding its kids and family offering with new animated films, series, games and interactive experiences, as the streaming service reveals that family programming accounts for more than 15% […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/netflix-expands-family-offering-with-new-films-series-and-games/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T12:31:46+00:00"
-  },
-  {
-   "key": "alpinelinuxgivestheallclearforaiassistedcode",
-   "title": "Alpine Linux gives the all clear for AI-assisted code",
-   "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
-   "link": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T12:29:00+00:00"
-  },
-  {
-   "key": "insideopenaisscrambletostopaiagentsfromgoingrogue",
-   "title": "Inside OpenAI’s Scramble To Stop AI Agents From Going Rogue",
-   "summary": "The company is trying to better understand what happens inside an AI model and create new ways of policing systems during training. The post Inside OpenAI’s Scramble To Stop AI Agents From Going Rogue appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/ai/article/inside-openais-scramble-to-stop-ai-agents-from-going-rogue/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T12:24:32+00:00"
-  },
-  {
-   "key": "thenewyorktimessuesspacexsaiunitforcopyrightinfringement",
-   "title": "The New York Times Sues SpaceX’s AI Unit For Copyright Infringement",
-   "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative AI. The post The New York Times Sues SpaceX’s AI Unit For Copyright Infringement appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/ai/article/the-new-york-times-sues-spacexs-ai-unit-for-copyright-infringement/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T12:21:07+00:00"
-  },
-  {
-   "key": "threechargedwithconspiringtodivertnvidiatechnologytochina",
-   "title": "Three charged with conspiring to divert Nvidia technology to China",
-   "summary": "Three people, including one believed to have business links to the Chinese military, have been charged with ​conspiring ⁠to ⁠divert Nvidia chips to China, the US justice department has said.",
-   "link": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
-   "outlet": "Sky News Tech",
-   "feed_region": "uk",
-   "published": "2026-12-08T12:08:00+00:00"
-  },
-  {
-   "key": "rivalsbecomesfirstdisneyukseriespreservedinbfinationalarchive",
-   "title": "Rivals becomes first Disney+ UK series preserved in BFI National Archive",
-   "summary": "Eight episodes of Rivals series one have been digitally preserved by the BFI as part of the National Television Archive, one of the world’s largest archive collections of television content The post Rivals becomes first Disney+ UK series preserved in BFI National Archive appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/media-management/rivals-becomes-first-disney-uk-series-preserved-in-bfi-national-archive",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:54:56+00:00"
-  },
-  {
-   "key": "eccyoulatersapuserspreparetosailpast2027supportdeadline",
-   "title": "ECC you later: SAP users prepare to sail past 2027 support deadline",
-   "summary": "Paying a bit more for support beats botching a mammoth migration, says user group chief",
-   "link": "https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T11:52:50+00:00"
-  },
-  {
-   "key": "greattvproductsneedmorethangreatuxtheyneedtrust",
-   "title": "Great TV Products Need More Than Great UX. They Need Trust",
-   "summary": "Lena Saghian on why TV operating systems pushing their own content can lead to recommendations consumers don’t trust. The post Great TV Products Need More Than Great UX. They Need Trust appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/great-tv-products-need-more-than-great-ux-they-need-trust/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:50:25+00:00"
-  },
-  {
-   "key": "scriptdoctorportugalrewritesitsincentiveplaybook",
-   "title": "SCRI.PT doctor: Portugal rewrites its incentive playbook",
-   "summary": "Six months after applications opened for Portugal's SCRI.PT programme, Portugal Film Commission executive director Ana Marques tells C21 why she doesn’t want to compete simply on percentages, par...",
-   "link": "https://www.c21media.net/department/fundamentals/scri-pt-doctor-portugal-rewrites-its-incentive-playbook/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:47:52+00:00"
-  },
-  {
-   "key": "sportsnewslettersarethrivingonsubstack",
-   "title": "Sports Newsletters Are Thriving On Substack",
-   "summary": "While much of media is in turmoil, a community of sportswriters is finding sustainability on Substack — and the company is all in. The post Sports Newsletters Are Thriving On Substack appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/journalism/article/sports-newsletters-are-thriving-on-substack/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:46:00+00:00"
-  },
-  {
-   "key": "telenetappointsvirginmediairelandexecutiveascto",
-   "title": "Telenet appoints Virgin Media Ireland executive as CTO",
-   "summary": "Belgian operator Telenet has appointed Monika Nowak-Toporowicz as Chief Technology Officer, effective 1 February 2027. She joins from Virgin Media Ireland, where she is currently Chief Technology and Innovation Officer. […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/telenet-appoints-virgin-media-ireland-executive-as-cto/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:45:16+00:00"
-  },
-  {
-   "key": "metafightsbidtorevivesuitoveradsforpumpanddumpscams",
-   "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
-   "summary": "Meta Platforms is urging a federal appellate court to reject an attempt by a group of Facebook and Instagram users to revive claims over \"pump-and-dump\" investment scams that were advertised on the social platforms. The post Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams appeared first on TV News...",
-   "link": "https://tvnewscheck.com/regulation/article/meta-fights-bid-to-revive-suit-over-ads-for-pump-and-dump-scams/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:39:20+00:00"
-  },
-  {
-   "key": "retailgiantwoolworthsandaustraliaposthitbysuspectedcyberattacks",
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:35:44+00:00"
-  },
-  {
-   "key": "trumpprettysurefederalfilmtaxcreditwillpasscongresssoonerorlater",
-   "title": "Trump ‘Pretty Sure’ Federal Film Tax Credit Will Pass Congress, Sooner Or Later",
-   "summary": "Praising the merits of “divided government” as Democrats prepare to take over both the House of Representatives and Senate next month, the former Apprentice host said at the Kennedy Center Honors , “It doesn’t matter when it passes, it’ll pass.” The post Trump ‘Pretty Sure’ Federal Film Tax Credit Will Pass...",
-   "link": "https://tvnewscheck.com/business/article/trump-pretty-sure-federal-film-tax-credit-will-pass-congress-sooner-or-later/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:31:09+00:00"
-  },
-  {
-   "key": "superbowlmariahcareytoperformnationalanthemwithlaineywilsonjohnlegenda",
-   "title": "Super Bowl: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
-   "summary": "Carey will be singing the National Anthem ahead of the big game on Feb. 14, 2027, which will air live on ESPN, ABC, Disney+, ESPN Deportes and Univision. The post Super Bowl: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/programming/article/super-bowl-mariah-carey-to-perform-national-anthem-with-lainey-wilson-john-legend-also-joining-performance-lineup/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:26:16+00:00"
-  },
-  {
-   "key": "lionsgatevicechaironsalechatterwelikeourpositionrightnow",
-   "title": "Lionsgate Vice Chair On Sale Chatter: ‘We Like Our Position Right Now’",
-   "summary": "The Hollywood studio reportedly received a takeover offer from Legendary Entertainment and owner Apollo. The post Lionsgate Vice Chair On Sale Chatter: ‘We Like Our Position Right Now’ appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/lionsgate-vice-chair-on-sale-chatter-we-like-our-position-right-now/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:21:41+00:00"
-  },
-  {
-   "key": "howbrandsandagenciescansurvivethemegamergerera",
-   "title": "How Brands and Agencies Can Survive the Megamerger Era",
-   "summary": "The business environment for global consumer brands has never been more challenging, thanks to the “bigger-is-better ethos” driving the global economy. The relentless wave of corporate megamergers—Paramount Skydance and Warner […]",
-   "link": "https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:15:52+00:00"
-  },
-  {
-   "key": "indiareleasesbulkwhiskyheldintradetariffrow",
-   "title": "India releases bulk whisky held in trade tariff row",
-   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:13:22+00:00"
-  },
-  {
-   "key": "indiatoreleasebulkwhiskyheldintradetariffrow",
-   "title": "India to release bulk whisky held in trade tariff row",
-   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:13:22+00:00"
-  },
-  {
-   "key": "quicklinkintroducesstudioprorooms",
-   "title": "QuickLink Introduces StudioPro Rooms",
-   "summary": "The post QuickLink Introduces StudioPro Rooms appeared first on TV News Check .",
-   "link": "https://www.tvtechnology.com/production/remote-production/quicklink-introduces-studiopro-rooms",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:12:41+00:00"
-  },
-  {
-   "key": "owcshipsthunderbaydualstoragedockingsystem",
-   "title": "OWC Ships ThunderBay Dual Storage & Docking System",
-   "summary": "The post OWC Ships ThunderBay Dual Storage & Docking System appeared first on TV News Check .",
-   "link": "https://www.tvtechnology.com/infrastructure/storage/owc-ships-thunderbay-dual-storage-and-docking-system",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:11:13+00:00"
-  },
-  {
-   "key": "yospaceacquiredbysellsideadvertisingcompanymagnite",
-   "title": "Yospace acquired by sell-side advertising company Magnite",
-   "summary": "The deal expands Magnite’s international CTV footprint, particularly across Europe, where Yospace works with ITV, RTL, Channel 4, TV4, Allente, TV2 Norway, and Tele2 The post Yospace acquired by sell-side advertising company Magnite appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/business/yospace-acquired-by-sell-side-advertising-company-magnite",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:06:58+00:00"
-  },
-  {
-   "key": "ukgivessocialmediagiantsuntilmay26tobootoutunder16s",
-   "title": "UK gives social media giants until May 26 to boot out under-16s",
-   "summary": "Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too",
-   "link": "https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T11:03:00+00:00"
-  },
-  {
-   "key": "metatiktokandyoutubetotake72ofvideoadvertisingby2031",
-   "title": "Meta, TikTok and YouTube to take 72% of video advertising by 2031",
-   "summary": "Meta, TikTok and YouTube are forecast to capture 72% of global video advertising revenues by 2031, generating a combined $545 billion annually, according to new research from Omdia. Presenting the […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/meta-tiktok-and-youtube-to-take-72-of-video-advertising-by-2031/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:01:58+00:00"
-  },
-  {
-   "key": "rtldeutschlandsellsyospacetomagnite",
-   "title": "RTL Deutschland Sells Yospace to Magnite",
-   "summary": "German broadcaster RTL Deutschland this morning announced that it is selling Yospace, its ad tech subsidiary that specialises in server-side dynamic ad insertion, to Magnite for an undisclosed fee. RTL Deutschland says that as part of the transaction, it will continue to work closely with Yospace under a new...",
-   "link": "https://videoweek.com/2026/12/08/rtl-deutschland-sells-yospace-to-magnite/",
-   "outlet": "VideoWeek",
-   "feed_region": "uk",
-   "published": "2026-12-08T11:01:47+00:00"
-  },
-  {
-   "key": "incoaiwantstospeedupaiinferenceusingyouguesseditaiagents",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "key": "moveotherlithiumionthermalbatteriesareheatingup",
-   "title": "Move other lithium-ion. Thermal batteries are heating up.",
-   "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
-   "link": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "key": "pinterestispushingformoreofflinecreativityevenifinspirationcomesfromai",
-   "title": "Pinterest Is Pushing for More Offline Creativity, Even if Inspiration Comes From AI",
-   "summary": "Pinterest is a microcosm of the internet: It reports high user interest in offline experiences while struggling to address AI on its platform.",
-   "link": "https://www.cnet.com/news/social-media/pinterest-ai-creativity-trends-2026/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "key": "canadianledloomboticnabs5millionusdtoautomatewireharnessmanufacturing",
-   "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
-   "summary": "Backers include Root Ventures, Stripe’s Patrick Collison, YC’s Paul Graham, and the co-founders of Moltbook. The post Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing first appeared on BetaKit .",
-   "link": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "key": "annecywinnertheviolinistheadstochinaasdirectorervinhanreadieswula",
-   "title": "Annecy Winner ‘The Violinist’ Heads to China as Director Ervin Han Readies ‘Wula’",
-   "summary": "“The Violinist,” the animated feature that took the top prize at Annecy in June, opens in Chinese cinemas on Dec. 12 as its North American awards-season campaign continues. Co-directed by Singaporean filmmaker Ervin Han and Spanish animator Raúl García, the film is set during the Japanese occupation of Singapore in...",
-   "link": "https://variety.com/2026/film/news/annecy-winner-violinist-china-director-wula-1236968583/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:58:45+00:00"
-  },
-  {
-   "key": "rtldeutschlandbundlesrtlwithwowlivesportsfor3499permonth",
-   "title": "RTL Deutschland bundles RTL+ with WOW live sports for €34.99 per month",
-   "summary": "RTL Deutschland has launched a joint streaming bundle combining RTL+ Premium with WOW Live-Sport, bringing its entertainment offering together with Sky’s live sports coverage for €34.99 per month. Available in […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/rtl-deutschland-bundles-rtl-with-wow-live-sports-for-e34-99-per-month/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:55:22+00:00"
-  },
-  {
-   "key": "ukfactualproducersbemoanunpaiddevelopmentworkexpectedbybuyers",
-   "title": "UK factual producers bemoan unpaid development work expected by buyers",
-   "summary": "UK unscripted executives have claimed factual producers are now expected to do extensive unpaid development and pre-production work before risk-averse buyers will finally decide whether or not to green...",
-   "link": "https://www.c21media.net/news/uk-factual-producers-bemoan-unpaid-development-work-expected-by-buyers/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:54:38+00:00"
-  },
-  {
-   "key": "olliedeanereturnstoglobaltoleadadvertising",
-   "title": "Ollie Deane returns to Global to lead advertising",
-   "summary": "Former DAX leader Ollie Deane returns to Global in January as managing director of advanced advertising",
-   "link": "https://radiotoday.co.uk/2026/12/ollie-deane-returns-global-advanced-advertising/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:54:13+00:00"
-  },
-  {
-   "key": "bbciplayerclosesgaponnetflixinukstreamingrankings",
-   "title": "BBC iPlayer closes gap on Netflix in UK streaming rankings",
-   "summary": "Netflix remains the UK’s most considered streaming service, but BBC iPlayer is narrowing the gap, according to YouGov’s latest streaming platform rankings. The 2026 rankings, based on more than 14,950 […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/bbc-iplayer-closes-gap-on-netflix-in-uk-streaming-rankings/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:54:06+00:00"
-  },
-  {
-   "key": "connectedtvadvertisingtakescentrestageatnemzagreb",
-   "title": "Connected TV advertising takes centre stage at NEM Zagreb",
-   "summary": "The growing role of connected TV advertising, new audience measurement opportunities and the changing relationship between broadcasters and advertising agencies were among the main themes of the opening day of […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/connected-tv-advertising-takes-centre-stage-at-nem-zagreb/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:48:55+00:00"
-  },
-  {
-   "key": "fromlivefeedstoarchiveshelveswhataichangesforbroadcastersandwhatitdoes",
-   "title": "From live feeds to archive shelves: what AI changes for broadcasters, and what it doesn’t",
-   "summary": "AI can now cut, caption and reframe live sport and news for social media while the broadcast is still on air, and archive drama into vertical microdramas for a generation watching on their phone. Kawaljit Singh Bedi, co-founder and CTPO of AI video studio, Frammer AI, explains how that helps broadcasters, and where...",
-   "link": "https://www.tvbeurope.com/artificial-intelligence/from-live-feeds-to-archive-shelves-what-ai-changes-for-broadcasters-and-what-it-doesnt",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:44:41+00:00"
-  },
-  {
-   "key": "heatedrivalryheadstosouthkoreamongoliaindiainsphereabacusatfdeals",
-   "title": "Heated Rivalry heads to South Korea, Mongolia, India in Sphere Abacus ATF deals",
-   "summary": "Broadcasters and platforms in Asia, including South Korea's Watcha and Hong Kong's Now TV, acquired more than 240 hours of programming from Bell Media's Sphere Abacus at the Asia TV Forum & Market ...",
-   "link": "https://www.c21media.net/news/heated-rivalry-heads-to-south-korea-mongolia-india-in-sphere-abacus-atf-deals/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:42:49+00:00"
-  },
-  {
-   "key": "deutschetelekombundlesnetflixdisneyandhbomaxwithmonthlyswitchingoption",
-   "title": "Deutsche Telekom bundles Netflix, Disney+ and HBO Max with monthly switching option",
-   "summary": "Deutsche Telekom has introduced MagentaTV Smart+, a new subscription combining traditional television with three major streaming services, allowing customers to switch between Netflix, Disney+ and HBO Max every month. The […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/deutsche-telekom-bundles-netflix-disney-and-hbo-max-with-monthly-switching-option/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:38:00+00:00"
-  },
-  {
-   "key": "wkrpsrandymichaelsisradioinks2027executiveoftheyear",
-   "title": "WKRP’s Randy Michaels Is Radio Ink’s 2027 Executive of the Year",
-   "summary": "For bringing the most famous call letters in pop culture to life, raising the profile of American radio, and for proving that innovation and inspiration aren't just limited to \"the big guys,\" Radio Ink has named Randy Michaels as its 2027 Executive of the Year.",
-   "link": "https://radioink.com/2026/12/08/randy-michaels-radio-ink-2027-executive-of-the-year/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:30:44+00:00"
-  },
-  {
-   "key": "thirdpartiesinthemiddlegettingthemostoutofprojectconsultants",
-   "title": "Third Parties In The Middle: Getting The Most Out Of Project Consultants",
-   "summary": "Systems integrators, consultants and professional services teams are critical partners for media companies, but the relationship is teeming with complexities. The post Third Parties In The Middle: Getting The Most Out Of Project Consultants appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/third-parties-in-the-middle-getting-the-most-out-of-project-consultants/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:30:00+00:00"
-  },
-  {
-   "key": "itnproductionsspotlightstragedyofmalesuicideindocumentaryforuks5",
-   "title": "ITN Productions spotlights tragedy of male suicide in documentary for UK’s 5",
-   "summary": "Paramount-owned 5 in the UK has commissioned a one-off documentary investigating the scourge of male suicide in the UK and what can be done to save lives. Breaking Point: Suicide with Dan Walker (worki...",
-   "link": "https://www.c21media.net/news/itn-productions-spotlights-tragedy-of-male-suicide-in-documentary-for-uks-5/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:27:28+00:00"
-  },
-  {
-   "key": "stoppingtheerosionofradio",
-   "title": "Stopping the Erosion of Radio",
-   "summary": "(Mike McVay) During a recent conversation with one of the media industry’s most respected researchers, it was said that audio consumers have a higher, more positive regard for radio than those who are employed in radio. It’s true that radio is suffering economic challenges.",
-   "link": "https://radioink.com/2026/12/08/mike-mcvay-stopping-the-erosion-of-radio/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:25:00+00:00"
-  },
-  {
-   "key": "34stationslaterifeelbetteraboutradio",
-   "title": "34 Stations Later, I Feel Better About Radio",
-   "summary": "(John Shomby) As I mentioned last week, I recently spent more than 40 days on a tour bus with a new artist, coaching him through his first visits to radio stations around the country. By the time I got home, I was thinking about how many people in our industry could use the trip I just took.",
-   "link": "https://radioink.com/2026/12/08/john-shomby-34-stations-later-i-feel-better-about-radio/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:24:00+00:00"
-  },
-  {
-   "key": "nabtakesconnoisseursownershippitchtogomezsoffice",
-   "title": "NAB Takes Connoisseur’s Ownership Pitch to Gomez’s Office",
-   "summary": "Connoisseur Media's push to make Big Tech part of the FCC's radio deal reviews now has the industry's biggest lobby behind it. The NAB told Commissioner Anna Gomez's office it agrees with Connoisseur's proposed changes to the draft ownership order ahead of the December 17 vote.",
-   "link": "https://radioink.com/2026/12/08/nab-backs-connoisseur-big-tech-radio-ownership-quadrennial/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:23:36+00:00"
-  },
-  {
-   "key": "innerbanksmediasoperationsantaclausraises88kinnc",
-   "title": "Inner Banks Media’s Operation Santa Claus Raises $88K in NC",
-   "summary": "Inner Banks Media wrapped this year's Operation Santa Claus campaign with two days of on-air fundraising for the Salvation Army in Greenville and Morehead City, raising $88,081. IBX has raised more than $750,000 through its radiothons since joining the effort in 2009.",
-   "link": "https://radioink.com/2026/12/08/ibx-media-operation-santa-claus-2026-salvation-army/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:19:03+00:00"
-  },
-  {
-   "key": "nvidiaagreedtononpublicagreementwithchinatoplawyertellscongress",
-   "title": "Nvidia agreed to 'non-public' agreement with China, top lawyer tells Congress",
-   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:17:17+00:00"
-  },
-  {
-   "key": "nvidiamadenonpublicagreementwithchinatoplawyertellscongress",
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:17:17+00:00"
-  },
-  {
-   "key": "twodayslefttoenterthe2027graciesattheearlybirdrate",
-   "title": "Two Days Left to Enter the 2027 Gracies at the Early-Bird Rate",
-   "summary": "The early-bird entry window for the 52nd Gracie Awards closes Thursday, December 10. The Alliance for Women in Media Foundation is accepting radio, podcast, and digital work from 2026, including in a new local radio category for public service announcements and community engagement.",
-   "link": "https://radioink.com/2026/12/08/gracie-awards-2027-early-bird-deadline-december-10/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:17:12+00:00"
-  },
-  {
-   "key": "ukhopesenergystorageprojectswillknockbillionsoffbills",
-   "title": "UK hopes energy storage projects will knock billions off bills",
-   "summary": "A mix of schemes will be filled with renewable power, then discharged as needed",
-   "link": "https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T10:15:00+00:00"
-  },
-  {
-   "key": "magnitetoacquireyospacefromrtldeutschland",
-   "title": "Magnite to acquire Yospace from RTL Deutschland",
-   "summary": "US advertising technology company Magnite is to acquire Yospace from RTL Deutschland, adding dynamic ad insertion (DAI) technology to its connected TV (CTV) advertising platform. The transaction, which covers 100% […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/magnite-to-acquire-yospace-from-rtl-deutschland/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:14:17+00:00"
-  },
-  {
-   "key": "instagramyoutubetiktokandmoretobebannedforukteensunder16startinginmay",
-   "title": "Instagram, YouTube, TikTok and More to Be Banned for U.K. Teens Under 16 Starting in May",
-   "summary": "Britain will bar under-16s from holding accounts on social media platforms from May 26, 2027, under regulations laid before the U.K. parliament on Tuesday. The government expects the restrictions to cover YouTube, TikTok, Instagram, Snapchat, Facebook, X, Reddit, Threads and Twitch. Discord and Pinterest were added...",
-   "link": "https://variety.com/2026/digital/news/instagram-youtube-tiktok-banned-uk-under-16s-may-2-1236968559/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:10:30+00:00"
-  },
-  {
-   "key": "howanimolfoundaprisontofilmdespitefloodingandmarvelmoneyhurdles",
-   "title": "How ‘Animol’ Found a Prison to Film Despite Flooding and “Marvel Money” Hurdles",
-   "summary": "The feature directorial debut of 'Adolescence' actor Ashley Walters was in the spotlight at Focus 2026 in London.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/animol-found-prison-to-film-despite-flooding-marvel-money-1236771757/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:06:24+00:00"
-  },
-  {
-   "key": "soyouwanttobeahumanbrandintheageofai",
-   "title": "So You Want to Be a Human Brand in the Age of AI?",
-   "summary": "As we head rapidly towards the end of 2026, it’s clear that one theme has dominated marketing discussions this year; the tension between AI and humans. At Cannes and more […]",
-   "link": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:02:12+00:00"
-  },
-  {
-   "key": "historianaliceloxtonlinkswithtinopolisfirmsonhistorycontentyoutubechan",
-   "title": "Historian Alice Loxton links with Tinopolis firms on history content, YouTube channel",
-   "summary": "London-based digital content agency UpStream Media, prodco Pioneer Productions and distributor Passion Distribution, all part of Tinopolis Group, have partnered with historian, presenter and author Ali...",
-   "link": "https://www.c21media.net/news/historian-alice-loxton-links-with-tinopolis-group-firms-on-history-content-youtube-channel/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T10:00:29+00:00"
-  },
-  {
-   "key": "clutchbecomesaunicornasitnears1billioninannualrevenue",
-   "title": "Clutch becomes a unicorn as it nears $1 billion in annual revenue",
-   "summary": "Online used car retailer fuels up for Alberta and BC expansion with $115-million round. The post Clutch becomes a unicorn as it nears $1 billion in annual revenue first appeared on BetaKit .",
-   "link": "https://betakit.com/clutch-becomes-a-unicorn-as-it-nears-1-billion-in-annual-revenue/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-08T10:00:00+00:00"
-  },
-  {
-   "key": "yallolaunchesdachsfirstoperatorbrandedgoogletvstreamingbox",
-   "title": "yallo launches DACH’s first operator-branded Google TV streaming box",
-   "summary": "Swiss telecoms brand yallo, part of Sunrise, has launched what it describes as the first Google TV-based streaming device introduced by a telecoms operator in Germany, Austria and Switzerland (DACH). […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/08/yallo-launches-dachs-first-operator-branded-google-tv-streaming-box/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:55:12+00:00"
-  },
-  {
-   "key": "pinewoodgrouppreparesforthefuturewithsohonet",
-   "title": "Pinewood Group prepares for the future with Sohonet",
-   "summary": "Extending a partnership that has lasted a quarter of a century, the new agreement aims to support flexible production and ensure Pinewood's studios remain at the forefront of technological innovation The post Pinewood Group prepares for the future with Sohonet appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/production-post/pinewood-group-prepares-for-the-future-with-sohonet",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:33:58+00:00"
-  },
-  {
-   "key": "omavatapsmerzigofordigitaldistribution",
-   "title": "Omava taps Merzigo for digital distribution",
-   "summary": "NEWS BRIEF: US content company Omava has appointed digital media company Merzigo to digitally distribute its unscripted catalogue. Omava produces unscripted franchises and formats including Stop! Borde...",
-   "link": "https://www.c21media.net/news/omava-taps-merzigo-for-digital-distribution/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:33:53+00:00"
-  },
-  {
-   "key": "netflixscaresuphoteltransylvaniaspinofftoheadnewkidsandteensslate",
-   "title": "Netflix scares up Hotel Transylvania spin-off to head new kids and teens slate",
-   "summary": "A series spun off from the Hotel Transylvania animated film franchise leads Netflix's slate of kids' content for the holiday season and early 2027. Produced by Sony Pictures Animation, animated horror-...",
-   "link": "https://www.c21media.net/news/netflix-scares-up-hotel-transylvania-spin-off-to-head-new-kids-and-teens-slate/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:28:46+00:00"
-  },
-  {
-   "key": "banijaykidsfamilylaunchestotallyspiess8onyoutubeinus",
-   "title": "Banijay Kids & Family launches Totally Spies! S8 on YouTube in US",
-   "summary": "Banijay Kids & Family has launched season eight of animated series Totally Spies! on YouTube in the US. In partnership with YouTube, Banijay has also secured prominent promotional placement for the...",
-   "link": "https://www.c21media.net/news/banijay-kids-family-launches-totally-spies-s8-on-youtube-in-us/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:20:13+00:00"
-  },
-  {
-   "key": "elephantgoldfishvisualskiespartnertobring3dscanningtoireland",
-   "title": "Elephant Goldfish, Visualskies partner to bring 3D scanning to Ireland",
-   "summary": "The collaboration opens availability of 3D scanning technology to Irish productions, either at Ardmore Studios in Bray, Co. Wicklow or throughout the country with mobile teams The post Elephant Goldfish, Visualskies partner to bring 3D scanning to Ireland appeared first on TVBEurope .",
-   "link": "https://www.tvbeurope.com/production-post/elephant-goldfish-visualskies-partner-to-bring-3d-scanning-to-ireland",
-   "outlet": "TVBEurope",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:04:57+00:00"
-  },
-  {
-   "key": "doctorandopensourceadvocatedumpedfromnhsprojectovercriticalsocialmedia",
-   "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
-   "summary": "Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call",
-   "link": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T09:04:00+00:00"
-  },
-  {
-   "key": "cbsorderscrimedramastrikeforcesheriffcountryspinoffedgewatermedical",
-   "title": "CBS orders crime drama Strike Force, Sheriff Country spin-off Edgewater Medical",
-   "summary": "US broadcast network CBS has greenlit Sheriff Country spin-off Edgewater Medical and heartland crime drama Strike Force for the 2027/28 season. Both scripted dramas are produced by CBS Studios in assoc...",
-   "link": "https://www.c21media.net/news/cbs-orders-crime-drama-strike-force-sheriff-country-spin-off-edgewater-medical/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T09:01:12+00:00"
-  },
-  {
-   "key": "scootercrickandelliejamestoleadbritishindiefeaturegiantsexclusive",
-   "title": "Scooter Crick and Ellie James to Lead British Indie Feature ‘Giants’ (EXCLUSIVE)",
-   "summary": "Ellie James (“Steal,” “The Winter King,” “I May Destroy You”) and Scooter Crick (“Run,” “The Ruth Ellis Files: A Very British Crime Story”) are set to star in new independent drama “Giants,” marking the debut feature of writer and director Emma Miranda Moore (“That Night,” “Run,” “Jackson”). The grassroots...",
-   "link": "https://variety.com/2026/film/global/scooter-crick-ellie-james-british-indie-feature-giants-1236968409/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T09:00:00+00:00"
-  },
-  {
-   "key": "ubersquietholidayadputswomendriversandridersinthespotlight",
-   "title": "Uber’s Quiet Holiday Ad Puts Women Drivers and Riders in the Spotlight",
-   "summary": "Set to a Billie Eilish track, Uber's ad promotes Women Preferences through a Christmas Eve ride home.",
-   "link": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T09:00:00+00:00"
-  },
-  {
-   "key": "thehungergamessunriseonthereapingleadsukirelandboxofficeforthirdstraig",
-   "title": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office for Third Straight Week",
-   "summary": "Lionsgate U.K.’s dystopian prequel “The Hunger Games: Sunrise on the Reaping” retained the U.K. and Ireland box office crown for a third consecutive weekend, adding £2.4 million ($3.1 million) to propel its cumulative gross to £25.9 million ($33.7 million). Paramount’s comedy sequel “Focker-In-Law” held second...",
-   "link": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-focker-in-law-1236968537/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T08:55:41+00:00"
-  },
-  {
-   "key": "insidenetflixslavishepicempressofflameswherewomendefytraditioninbattle",
-   "title": "Inside Netflix’s Lavish Epic ‘Empress of Flames,’ Where Women Defy Tradition in Battle for Power",
-   "summary": "Being named the heir to the throne of the historic Thipaya Kingdom should be a point of joy and celebration for Princess Ananthip (Pimchanok Luevisadpaibul), the daughter and sole heir of the beloved King Phuka (Napasranch Mittiraroch). But in Netflix’s new Thai drama series, “Empress of Flames” (or “Plerng Phra...",
-   "link": "https://variety.com/2026/film/global/inside-netflix-epic-empress-of-flames-women-battle-for-power-1236967586/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T08:53:31+00:00"
-  },
-  {
-   "key": "weearn290000howourseesawmarriagehashelpedourcareers",
-   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-   "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-08T08:53:27+00:00"
-  },
-  {
-   "key": "whatdoesmanutdscrateringseasonmeanforamazonsallornothing",
-   "title": "What does Man Utd’s cratering season mean for Amazon’s All or Nothing?",
-   "summary": "Last week’s Content London saw editorial control in sports docs come under the spotlight as panellists debated whether Prime Video’s forthcoming series on Premier League strugglers Manchest...",
-   "link": "https://www.c21media.net/department/news-analysis/what-does-man-utds-cratering-season-mean-for-amazons-all-or-nothing/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-08T07:56:16+00:00"
-  },
-  {
-   "key": "supermarketchaintakesitselfofflineafterseeingcriminalactivityacrossadd",
-   "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-   "summary": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
-   "link": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T07:53:55+00:00"
-  },
-  {
-   "key": "georgemillerquitsasaustralianfilminstitutepatronplansrivalawardsbody",
-   "title": "George Miller Quits as Australian Film Institute Patron, Plans Rival Awards Body",
-   "summary": "George Miller is stepping down as patron of the Australian Film Institute after 25 years. With producer Doug Mitchell and Tropfest founder John Polson, he is setting up a new organization to rival the institute’s AACTA Awards, with the first ceremony planned for February 2028. The “Mad Max” filmmaker, who has also...",
-   "link": "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T07:48:42+00:00"
-  },
-  {
-   "key": "polljust1in5backabbchouseholdlevy",
-   "title": "Poll: Just 1 in 5 back a BBC household levy",
-   "summary": "Just one in five people (21 per cent) would support a household levy to fund the BBC if terrestrial television is not guaranteed, a poll of more than 5,500 adults has found. Almost eight in ten (78 per cent) said it would be unfair to make every home pay for the BBC if some could […]",
-   "link": "https://www.advanced-television.com/2026/12/08/poll-just-1-in-5-back-a-bbc-household-levy/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T07:22:55+00:00"
-  },
-  {
-   "key": "italycourtordersnordvpntoblockpirateserieastreams",
-   "title": "Italy: Court orders NordVPN to block pirate Serie A streams",
-   "summary": "The Court of Milan has ordered VPN provider NordVPN to block Italian users from accessing websites that illegally stream Serie A football matches. The decision upholds a preliminary injunction secured by Italy’s top-flight football league in February and marks the first time an Italian court has compelled a VPN...",
-   "link": "https://www.advanced-television.com/2026/12/08/italy-court-orders-nordvpn-to-block-pirate-serie-a-streams/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T07:14:21+00:00"
-  },
-  {
-   "key": "parkeholiday2026theinternetsfavoritesweatshirtgetsfestiveinfinaldropof",
-   "title": "Parke Holiday 2026: The Internet’s Favorite Sweatshirt Gets Festive in Final Drop of the Year",
-   "summary": "The seasonal drop also features fleece blankets, stockings, waffle knits and lots of loungewear for adults and kids alike.",
-   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/parke-holiday-drop-2026-christmas-mockneck-sweatshirt-price-1236771719/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-08T07:10:31+00:00"
-  },
-  {
-   "key": "surveyiplayergainsgroundonnetflixinukstreamingrankings",
-   "title": "Survey: iPlayer gains ground on Netflix in UK streaming rankings",
-   "summary": "Streaming services are now a staple part of most consumers’ media mix. YouGov Profiles data shows that 57 per cent of British adults pay to subscribe to a video streaming service. Netflix is the streaming service that most people would consider watching, based on 14,000+ YouGov BrandIndex survey responses from UK...",
-   "link": "https://www.advanced-television.com/2026/12/08/survey-iplayer-gains-ground-on-netflix-in-uk-streaming-rankings/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T07:03:02+00:00"
-  },
-  {
-   "key": "forecastmetatiktokyoutubetake72ofvideoadrevenuesby2031",
-   "title": "Forecast: Meta, TikTok, YouTube take 72% of video ad revenues by 2031",
-   "summary": "Speaking at NEM Zagreb, TV, video, and content-creation industry event, Maria Rua Aguete, Head of Media and Entertainment at Omdia, will reveal forecasts showing the growing concentration of global video advertising revenues among three digital giants. The global video advertising market is forecast to reach $754...",
-   "link": "https://www.advanced-television.com/2026/12/08/forecast-meta-tiktok-youtube-take-72-of-video-ad-revenues-by-2031/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T06:58:36+00:00"
-  },
-  {
-   "key": "retailgiantwoolworthswebsitesdownafternewsuspectedcyberattack",
-   "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
-   "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-12-08T06:52:29+00:00"
-  },
-  {
-   "key": "newjeanstoreturnasduoofhaerinandhyeinasminjiturnstoactinghannigoessolo",
-   "title": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
-   "summary": "K-pop girl group NewJeans will return with a new album in the first half of 2027 featuring only two of its members, Haerin and Hyein, while Minji moves into acting and Hanni goes solo, the group’s label Ador said Tuesday. The announcement sets up the group’s first release under the NewJeans name since 2024....",
-   "link": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:44:18+00:00"
-  },
-  {
-   "key": "rupertgrintisthevoiceoftreasureisland",
-   "title": "Rupert Grint is the voice of Treasure Island",
-   "summary": "Pieces of Eight! . Sponsored by David Senra. David Senra: Conversations with the greatest living founders like Sam Altman, Michael Dell, Daniel Ek and Tobi Lütke. Listen now https://podnews.net/cc/3862 Visit https://podnews.net/update/grint-golden-globes for the story links in full, and to get our daily newsletter.",
-   "link": "https://podnews.net/update/grint-golden-globes",
-   "outlet": "Podnews",
-   "feed_region": "global",
-   "published": "2026-12-08T06:26:31+00:00"
-  },
-  {
-   "key": "magnitetoacquireyospace",
-   "title": "Magnite to acquire Yospace",
-   "summary": "Magnite, the independent sell-side advertising company, has entered into an agreement to acquire Yospace, a leading provider of dynamic ad insertion (DAI) technology for streaming and live video, from RTL Deutschland. The transaction is expected to close in early January, subject to customary closing conditions....",
-   "link": "https://www.advanced-television.com/2026/12/08/magnite-to-acquire-yospace/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T06:21:41+00:00"
-  },
-  {
-   "key": "nasasnancygraceromanspacetelescopealreadyworksreallyreallywell",
-   "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-   "summary": "First set of snaps come during calibration of L2 observatory",
-   "link": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-08T06:14:56+00:00"
-  },
-  {
-   "key": "pinterestpredictsa2027ofbeansglitterandgrownupsleepoversultaanddietcok",
-   "title": "Pinterest Predicts a 2027 of Beans, Glitter, and Grown-Up Sleepovers. Ulta and Diet Coke Are In.",
-   "summary": "Pinterest just published its annual trends forecast, accompanied by a two-day NYC pop-up.",
-   "link": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:10:52+00:00"
-  },
-  {
-   "key": "bfidisneyannouncearchivecollaboration",
-   "title": "BFI, Disney+ announce archive collaboration",
-   "summary": "The Walt Disney Company UK & Ireland and the BFI have announced a collaboration to preserve a selection of culturally significant Disney+ UK original productions in the BFI National Archive. Rivals Season 1 is the first Disney+ series to enter the national collection of film, television and the moving image, with...",
-   "link": "https://www.advanced-television.com/2026/12/08/bfi-disney-announce-archive-collaboration/",
-   "outlet": "Advanced Television",
-   "feed_region": "uk",
-   "published": "2026-12-08T06:04:38+00:00"
-  },
-  {
-   "key": "kpopgirlgroupnewjeanstoreturnasaduohybesharesupdatesonremainingmembers",
-   "title": "K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members",
-   "summary": "The girl group has been at the center of a lengthy legal battle between the members of the group and their label Ador, a sublabel of Korean entertainment giant Hybe.",
-   "link": "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:01:37+00:00"
-  },
-  {
-   "key": "thefutureoftvadvertisingglobal2026liveblog",
-   "title": "The Future of TV Advertising Global 2026: Live blog",
-   "summary": "Follow along for The Media Leader's live coverage of the global advertising conference.",
-   "link": "https://uk.themedialeader.com/the-future-of-tv-advertising-global-2026-live-blog/",
-   "outlet": "The Media Leader",
-   "feed_region": "uk",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "codeandtheorystandsonthecuttingedgeofagencyaiproducts",
-   "title": "Code and Theory Stands on the Cutting Edge of Agency AI Products",
-   "summary": "The agency's staff is evenly split between creatives and engineers.",
-   "link": "https://www.adweek.com/agencies/code-and-theory-stands-on-the-cutting-edge-of-agency-ai-products/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "galesaipoweredstrategydrivesefficiencyinsidetheagencyandforclients",
-   "title": "Gale’s AI-Powered Strategy Drives Efficiency Inside the Agency and for Clients",
-   "summary": "The “business agency” has the wind at its back, with new client wins jumping 20%.",
-   "link": "https://www.adweek.com/agencies/gales-ai-powered-strategy-drives-efficiency-inside-the-agency-and-for-clients/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "campaignsfororeoandkitkatheapglobalacclaimonvml",
-   "title": "Campaigns for Oreo and KitKat Heap Global Acclaim on VML",
-   "summary": "Whether in Mexico or Europe, the agency finds resonance wherever it looks.",
-   "link": "https://www.adweek.com/agencies/campaigns-for-oreo-and-kitkat-heap-global-acclaim-on-vml/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "proprietaryaiproductspropelvccpto10netrevenuegrowth",
-   "title": "Proprietary AI Products Propel VCCP to 10% Net Revenue Growth",
-   "summary": "The agency boasts at impressive 67% pitch success rate, with new clients including Ikea, Just Eat, and Tinder.",
-   "link": "https://www.adweek.com/agencies/proprietary-ai-products-propel-vccp-to-10-net-revenue-growth/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "afteratough2025fallonemergesstrongerthanbefore",
-   "title": "After a Tough 2025, Fallon Emerges Stronger Than Before",
-   "summary": "In operation for over 45 years, the agency credits “unpretentiousness” for its longevity.",
-   "link": "https://www.adweek.com/agencies/after-a-tough-2025-fallon-emerges-stronger-than-before/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "sportstookthespotlightin2026andsodidmulticulturalagencythecommunity",
-   "title": "Sports Took the Spotlight in 2026, and So Did Multicultural Agency The Community",
-   "summary": "Its ambition is to give brands the confidence to play a visible role in culture as a way of driving business growth.",
-   "link": "https://www.adweek.com/agencies/sports-took-the-spotlight-in-2026-and-so-did-multicultural-agency-the-community/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "morethanamediaagencynoblepeoplecracksbusinesschallenges",
-   "title": "More Than a Media Agency, Noble People Cracks Business Challenges",
-   "summary": "Ben Hurst’s non-agency expertise helped clients find new audiences while growing its service suite.",
-   "link": "https://www.adweek.com/agencies/more-than-a-media-agency-noble-people-cracks-business-challenges/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "peoplefirstculturebegetsdeeplyhumanworkatcornertablecreative",
-   "title": "People-First Culture Begets Deeply Human Work at Corner Table Creative",
-   "summary": "In two years, the women-owned agency has gone from startup to social-first powerhouse.",
-   "link": "https://www.adweek.com/agencies/people-first-culture-begets-deeply-human-work-at-corner-table-creative/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
-  },
-  {
-   "key": "billiondollarboysaiinnovationdemystifiesinfluencerbrandmatchmaking",
-   "title": "Billion Dollar Boy’s AI Innovation Demystifies Influencer-Brand Matchmaking",
-   "summary": "The shop had its first acquisition, Creator Authority, as it grew gross profits 14% year-over-year.",
-   "link": "https://www.adweek.com/agencies/billion-dollar-boys-ai-innovation-demystifies-influencer-brand-matchmaking/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-08T06:00:00+00:00"
   }
  ]
 }
