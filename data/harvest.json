@@ -1,6 +1,447 @@
 {
- "updated": "2026-12-22T02:52:00+00:00",
+ "updated": "2026-12-22T10:47:08+00:00",
  "items": [
+  {
+   "key": "sabcreaches35millionregisteredusers",
+   "title": "SABC+ reaches 3.5 million registered users",
+   "summary": "South African public broadcaster SABC has reported that its SABC+ streaming platform has reached 3.5 million registered users, adding 500,000 since August as it continues to expand its digital audience. […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/22/sabc-reaches-3-5-million-registered-users/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:44:02+00:00"
+  },
+  {
+   "key": "metamusescannowtalktoeachother",
+   "title": "Meta Muses can now talk to each other",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both...",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-22T10:41:22+00:00"
+  },
+  {
+   "key": "portugalproposesoneyearextensionofmobilespectrumlicences",
+   "title": "Portugal proposes one-year extension of mobile spectrum licences",
+   "summary": "Portuguese communications regulator ANACOM has proposed extending mobile spectrum licences held by MEO, NOS and Vodafone Portugal for a further year after delays in establishing the fees required for their […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/22/portugal-proposes-one-year-extension-of-mobile-spectrum-licences/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:40:37+00:00"
+  },
+  {
+   "key": "angacomandfibrehorizonsjoinforcesforcologneevent",
+   "title": "ANGA COM and Fibre Horizons join forces for Cologne event",
+   "summary": "ANGA COM and Fibre Council Europe have announced a partnership that will bring their respective industry events together in Cologne from 1 to 3 June 2027, creating a new European […]",
+   "link": "https://www.broadbandtvnews.com/2026/12/22/anga-com-and-fibre-horizons-join-forces-for-cologne-event/",
+   "outlet": "Broadband TV News",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:37:54+00:00"
+  },
+  {
+   "key": "waynerooneyfootballquizsetforbbc",
+   "title": "Wayne Rooney football quiz set for BBC",
+   "summary": "NEWS BRIEF: The BBC is teaming up with former Everton and England striker Wayne Rooney for a new footballing quizshow. Hosted by comedian Alex Brooker, Can You Beat Wayne Rooney? will launch on January...",
+   "link": "https://www.c21media.net/news/wayne-rooney-football-quiz-set-for-bbc/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:36:20+00:00"
+  },
+  {
+   "key": "opensourceisabigadvantageforvulndetectionpostgresqlcoreteammembersays",
+   "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+   "summary": "The 'more eyes on the code' idea is amplified with LLMs",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-22T10:34:00+00:00"
+  },
+  {
+   "key": "ukgovernmentborrowslessthanexpectedinnovember",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:32:49+00:00"
+  },
+  {
+   "key": "broadcasterscharthardwonprogressonthepathtostorycentricworkflows",
+   "title": "Broadcasters Chart Hard-Won Progress On The Path To Storycentric Workflows",
+   "summary": "Leaders from CBC, Spectrum News, Sinclair, AP and Cuez relayed their varying trajectories into storycentricity — and the impediments and upshots they’re finding in the journey — in a panel at TVNewsCheck’s NewsTECHForum conference last week. The post Broadcasters Chart Hard-Won Progress On The Path To Storycentric...",
+   "link": "https://tvnewscheck.com/tech/article/broadcasters-chart-hard-won-progress-on-the-path-to-storycentric-workflows/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:30:00+00:00"
+  },
+  {
+   "key": "trumprenamedaisuperintelligenceshouldyournewsroomfollow",
+   "title": "Trump Renamed AI ‘Super Intelligence.’ Should Your Newsroom Follow?",
+   "summary": "A federal executive order changed Washington's vocabulary. An Ipsos survey shows how much more familiar Americans are with the term AI. ( Image via ORDO AI ) The post Trump Renamed AI ‘Super Intelligence.’ Should Your Newsroom Follow? appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/ai/article/trump-renamed-ai-super-intelligence-should-your-newsroom-follow/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:25:00+00:00"
+  },
+  {
+   "key": "whatradioshouldwantforchristmas",
+   "title": "What Radio Should Want for Christmas",
+   "summary": "(Mike McVay) While not all celebrate Christmas, for six weeks leading up to the end of the year, it is radio’s Christmas. We’re nearing the end of that season in a few days. NOW is the time to start thinking about radio’s Christmas season for 2027.",
+   "link": "https://radioink.com/2026/12/22/what-radio-should-want-for-christmas/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:25:00+00:00"
+  },
+  {
+   "key": "theoriginalinfluencersthosewhomoldedcareers",
+   "title": "The Original Influencers: Those Who Molded Careers",
+   "summary": "(John Shomby) In today’s world, we’ve attached a whole new meaning to the word “influencer.” We measure influence in followers, likes, views and engagement. But long before social media, there were influencers who measured their success in something entirely different.",
+   "link": "https://radioink.com/2026/12/22/john-shomby-the-original-influencers/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:24:00+00:00"
+  },
+  {
+   "key": "clevelandsstarradiothonstrikesgoldforrainbowbabies",
+   "title": "Cleveland’s Star Radiothon Strikes Gold for Rainbow Babies",
+   "summary": "Jen Toohey and Tim Richards spent December 11 sharing the stories of young patients at UH Rainbow Babies & Children's Hospital, and Cleveland listeners answered. Their all-day broadcast on Audacy Adult Contemporary Star 102 (WDOK) kept a holiday fundraiser that dates back to 2003 growing for another year.",
+   "link": "https://radioink.com/2026/12/22/star-102-rainbow-radiothon-2026-uh-rainbow-babies/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:21:14+00:00"
+  },
+  {
+   "key": "wsspscoresaholidaywinforchildrenswisconsin",
+   "title": "WSSP Scores A Holiday Win For Children’s Wisconsin",
+   "summary": "Two decades into its annual holiday toy drive, Audacy's Sports 105.7 The Fan (WSSP) is still finding new ways to rally Milwaukee. Host Steve \"Sparky\" Fifer led a five-day rally, and even a young cancer survivor pitched in to help Children's Wisconsin.",
+   "link": "https://radioink.com/2026/12/22/105-7-the-fan-wssp-toy-drive-2026-childrens-wisconsin/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:20:37+00:00"
+  },
+  {
+   "key": "idahoslargesttoydriveturnstenwithamountainofgifts",
+   "title": "Idaho’s Largest Toy Drive Turns Ten With a Mountain of Gifts",
+   "summary": "Cumulus Media's NewsTalk KBOI (KBOI-AM) marked a decade of Idaho's Largest Toy Drive for the US Marine Corps Reserve Toys for Tots program. Listeners and community partners donated 23,215 toys, 229 new and used bicycles, 2,786 books, and $44,695.",
+   "link": "https://radioink.com/2026/12/22/kboi-idahos-largest-toy-drive-2026-toys-for-tots/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T10:19:08+00:00"
+  },
+  {
+   "key": "hmrcdeniescoveringuphackstealing85millionpeoplesdata",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T10:12:07+00:00"
+  },
+  {
+   "key": "alittleflomomovesanautoinsurancebrandtothetop",
+   "title": "A Little ‘FLOMO’ Moves An Auto Insurance Brand To The Top",
+   "summary": "The auto insurance category is as competitive as ever when it comes to broadcast media advertising. From Liberty Mutual Insurance to GEICO, Allstate, and State Farm, there's a plethora of activity being seen across broadcast and cable television. But what about radio? One stands out.",
+   "link": "https://radioink.com/2026/12/22/a-little-flomo-moves-an-auto-insurance-brand-to-the-top/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T09:59:35+00:00"
+  },
+  {
+   "key": "newsdeliveryviapodcastsatrendworthtracking",
+   "title": "News Delivery Via Podcasts: A Trend Worth Tracking",
+   "summary": "Given the top stories on some days, \"you'd think people would tune the news out,\" Audacy Senior Manager of Research & Insights Deepika P. Das suggests. \"They haven't.\" In fact, Das shares Americans' appetite for news keeps growing. \"What has changed is where we go\" to get the news.",
+   "link": "https://radioink.com/2026/12/22/news-delivery-via-podcasts-a-trend-worth-tracking/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T09:57:58+00:00"
+  },
+  {
+   "key": "coastalempireradioleadersamong2027gabhofinductees",
+   "title": "Coastal Empire Radio Leaders Among 2027 GAB HOF Inductees",
+   "summary": "The now-retired General Manager of the unique Adult Alternative/Classic Hits hybrid FM owned by automotive dealer head O.C. Welch will be among the Georgia Association of Broadcasters' 2027 Hall of Fame inductees. Joining him is the woman who owns a Smooth Jazz noncomm and hosts \"The Yo Show\" on \"Magic 105.9.\"",
+   "link": "https://radioink.com/2026/12/22/coastal-empire-radio-leaders-among-2027-gab-hof-inductees/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T09:55:51+00:00"
+  },
+  {
+   "key": "isbsiinactiveinapostbankruptcycumulus",
+   "title": "Is BSI Inactive In a Post-Bankruptcy Cumulus?",
+   "summary": "If one were to call Broadcast Software International (BSI) today, they’d get a recorded message informing them that its sales office “is not currently accepting new orders or support plan renewals.” This suggests that BSI, acquired in 1999 by Cumulus Media, could no longer be an active entity in its post-debtor in...",
+   "link": "https://radioink.com/2026/12/22/is-bsi-inactive-in-a-post-bankruptcy-cumulus/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T09:40:33+00:00"
+  },
+  {
+   "key": "zerocoalinprodnineninesslauptimeforsanta",
+   "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
+   "summary": "The next in our series of festive database solutions for Christmas present delivery",
+   "link": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-22T09:30:00+00:00"
+  },
+  {
+   "key": "indiesfacefinancialblackholeifbanksdontcatchupwithmodernproductionmode",
+   "title": "Indies face financial black hole if banks don’t catch up with modern production models, says Argonon CEO",
+   "summary": "The founder of one of the leading groups of UK indies says traditional banking finance is out of whack with modern production methods, and small and medium-sized indies face a financial black hole if t...",
+   "link": "https://www.c21media.net/news/indies-face-financial-black-hole-if-banks-dont-catch-up-with-modern-production-models-says-argonon-ceo/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-22T09:17:41+00:00"
+  },
+  {
+   "key": "aislopfacesgenzbacklashas53percentrejectaigeneratedcontent",
+   "title": "AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content",
+   "summary": "Consulting firm Bain & Co. finds \"growing AI polarization\" and \"a love-hate relationship,\" highlighting that \"established media companies’ storytelling legacy gives them an advantage.\"",
+   "link": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T09:15:42+00:00"
+  },
+  {
+   "key": "themissingmiddleofaiinfrastructure",
+   "title": "The missing middle of AI infrastructure",
+   "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-22T09:00:00+00:00"
+  },
+  {
+   "key": "filmboxrevealsviewinghabitsofpolesczechshungarians",
+   "title": "Filmbox+ reveals viewing habits of Poles, Czechs, Hungarians",
+   "summary": "Filmbox+, the European TV channel and streamer owned by Canal+ Group's SPI International, has revealed the findings of its survey into the viewing habits of Poles, Czechs and Hungarians. In the survey,...",
+   "link": "https://www.c21media.net/news/filmbox-reveals-viewing-habits-of-poles-czechs-hungarians/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-22T08:57:24+00:00"
+  },
+  {
+   "key": "creatorofpanafricanrealitycompetitionseriesgriteyessecondseason",
+   "title": "Creator of pan-African reality competition series Grit eyes second season",
+   "summary": "Oyinkansola Owoyemi, creator of reality competition series Grit, is developing a second season of the pan-African show after launching it on YouTube earlier this year. Owoyemi, founder of Faaji Product...",
+   "link": "https://www.c21media.net/news/creator-of-pan-african-reality-competition-series-grit-eyes-second-season/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-22T08:54:36+00:00"
+  },
+  {
+   "key": "2026theyearpragmatismcaughtupwithinnovation",
+   "title": "2026: The year pragmatism caught up with innovation",
+   "summary": "Anthony Zuyderhoff, chief commercial officer, Riedel Communications explains why 2026 has sharpened the focus on where, how and why technology is deployed across media and entertainment The post 2026: The year pragmatism caught up with innovation appeared first on TVBEurope .",
+   "link": "https://www.tvbeurope.com/ip-migration/2026-the-year-pragmatism-caught-up-with-innovation",
+   "outlet": "TVBEurope",
+   "feed_region": "uk",
+   "published": "2026-12-22T08:53:09+00:00"
+  },
+  {
+   "key": "leebyunghunstheamericansreimaginingthekoreansparkseojoonsbornguiltyget",
+   "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+   "summary": "Disney+ and Hulu have unveiled a first look at “The Koreans,” the Lee Byung-hun-led reworking of FX spy drama “The Americans,” as part of a sizzle reel offering early glimpses of seven Korean titles due in 2027. The reel, which arrived Monday alongside first-look photos, also previews dramas “Born Guilty,” “Code,”...",
+   "link": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T08:18:29+00:00"
+  },
+  {
+   "key": "moganimatorlupusfilmsdrawsthelineatai",
+   "title": "Mog animator Lupus Films draws the line at AI",
+   "summary": "Ahead of UK pubcaster Channel 4's premiere of animated special Mog's Bad Thing on Christmas Day, producer and Lupus Films co-MD Ruth Fielding and director Robin Shaw discuss how their work has evolved,...",
+   "link": "https://www.c21media.net/department/the-ai-report/mog-animator-lupus-films-draws-the-line-at-ai/",
+   "outlet": "C21Media",
+   "feed_region": "uk",
+   "published": "2026-12-22T08:00:28+00:00"
+  },
+  {
+   "key": "fibrehorizonscombineswithangacom",
+   "title": "Fibre Horizons combines with ANGA COM",
+   "summary": "Fibre Council Europe (formerly FTTH Council Europe) and ANGA COM have announced a partnership to bring Fibre Horizons 2027 to Cologne from June 1st to 3rd 2027, alongside ANGA COM, the Exhibition and Conference for Broadband, Media and Connectivity. Fibre Horizons is Fibre Council Europe’s flagship pan-European...",
+   "link": "https://www.advanced-television.com/2026/12/22/fibre-horizons-combines-with-anga-com/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T07:39:33+00:00"
+  },
+  {
+   "key": "ievengotintohisvanhowispottedthesignsofascambeforehandingoveranycash",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T07:28:17+00:00"
+  },
+  {
+   "key": "luciuslooksbackontwodecadesoftwinnedoutsplendorasahistoryworthrepeatin",
+   "title": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
+   "summary": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the thing that happens when Jess Wolfe’s and Holly Laessig’s vocals meld, forming the singular voice that is Lucius. Unison singing is 100% their thing, not to be confused with harmony […]",
+   "link": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T06:34:13+00:00"
+  },
+  {
+   "key": "taapseepannusakshitanwarleadanubhavsinhaproducedprimevideocopdramabaaw",
+   "title": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)",
+   "summary": "Taapsee Pannu and Sakshi Tanwar headline “Baawri,” a Hindi crime drama about a mismatched pair of police officers chasing a spate of suspicious deaths in rural Rajasthan, set to debut on Prime Video on Jan. 8. Anupam Sinha and Maqbool Khan directed the film, which Anubhav Sinha produced through his Benaras Media...",
+   "link": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T06:24:00+00:00"
+  },
+  {
+   "key": "familiestomissoutonfreechristmasholidayclubs",
+   "title": "Families to miss out on free Christmas holiday clubs",
+   "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T06:16:27+00:00"
+  },
+  {
+   "key": "davidcorenswetsaysmanoftomorrowwilldevelopsupermanandlexluthorsrivalry",
+   "title": "David Corenswet Says ‘Man of Tomorrow’ Will ‘Develop’ Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’",
+   "summary": "David Corenswet is giving DC fans an update on the forthcoming “Superman” sequel “Man of Tomorrow” and how it will further develop the rivalry — and relationship — between Clark Kent and Lex Luthor. While it’s been known that the follow-up film will focus on the superhero as he’s forced to team up with Luthor […]",
+   "link": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:59:10+00:00"
+  },
+  {
+   "key": "liamneesonsaystaken4wonthappenbecauseweveexhaustedthestorylineunlessit",
+   "title": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
+   "summary": "Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. “No, there hasn’t been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with “Taken...",
+   "link": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:24:18+00:00"
+  },
+  {
+   "key": "wtfisglobalprivacycontrolandwhydidapplejustbuilditintosafari",
+   "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
+   "summary": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.",
+   "link": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:01:00+00:00"
+  },
+  {
+   "key": "adtechbriefingasapplovinpreparestobuycriteowillitwanttoselloffsomeofit",
+   "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+   "summary": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.",
+   "link": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:01:00+00:00"
+  },
+  {
+   "key": "howvondutchsnewownerstookthebrandfrom25millionto350millionin2years",
+   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+   "summary": "Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.",
+   "link": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:01:00+00:00"
+  },
+  {
+   "key": "the3biggestaidecisionsmarketersmadein2026",
+   "title": "The 3 biggest AI decisions marketers made in 2026",
+   "summary": "Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.",
+   "link": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T05:01:00+00:00"
+  },
+  {
+   "key": "housevotesinfavorofbillbanningpredictionmarketbetsondeathsandwars",
+   "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+   "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+   "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-22T05:00:39+00:00"
+  },
+  {
+   "key": "starlinkatneargigabitdownloadsin2027",
+   "title": "Starlink at “near gigabit downloads” in 2027",
+   "summary": "SpaceX says that this coming year will see its Starlink-connected homes receiving “near-gigabit downloads” once it has populated its orbits with its new Version-3 (V3) satellites. SpaceX has added Version 3 satellites and on December 21st launched its latest Starship (Flight #16) carrying 24 of the V3 craft, of...",
+   "link": "https://www.advanced-television.com/2026/12/22/starlink-at-near-gigabit-downloads-in-2027/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T04:47:50+00:00"
+  },
+  {
+   "key": "jamiedornansaysianmckellenwhisperedyouarearagorntohimonthefirstdayoflo",
+   "title": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
+   "summary": "Jamie Dornan, who is set to star as Aragorn in “Lord of the Rings: The Hunt for Gollum,” recently opened up about his experience filming the eighth film in the Middle-earth franchise — and what it was like to see Ian McKellen, the original Gandalf. While appearing on the “My Life in Movies” show, host […]",
+   "link": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T04:33:43+00:00"
+  },
+  {
+   "key": "genejankowskiformercbspresidentdiesat92",
+   "title": "Gene Jankowski, Former CBS President, Dies at 92",
+   "summary": "Jankowski ran the network from 1977 to 1989 and helped propel CBS to No. 1 with hit like 'M*A*S*H' and 'Dallas.'",
+   "link": "https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-92-1236781892/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T04:30:39+00:00"
+  },
+  {
+   "key": "isspacexsstarshipfinallyoperationalyeswithafewcaveats",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T03:49:39+00:00"
+  },
+  {
+   "key": "jayzsuperbowlhalftimeperformanceteasedinnewtrailernarratedbydaughterru",
+   "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+   "summary": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at the Marcy Projects, the public housing complex in Brooklyn where the rapper grew up, ends on a car with an open trunk filled...",
+   "link": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T03:38:18+00:00"
+  },
+  {
+   "key": "the30bestkpopsongsof2026",
+   "title": "The 30 Best K-pop Songs of 2026",
+   "summary": "From BTS' long-awaited return to Yena's catchy surprise hit and Aespa's divine Japanese release, these are the best K-pop songs of 2026, as decided by The Hollywood Reporter's K-pop writer.",
+   "link": "https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T03:35:17+00:00"
+  },
+  {
+   "key": "trumpaccountselonmusksspacexgivesmillionsofsharestokids",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T03:30:59+00:00"
+  },
+  {
+   "key": "thailandsdigitaltvchannelsatrisk",
+   "title": "Thailand’s digital TV channels at risk",
+   "summary": "According to local reports. Thailand could lose half of its 20 digital terrestrial TV channels when commercial licences expire in 2029, as advertising moves online and broadcasters weigh the cost of staying with digital transmission. For broadcasters that survive, fewer competitors could mean higher bills. Network...",
+   "link": "https://www.advanced-television.com/2026/12/22/thailands-digital-tv-channels-at-risk/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T03:13:29+00:00"
+  },
+  {
+   "key": "ftcaccusesrobloxofmakingmisleadingsafetyclaimstoappealtokidsandtheirpa",
+   "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+   "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+   "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-22T03:11:41+00:00"
+  },
   {
    "key": "newyorktheateremployeerevealshimselfasthebrainchildbehindhilariousrecr",
    "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
@@ -27,6 +468,15 @@
    "outlet": "TVNewsCheck",
    "feed_region": "americas",
    "published": "2026-12-22T02:38:28+00:00"
+  },
+  {
+   "key": "blueoriginnegativenewsisoverdone",
+   "title": "Blue Origin: Negative news is overdone",
+   "summary": "There have been plenty of negative stories regarding Blue Origin recently. Slipped launch dates and the consequential ‘knock-on’ effect on its clients, not least AST SpaceMobile and sister broadband business Amazon Leo. But perhaps the negativity is much too overdone. This blog has already talked of the...",
+   "link": "https://www.advanced-television.com/2026/12/22/blue-origin-negative-news-is-overdone/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T02:34:23+00:00"
   },
   {
    "key": "genejankowskiformercbsbroadcastgrouppresidentdiesat92",
@@ -92,6 +542,24 @@
    "published": "2026-12-22T01:30:00+00:00"
   },
   {
+   "key": "uscongressapprovesbilltotightenaiexportcontrolsamidnvidiaturmoil",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "link": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "outlet": "Sky News Tech",
+   "feed_region": "uk",
+   "published": "2026-12-22T01:29:00+00:00"
+  },
+  {
+   "key": "dachplutotvadds4newchannels",
+   "title": "DACH: Pluto TV adds 4 new channels",
+   "summary": "Pluto TV, the free streaming service now owned by Skydance, has expanded its offering in Germany, Austria and Switzerland with four additional German channels. The new channels are DMAX, TLC, HGTV and Tele 5 and they will be broadcast via simulcast, meaning their regular linear programming is also accessible free...",
+   "link": "https://www.advanced-television.com/2026/12/22/dach-pluto-tv-adds-4-new-channels/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T01:25:03+00:00"
+  },
+  {
    "key": "dunesdaywaseverythingtheatershopedfor",
    "title": "‘Dunesday’ Was Everything Theaters Hoped For",
    "summary": "In this week’s Reel to Real column, how theaters handled 2 a.m. screenings to help $1.1 billion pour into the global box office The post ‘Dunesday’ Was Everything Theaters Hoped For appeared first on TheWrap .",
@@ -155,6 +623,15 @@
    "published": "2026-12-22T00:36:13+00:00"
   },
   {
+   "key": "chinadetailsarabsat50satellite",
+   "title": "China details Arabsat-50 satellite",
+   "summary": "Saudi Arabia-based Arabsat, back in September, announced the order of what it described as Arabsat-50, a new satellite to coincide with the operator’s 50th anniversary. The satellite will be built by China’s Great Wall Industry Corporation (CGWIC), and its main aim is to provide continuity of DTH television...",
+   "link": "https://www.advanced-television.com/2026/12/22/china-details-arabsat-50-satellite/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T00:34:15+00:00"
+  },
+  {
    "key": "improveyourappletv4kexperiencebydoingthesesimplethings",
    "title": "Improve your Apple TV 4K experience by doing these simple things",
    "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
@@ -171,6 +648,15 @@
    "outlet": "CNET News",
    "feed_region": "global",
    "published": "2026-12-22T00:15:50+00:00"
+  },
+  {
+   "key": "cerberusclosesairbusspacesystemsbusiness",
+   "title": "Cerberus closes Airbus space systems business",
+   "summary": "Cerberus Capital Management completed its purchase of the US space systems business of Airbus US Space & Defense last week. The business will now be named Republic Space. Republic Space says it will will deliver end-to-end satellite capabilities spanning engineering and design through production, integration,...",
+   "link": "https://www.advanced-television.com/2026/12/22/cerberus-closes-airbus-space-systems-business/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-22T00:11:37+00:00"
   },
   {
    "key": "avengersdoomsdaypostcreditsscenewillnowbeapartofeveryshowing",
@@ -2376,6 +2862,15 @@
    "outlet": "TVBEurope",
    "feed_region": "uk",
    "published": "2026-12-21T09:53:41+00:00"
+  },
+  {
+   "key": "grabanewfictionpodcastappforchristmas",
+   "title": "Grab a new fiction podcast app for Christmas",
+   "summary": "An app with loads of bingeable audio is now available. Sponsored by David Senra. David Senra sits down with MrBeast. Listen now https://podnews.net/cc/3887 Visit https://podnews.net/update/the-end-app for the story links in full, and to get our daily newsletter.",
+   "link": "https://podnews.net/update/the-end-app",
+   "outlet": "Podnews",
+   "feed_region": "global",
+   "published": "2026-12-21T09:49:05+00:00"
   },
   {
    "key": "mediahubaddsthreeitalianfactualseriesfrommrkproductionstoslate",
@@ -22779,159 +23274,6 @@
    "outlet": "Ars Technica",
    "feed_region": "global",
    "published": "2026-12-12T11:00:57+00:00"
-  },
-  {
-   "key": "nationradiosstevepowerhostsrewindtvspecials",
-   "title": "Nation Radio’s Steve Power hosts Rewind TV specials",
-   "summary": "Steve Power brings two music shows to Rewind TV, with Richard Latto presenting a separate eighties special",
-   "link": "https://radiotoday.co.uk/2026/12/nation-radios-steve-power-hosts-rewind-tv-specials/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-12T09:55:25+00:00"
-  },
-  {
-   "key": "freekidschristmaseventsatchallengingtime",
-   "title": "Free kids' Christmas events at 'challenging time'",
-   "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-12T09:17:46+00:00"
-  },
-  {
-   "key": "foodbankfearsclosurecouldleadtoshoplifting",
-   "title": "Food bank fears closure could lead to shoplifting",
-   "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-   "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-12T09:07:35+00:00"
-  },
-  {
-   "key": "rustifariansorcrustaceanrustgrowsevermoreimportantinlinux",
-   "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-   "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
-   "link": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-12T08:33:00+00:00"
-  },
-  {
-   "key": "legoownersettotakeoverukthemeparkgiant",
-   "title": "Lego owner set to take over UK theme park giant",
-   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-12T07:25:38+00:00"
-  },
-  {
-   "key": "recyclingcentrelookingtomakechristmasmoreaffordable",
-   "title": "Recycling centre looking to make Christmas more affordable",
-   "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-12T07:05:58+00:00"
-  },
-  {
-   "key": "mechanicswarnsocialmediadiycarrepairscanbedangerous",
-   "title": "Mechanics warn social media DIY car repairs can be dangerous",
-   "summary": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
-   "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-12T07:05:38+00:00"
-  },
-  {
-   "key": "realhousewivesstarmarycosbyrevealsshewastheonewhofoundhersonsbody",
-   "title": "‘Real Housewives’ Star Mary Cosby Reveals She Was the One Who Found Her Son’s Body",
-   "summary": "\"I went into shock,\" the \"Real Housewives of Salt Lake City\" star tells Tamron Hall about her son Robert's death The post ‘Real Housewives’ Star Mary Cosby Reveals She Was the One Who Found Her Son’s Body appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/real-housewives-salt-lake-city-mary-cosby-reveals-she-was-the-one-who-found-her-son-dead/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T06:05:40+00:00"
-  },
-  {
-   "key": "theplaylistateezshongjoongsharesthesongsthathealhim",
-   "title": "The Playlist: ATEEZ’s Hongjoong Shares the Songs That Heal Him",
-   "summary": "The 28-year-old K-pop star shares the songs that have inspired him during different periods of his life in the latest episode of The Playlist.",
-   "link": "https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T04:52:47+00:00"
-  },
-  {
-   "key": "todaysnytminicrosswordanswersforsaturdaydec12",
-   "title": "Today’s NYT Mini Crossword Answers for Saturday, Dec. 12",
-   "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Saturday, Dec. 12.",
-   "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-12-2026/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-12T04:31:22+00:00"
-  },
-  {
-   "key": "cableguypilotwithjakejohnsondamonwayansjrnotmovingforwardathuluexclusi",
-   "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
-   "summary": "The Hulu comedy pilot inspired by “The Cable Guy” starring Jake Johnson and Damon Wayans Jr. will not be moving forward to series, Variety has learned exclusively. The pilot was originally reported to be in the works at Hulu in June. It would have marked a reunion for Johnson and Wayans, who first worked together […]",
-   "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T04:30:00+00:00"
-  },
-  {
-   "key": "quentintarantinosaysitshardtofindrealmentocastinmodernhollywood",
-   "title": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-   "summary": "\"I could throw rocks all day and I'm not going to get a Jim Brown. I'm not going to get a Charles Bronson. I'm not going to get them,\" the Oscar winner said.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T04:29:22+00:00"
-  },
-  {
-   "key": "gopcommentatorblamesgta6fordeadlymilwaukeemosqueshooting",
-   "title": "GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque Shooting",
-   "summary": "\"A lot of these folks are playing these video games,\" says former Trump campaign advisor David Urban The post GOP Commentator Blames ‘GTA6’ for Deadly Milwaukee Mosque Shooting appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/gop-commentator-blames-gta6-for-deadly-milwaukee-mosque-shooting/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T04:23:30+00:00"
-  },
-  {
-   "key": "todaysnytconnectionssportseditionhintsandanswersforsaturdaydec12810",
-   "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 12, #810",
-   "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #810 on Saturday, Dec. 12, then all four answers.",
-   "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-12-puzzle-810/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-12T03:59:07+00:00"
-  },
-  {
-   "key": "nickelodeonsetsnewcozylifesimgamefeaturingspongebobgarfieldkataraandmo",
-   "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
-   "summary": "Trailmark Games and Nickelodeon announced a new life-simulation game, “Nickelodeon Cozy Adventures.” Featuring beloved characters like SpongeBob, Katara and Garfield, players are tasked with rebuilding campgrounds after “Rugrats’” Reptar destroys the grand opening. The game invites players to explore islands,...",
-   "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T03:41:00+00:00"
-  },
-  {
-   "key": "thedevilwearsprada2crewmembersuesdisneyoveronsetinjury",
-   "title": "‘The Devil Wears Prada 2’ Crewmember Sues Disney Over On-Set Injury",
-   "summary": "Lawyers for Kim Maitland claim she suffered \"debilitating and disfiguring injuries\" in a new lawsuit The post ‘The Devil Wears Prada 2’ Crewmember Sues Disney Over On-Set Injury appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/the-devil-wears-prada-2-crewmember-sues-disney-over-on-set-injury/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T03:32:49+00:00"
-  },
-  {
-   "key": "britneyspearsaddressesjustintimberlakedocwithtellingpassagefromhermemo",
-   "title": "Britney Spears Addresses Justin Timberlake Doc With Telling Passage From Her Memoir",
-   "summary": "The NSYNC alum confirms in his Apple TV docuseries that their breakup inspired his song “Cry Me a River” The post Britney Spears Addresses Justin Timberlake Doc With Telling Passage From Her Memoir appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/britney-spears-addresses-justin-timberlake-docuseries-aooketv/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T03:02:00+00:00"
   }
  ]
 }
