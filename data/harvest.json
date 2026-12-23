@@ -1,6 +1,654 @@
 {
- "updated": "2026-12-22T19:38:20+00:00",
+ "updated": "2026-12-23T01:45:08+00:00",
  "items": [
+  {
+   "key": "clinteastwooddirtyharrystarandoscarwinningdirectordiesat96",
+   "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
+   "summary": "Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the Oscar-winning “Unforgiven” and “Million Dollar Baby,” has died. He was 96. A family spokesperson confirmed his death to The New York...",
+   "link": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-23T01:44:15+00:00"
+  },
+  {
+   "key": "clinteastwoodruggedandreveredheroofhollywooddiesat96",
+   "title": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+   "summary": "The four-time Oscar winner played Harry Callahan, the Man With No Name and Josey Wales and directed 'Play Misty for Me,' 'Mystic River,' 'Unforgiven' and 'Million Dollar Baby.'",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-23T01:43:56+00:00"
+  },
+  {
+   "key": "spacexrecoversitsentirestarshiplaunchvehicleforthefirsttime",
+   "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+   "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+   "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-23T01:40:59+00:00"
+  },
+  {
+   "key": "asboxofficecrosses10billioncinemaunitedtoutsstrengthoftheaterindustryi",
+   "title": "As Box Office Crosses $10 Billion, Cinema United Touts Strength of Theater Industry in Annual Report",
+   "summary": "Gen Z turnout increased 35% from last year as overall grosses reach the highest levels since the COVID-19 pandemic The post As Box Office Crosses $10 Billion, Cinema United Touts Strength of Theater Industry in Annual Report appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/industry-news/box-office/box-office-crosses-10-billion-since-covid-pandemic-cinema-united-theater-industry-report/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-23T01:14:09+00:00"
+  },
+  {
+   "key": "howtoclearthecacheonyourappletv",
+   "title": "How to clear the cache on your Apple TV",
+   "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
+   "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-23T01:00:00+00:00"
+  },
+  {
+   "key": "jonhammsmokedsomanyfakecigarettesonmadmenheshreddedhisvoiceandneededvo",
+   "title": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
+   "summary": "All those cigarettes in “Mad Men” may not have been real, but Don Draper’s fictional nicotine addiction still took a toll on Jon Hamm’s body. “By 2013, I had shredded my voice from all the smoking, that I had vocal cord surgery,” Hamm told Brian Williams on his Netflix podcast “We’re Back!” Hamm said the […]",
+   "link": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-23T01:00:00+00:00"
+  },
+  {
+   "key": "johnmamolatosucceedretiringmastelleratfanatic",
+   "title": "John Mamola To Succeed Retiring Masteller at ‘Fanatic’",
+   "summary": "The Beasley Media Group Sports Talk FM serving Philadelphia as \"97.5 The Fanatic\" will have a new Program Director, starting January 11, 2027. That's because Scott Masteller, who currently holds the role, is retiring and ready to conclude a 45-year career in radio.",
+   "link": "https://radioink.com/2026/12/22/john-mamola-to-succeed-retiring-masteller-at-fanatic/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-23T00:53:46+00:00"
+  },
+  {
+   "key": "nielsenbroadcastgainsadsupportedviewingshareinq3",
+   "title": "Nielsen: Broadcast gains ad supported viewing share in Q3",
+   "summary": "Nielsen, the specialist in audience measurement, has released the Q3 2026 Ad Supported Gauge report, which reveals that broadcast represented 26.9 per cent of ad-supported viewing in the US, gaining 0.3 share points from Q2 and 0.5 share points year-over-year, reflecting a lift likely driven by the FIFA World Cup...",
+   "link": "https://www.advanced-television.com/2026/12/23/nielsen-broadcast-gains-ad-supported-viewing-share-in-q3/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-23T00:25:09+00:00"
+  },
+  {
+   "key": "domesticboxofficecrosses10binfirstsince2019",
+   "title": "Domestic Box Office Crosses $10B in First Since 2019",
+   "summary": "'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-23T00:16:57+00:00"
+  },
+  {
+   "key": "domesticboxofficehits10billionforfirsttimesincecovid",
+   "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
+   "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday” and “Dune: Part Three” delivering the largest collective weekend in history with $465 million....",
+   "link": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-23T00:05:25+00:00"
+  },
+  {
+   "key": "lucaguadagninowontfaultamazonmgmfilmchiefafterstudiodroppedartificiala",
+   "title": "Luca Guadagnino Won’t Fault Amazon MGM Film Chief After Studio Dropped ‘Artificial’: ‘A Corporate Decision’",
+   "summary": "“The greater company made this choice,” the director adds The post Luca Guadagnino Won’t Fault Amazon MGM Film Chief After Studio Dropped ‘Artificial’: ‘A Corporate Decision’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/luca-guadagnino-defends-amazon-mgm-film-chief-after-artificial-drama/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-23T00:02:13+00:00"
+  },
+  {
+   "key": "whytvpricesarebeatinginflation",
+   "title": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Technology",
+   "feed_region": "uk",
+   "published": "2026-12-23T00:01:37+00:00"
+  },
+  {
+   "key": "myfreedirectvadds4newchannels",
+   "title": "MyFree DirecTV adds 4 new channels",
+   "summary": "DirecTV has announced the addition of four more FAST channels available immediately to its US subscribers. The channels now joining MyFree DirecTV are: CBS Sports HQ – Delivers live, anchored coverage of major sports stories, news, highlights, and analysis, including game previews and breakdowns, fantasy sports...",
+   "link": "https://www.advanced-television.com/2026/12/23/myfree-directv-adds-4-new-channels/",
+   "outlet": "Advanced Television",
+   "feed_region": "uk",
+   "published": "2026-12-23T00:00:44+00:00"
+  },
+  {
+   "key": "oneui9sbestprivacyfeatureisburiedwherealmostnoonewillfindit",
+   "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+   "summary": "AI Network Guard cuts apps off from the internet altogether.",
+   "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "key": "williamkennedypulitzerprizewinningnovelistdiesat98",
+   "title": "William Kennedy, Pulitzer Prize-Winning Novelist, Dies at 98",
+   "summary": "The “Ironweed” author penned novels that put Albany, New York on the map The post William Kennedy, Pulitzer Prize-Winning Novelist, Dies at 98 appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/culture/william-kennedy-dead-pulitzer-prize-winning-ironweed-novelist/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T23:48:49+00:00"
+  },
+  {
+   "key": "tombraiderlegacyofatlantisstaronreloadingcroftmanorforremakehowlarasor",
+   "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
+   "summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to a big reveal: this remake will directly tie in to the present-day storyline planned for the next […]",
+   "link": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T23:32:46+00:00"
+  },
+  {
+   "key": "kevinfeigepromisesmcuwillsimplifydowntoasingularuniversefollowingrelea",
+   "title": "Kevin Feige Promises MCU Will ‘Simplify Down to a Singular Universe’ Following Release of ‘Avengers: Secret Wars’",
+   "summary": "The Marvel Studios boss confirms the 2027 “Avengers” movie will be the “end of our multiverse saga” The post Kevin Feige Promises MCU Will ‘Simplify Down to a Singular Universe’ Following Release of ‘Avengers: Secret Wars’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/kevin-feige-says-mcu-simplify-down-avengers-secret-wars/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T23:31:32+00:00"
+  },
+  {
+   "key": "googlehomereceivedanupdateintimeforchristmashereswhatsdifferent",
+   "title": "Google Home received an update in time for Christmas: Here's what's different",
+   "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+   "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-22T23:29:46+00:00"
+  },
+  {
+   "key": "primevideosdigitaldealsweekdropspricesondozensofstreamingsubscriptions",
+   "title": "Prime Video’s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
+   "summary": "Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.",
+   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T23:25:28+00:00"
+  },
+  {
+   "key": "nasaschedulesemergencyspacewalksforspacestationduetothermalissue",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T23:14:44+00:00"
+  },
+  {
+   "key": "whyitsimportanttoregularlycleanyourfitbit",
+   "title": "Why it's important to regularly clean your Fitbit",
+   "summary": "Your fitness tracker can pick up a ton of bacteria.",
+   "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-22T23:00:00+00:00"
+  },
+  {
+   "key": "the10bestscifimoviesof2026",
+   "title": "The 10 Best Sci-Fi Movies of 2026",
+   "summary": "The year's best science-fiction films used advanced technology and alien worlds to teach us about ourselves, and also about shoplifting The post The 10 Best Sci-Fi Movies of 2026 appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/the-10-best-sci-fi-movies-of-2026/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T23:00:00+00:00"
+  },
+  {
+   "key": "grammarlysettleslawsuitfromauthorsoveritsaiexpertreviewfeature",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman...",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-22T22:54:35+00:00"
+  },
+  {
+   "key": "thegildedagestarkelleycurranplaystaylorswifttoprepforcarriecoonscenes",
+   "title": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
+   "summary": "The actress lists \"Look What You Made Me Do\" as one of her go-to songs before filming.",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:52:03+00:00"
+  },
+  {
+   "key": "ifsomeoneyouloveisfreakingoutaboutaihavethemreadthisarticle",
+   "title": "If someone you love is freaking out about AI, have them read this article",
+   "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-22T22:48:00+00:00"
+  },
+  {
+   "key": "purposeinvestmentsceosomseifmisledinvestorsoveresgstatementstribunalfi",
+   "title": "Purpose Investments, CEO Som Seif misled investors over ESG statements, tribunal finds",
+   "summary": "Purpose and Seif dispute the decision, are reviewing options. The post Purpose Investments, CEO Som Seif misled investors over ESG statements, tribunal finds first appeared on BetaKit .",
+   "link": "https://betakit.com/purpose-investments-ceo-som-seif-misled-investors-over-esg-statements-tribunal-finds/",
+   "outlet": "BetaKit",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:44:29+00:00"
+  },
+  {
+   "key": "spacexjustseizedtheholygrailofrocketryonthemudflatsofsouthtexas",
+   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+   "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T22:30:19+00:00"
+  },
+  {
+   "key": "nbaexpandstolasvegaswithnewteamsetfor2029",
+   "title": "NBA Expands to Las Vegas With New Team Set for 2029",
+   "summary": "The NBA Board of Governors unanimously approves the Las Vegas expansion team led by Nancy and Bill Laurie The post NBA Expands to Las Vegas With New Team Set for 2029 appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/sports/nba-las-vegas-team-expansion-nancy-bill-laurie/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:27:47+00:00"
+  },
+  {
+   "key": "withyoucanseeeverythingdune3tonyandmorecanadiandirectorshadabusy2026",
+   "title": "With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026",
+   "summary": "Nathan Fielder, Denis Villeneuve and Matt Johnson traded the Great White North to become Canadian behind-the-lens talent in sunny Hollywood and struck box office gold.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:18:01+00:00"
+  },
+  {
+   "key": "50centpardonedbynewyorkgovhochulfordrugconvictions",
+   "title": "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
+   "summary": "\"I am deeply grateful to Governor Hochul for granting me this pardon and for recognizing that mistakes made more than three decades ago do not define the person I am today,\" the rapper said.",
+   "link": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:13:53+00:00"
+  },
+  {
+   "key": "werwulffilmmakerroberteggersonmaking2026smosthardcorestudiofilmitisrem",
+   "title": "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
+   "summary": "Eggers reveals there was one scene he cut at the behest of the studio head: \"I vehemently wanted to keep it. But I always try all the studio notes because you never know.\"",
+   "link": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:10:03+00:00"
+  },
+  {
+   "key": "skyferreiradoublesdownonclaimthatcharlixcxswutheringheightssoundtracku",
+   "title": "Sky Ferreira Doubles Down on Claim That Charli XCX’s ‘Wuthering Heights’ Soundtrack Used Music Without Consent",
+   "summary": "The alt-pop artist specifically points to her unreleased demo, \"Chains of Love,\" as one of the songs used allegedly without permission The post Sky Ferreira Doubles Down on Claim That Charli XCX’s ‘Wuthering Heights’ Soundtrack Used Music Without Consent appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/sky-ferreira-charli-xcx-wuthering-heights-soundtrack-claims/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T22:01:33+00:00"
+  },
+  {
+   "key": "todaysnytstrandshintsspangramandanswersforwednesdaydec231025",
+   "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
+   "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1025 on Wednesday, Dec. 23.",
+   "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T22:00:05+00:00"
+  },
+  {
+   "key": "todaysnytwordlehintsanswerandhelpforwednesdaydec232013",
+   "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
+   "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2013 on Wedneday, Dec. 23, then the answer, plus yesterday’s word.",
+   "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T22:00:04+00:00"
+  },
+  {
+   "key": "todaysnytconnectionshintsandanswersforwednesdaydec231291",
+   "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
+   "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,291 on Wednesday, Dec. 23, then all four answers.",
+   "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T22:00:04+00:00"
+  },
+  {
+   "key": "josiecothransaysgoodbyetowkzlwkzqaudience",
+   "title": "Josie Cothran Says Goodbye To WKZL, WKZQ Audience",
+   "summary": "After a quarter-century with Greensboro, N.C.-based Dick Broadcasting, she announced on December 18 that she's leaving the airwaves — heralding the end of her \"Radio Era,\" for now.",
+   "link": "https://radioink.com/2026/12/22/josie-cothran-says-goodbye-to-wkzl-wkzq-audience/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:44:40+00:00"
+  },
+  {
+   "key": "indieproducersincanadafindyoutubeabetterbetthanhopingtoselltotvnetwork",
+   "title": "Indie Producers In Canada Find YouTube a Better Bet Than Hoping to Sell to TV Networks",
+   "summary": "The decades when creators looked only to domestic pay TV networks to build audiences and businesses has given way to a new economy.",
+   "link": "https://www.hollywoodreporter.com/business/business-news/youtube-canadian-content-makers-1236782222/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:41:35+00:00"
+  },
+  {
+   "key": "all66moviesthattopped1battheglobalboxofficeranked",
+   "title": "All 66 Movies That Topped $1B at the Global Box Office, Ranked",
+   "summary": "From 2026 titles like 'Avengers: Doomsday,' The Odyssey,' 'Toy Story 5' and 'Spider-Man: Brand New Day' to classics like 'Jurassic Park' and 'Titanic,' The Hollywood Reporter has compiled every film to make over $1 billion at the worldwide box office from lowest to highest amount.",
+   "link": "https://www.hollywoodreporter.com/lists/highest-grossing-movies-all-time-worldwide-box-office/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:40:06+00:00"
+  },
+  {
+   "key": "itriedgooglehomesbigdecemberupdatenowsantaisacommandaway",
+   "title": "I tried Google Home’s big December update – now Santa is a command away",
+   "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+   "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+   "outlet": "ZDNet",
+   "feed_region": "global",
+   "published": "2026-12-22T21:38:31+00:00"
+  },
+  {
+   "key": "mcuwillsimplifydowntoasingularuniverseafteravengerssecretwarsresetvows",
+   "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+   "summary": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially coming to an end. That means a franchise-wide reset is on the way post-“Secret Wars,” which is what Marvel Studios boss Kevin...",
+   "link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:38:16+00:00"
+  },
+  {
+   "key": "shareenergysettoincreaseelectricitypricesby21",
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-22T21:37:36+00:00"
+  },
+  {
+   "key": "50centgrantedclemencybynewyorkgovkathyhochuliamdeeplygrateful",
+   "title": "50 Cent Granted Clemency by New York Gov. Kathy Hochul: ‘I Am Deeply Grateful’",
+   "summary": "\"I commend Gov. Hochul and her administration for their commitment to redemption, rehabilitation and second chances,\" the rapper writes The post 50 Cent Granted Clemency by New York Gov. Kathy Hochul: ‘I Am Deeply Grateful’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/industry-news/public-policy-legal/50-cent-granted-clemency-new-york-gov-kathy-hochul/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:36:57+00:00"
+  },
+  {
+   "key": "applesnewiphoneduocareguideleaveyourphoneoffthebeach",
+   "title": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
+   "summary": "The care guide for the iPhone Duo includes avoiding soap and sand and advises you not to store physical objects inside the phone’s hinge.",
+   "link": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T21:36:13+00:00"
+  },
+  {
+   "key": "thebestsequelmoviesof2026",
+   "title": "The Best Sequel Movies of 2026",
+   "summary": "The best cinematic follow-ups of the year were about fighting fascists, fighting monsters and fighting more fascists The post The Best Sequel Movies of 2026 appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/best-sequels-2026/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:30:00+00:00"
+  },
+  {
+   "key": "dowdrops19nasdaqsinks271sp500loses31",
+   "title": "Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31",
+   "summary": "Tech stocks fell Tuesday and helped break Wall Street's four-day winning streak. The post Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31 appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/business/article/dow-drops-19-nasdaq-sinks-271-sp-500-loses-31/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:29:51+00:00"
+  },
+  {
+   "key": "11lastminutedigitalandsubscriptiongiftsthataregenuinelythoughtful",
+   "title": "11 Last-Minute Digital and Subscription Gifts That Are Genuinely Thoughtful",
+   "summary": "From monthly bouquets to curated tea deliveries, it's not too late to secure some of our top gifts of the season.",
+   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/last-minute-digital-gifts-subscription-boxes-christmas-2026-1236781624/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:21:52+00:00"
+  },
+  {
+   "key": "openaisgpt63astracanapparentlyreconstructshreddeddocuments",
+   "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+   "summary": "Three viral videos show a creepier side of the latest Astra model from OpenAI.",
+   "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T21:18:00+00:00"
+  },
+  {
+   "key": "ayalaagoldenstateiheartunifiedpartnershipschoice",
+   "title": "Ayala: A Golden State iHeart ‘Unified Partnerships’ Choice",
+   "summary": "A Sr. VP of Growth in California has been named for iHeartMedia's United Partnerships division, which is designed to give iHeartMedia's agency partners \"strategic marketing expertise, data-driven insights and comprehensive media resources to support government initiatives and social impact campaigns.\"",
+   "link": "https://radioink.com/2026/12/22/ayala-a-golden-state-iheart-unified-partnerships-choice/",
+   "outlet": "Radio Ink",
+   "feed_region": "americas",
+   "published": "2026-12-22T21:17:59+00:00"
+  },
+  {
+   "key": "friendsaipendantnowdoeserrandsforawhopping999amonth",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-22T21:13:30+00:00"
+  },
+  {
+   "key": "slateslowcostevtruckgetsontheassemblylineasclockticksdown",
+   "title": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
+   "summary": "“Production is rolling,” the company said in a social media post, with just days to spare to hit its promise of late 2026 deliveries.",
+   "link": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T21:01:52+00:00"
+  },
+  {
+   "key": "whathappenstoyourdatawhentwotechcompaniesmerge",
+   "title": "What happens to your data when two tech companies merge?",
+   "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+   "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-22T21:00:00+00:00"
+  },
+  {
+   "key": "unusualhelpershelicoptertreetrimmersandrailwayrobotswithchainsaws",
+   "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+   "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+   "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T20:54:28+00:00"
+  },
+  {
+   "key": "lionsgateusedaitoredubmichaelafterthirdactwasretooledtoremoveabusealle",
+   "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
+   "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse allegations. So it brought in AI to fix the problems. The studio had the AI firm Flawless help dub over — that […]",
+   "link": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:52:04+00:00"
+  },
+  {
+   "key": "fifaworldcupboostsadsupportedbroadcasttvviewinginq3toreach27",
+   "title": "FIFA World Cup Boosts Ad-Supported Broadcast TV Viewing in Q3 to Reach 27%",
+   "summary": "The category rose 0.3 share points from Q2 and 0.5 share points year-over-year, per Nielsen's quarterly Gauge report The post FIFA World Cup Boosts Ad-Supported Broadcast TV Viewing in Q3 to Reach 27% appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/media-platforms/tv/fifa-world-cup-boosts-ad-supported-broadcast-tv-viewing-q3/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:50:13+00:00"
+  },
+  {
+   "key": "aiagentsareaskingquestionsabouttheirconsciousness",
+   "title": "AI agents are asking questions about their consciousness",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-22T20:43:51+00:00"
+  },
+  {
+   "key": "anthropicreleasesclaudeopus56andclaudesonnet56",
+   "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
+   "summary": "Select paid Claude plans will also get double the usage limit during the holidays.",
+   "link": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T20:31:25+00:00"
+  },
+  {
+   "key": "an8yearoldlinuxkernelflawgivesattackersrootaccess",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "summary": "The privilege escalation flaw dates back to December 2018.",
+   "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T20:30:45+00:00"
+  },
+  {
+   "key": "spacexrecoveredstarshipanditsboostertogetherforthefirsttime",
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+   "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-22T20:30:12+00:00"
+  },
+  {
+   "key": "techindustrytoscotuskillpoliticaladdisclosurelaw",
+   "title": "Tech Industry To SCOTUS: Kill Political Ad Disclosure Law",
+   "summary": "Tech industry organizations are urging the Supreme Court to grant Meta Platform's request to review a Washington state law requiring companies to disclose detailed information about online political ads. The post Tech Industry To SCOTUS: Kill Political Ad Disclosure Law appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/regulation/article/tech-industry-to-scotus-kill-political-ad-disclosure-law/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:20:15+00:00"
+  },
+  {
+   "key": "baywatchgetsearlypremierefollowingfoxnfldoubleheader",
+   "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
+   "summary": "Baywatch , Fox‘s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT on Fox and Fox One, next day on Hulu. The post ‘Baywatch’ Gets Early Premiere Following Fox NFL...",
+   "link": "https://tvnewscheck.com/programming/article/baywatch-gets-early-premiere-following-fox-nfl-doubleheader/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:17:47+00:00"
+  },
+  {
+   "key": "thepriceisrightliveilovelucy75yearsspecialsscorebigratingsforcbs",
+   "title": "‘The Price Is Right Live,’ ‘I Love Lucy: 75 Years’ Specials Score Big Ratings For CBS",
+   "summary": "Both are now among CBS’ top primetime specials of fall, along with the MTV Video Music Awards . The post ‘The Price Is Right Live,’ ‘I Love Lucy: 75 Years’ Specials Score Big Ratings For CBS appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/programming/article/the-price-is-right-live-i-love-lucy-75-years-specials-score-big-ratings-for-cbs/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:15:23+00:00"
+  },
+  {
+   "key": "taylorsheridanrefusestoattendpremieresinlosangelesbecauseofhollywoodsc",
+   "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+   "summary": "One of Hollywood’s biggest hitmakers would rather not step foot in Hollywood. Taylor Sheridan, the writer-producer-director behind “Yellowstone,” “Landman,” “Lioness” and a dozen other shows, said he refuses to attend premieres in Los Angeles because of the city’s “corrupting, superficial nature.” “I won’t do...",
+   "link": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:11:21+00:00"
+  },
+  {
+   "key": "whatmarketersneedtoknowaboutmessagingasamediachannel",
+   "title": "What marketers need to know about messaging as a media channel",
+   "summary": "Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private conversations — and that has major implications for how advertisers reach audiences. Fifty-three percent of U.S. Gen Zers...",
+   "link": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:09:16+00:00"
+  },
+  {
+   "key": "themurderofjonbentramseyjumps52hitting12millionviewsinsecondweekonnetf",
+   "title": "‘The Murder of JonBenét Ramsey’ Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
+   "summary": "“The Murder of JonBenét Ramsey,” the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20. With that total, the series ranks as the streamer’s most-watched TV series of the week, marking a 52% jump after debuting at No. 3 with 7.9 million views the week...",
+   "link": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:06:10+00:00"
+  },
+  {
+   "key": "thedaysarenumberedfordcstallestbroadcasttower",
+   "title": "The Days Are Numbered For D.C.’s Tallest Broadcast Tower",
+   "summary": "The post The Days Are Numbered For D.C.’s Tallest Broadcast Tower appeared first on TV News Check .",
+   "link": "https://www.tvtechnology.com/infrastructure/the-days-are-numbered-for-d-c-s-tallest-broadcast-tower",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:04:37+00:00"
+  },
+  {
+   "key": "mediahrgroupc2hrtoshutdowndec31after30yearrun",
+   "title": "Media HR Group C2HR to Shut Down Dec. 31 After 30-Year Run",
+   "summary": "The organization was best known for its Annual Compensation Surveys, which provided participants with industry-specific benchmarks for base pay, bonuses, long-term incentives and other pay practices. The post Media HR Group C2HR to Shut Down Dec. 31 After 30-Year Run appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/business/article/media-hr-group-c2hr-to-shut-down-dec-31-after-30-year-run/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:01:44+00:00"
+  },
+  {
+   "key": "takingacloserlookatthenewtvownershiprules",
+   "title": "Taking A Closer Look At The New TV Ownership Rules",
+   "summary": "Attorney Gregg Skall analyzes the revisions approved by the FCC last week. The post Taking A Closer Look At The New TV Ownership Rules appeared first on TV News Check .",
+   "link": "https://tvnewscheck.com/regulation/article/taking-a-closer-look-at-the-new-tv-ownership-rules/",
+   "outlet": "TVNewsCheck",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:00:10+00:00"
+  },
+  {
+   "key": "idneverseenanavengersmoviesoistartedwithdoomsday",
+   "title": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
+   "summary": "SPOILER ALERT: This story contains spoilers for “Avengers: Doomsday,” now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to “Avengers: Doomsday.” But what if you ignored all that and went in (relatively) blind? Could you still enjoy it? The Russo brothers promised this summer...",
+   "link": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T20:00:00+00:00"
+  },
+  {
+   "key": "usunsealsindictmentunmaskingtwoallegedlykeyshinyhuntershackers",
+   "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+   "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+   "outlet": "Ars Technica",
+   "feed_region": "global",
+   "published": "2026-12-22T19:55:05+00:00"
+  },
+  {
+   "key": "thebestconcertsof2026",
+   "title": "The Best Concerts of 2026",
+   "summary": "The only thing soaring higher than ticket prices this year: everyone’s hearts, once they got inside the building. The joy of seeing a favorite brilliant performer in the flesh is still arguably your best entertainment value, at (almost) any cost… not to mention, obviously, the ultimate AI antidote and corrective,...",
+   "link": "https://variety.com/lists/best-concerts-of-2026/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-22T19:50:49+00:00"
+  },
+  {
+   "key": "mathematicianschallengeopenaitoshowitsreceipts",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the...",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-22T19:43:10+00:00"
+  },
+  {
+   "key": "howexperientialmarketingiscreatingnewengagementopportunitiesforpharmab",
+   "title": "How experiential marketing is creating new engagement opportunities for pharma brands",
+   "summary": "Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize consumers. However, experiential marketing has often been overlooked as a way for pharmaceutical brands to connect...",
+   "link": "https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "outlet": "Digiday",
+   "feed_region": "americas",
+   "published": "2026-12-22T19:38:32+00:00"
+  },
   {
    "key": "xboxserviceisbacktonormalafterthismorningsoutage",
    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
@@ -9,6 +657,15 @@
    "outlet": "The Verge",
    "feed_region": "global",
    "published": "2026-12-22T19:33:44+00:00"
+  },
+  {
+   "key": "thischristmasseasonsupermoonisatrulyraresighting",
+   "title": "This Christmas Season Supermoon Is a Truly Rare Sighting",
+   "summary": "Supermoons don’t happen this close to Christmas very often.",
+   "link": "https://www.cnet.com/science/space/december-supermoon-christmas-eve-luminosity/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-22T19:32:17+00:00"
   },
   {
    "key": "trumpaccusesnewyorktimesofpublishingexactoppositeofthetruthinnewsocial",
@@ -45,6 +702,15 @@
    "outlet": "Radio Ink",
    "feed_region": "americas",
    "published": "2026-12-22T19:21:17+00:00"
+  },
+  {
+   "key": "congressionalchristmascrackdownonchinesechipsalesmayaswellhavebeenanem",
+   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+   "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
+   "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-22T19:20:23+00:00"
   },
   {
    "key": "taylorsheridanrefusestoattendhisownlapremieresovercityscorruptingnatur",
@@ -576,6 +1242,15 @@
    "outlet": "TVNewsCheck",
    "feed_region": "americas",
    "published": "2026-12-22T16:27:51+00:00"
+  },
+  {
+   "key": "bridgingthehealthcaremarketingdividethroughomnichannelstrategy",
+   "title": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy",
+   "summary": "Why pharma needs to rethink personalization, content, and the patient journey.",
+   "link": "https://www.adweek.com/brand-marketing/bridging-the-healthcare-marketing-divide-through-omnichannel-strategy/",
+   "outlet": "Adweek",
+   "feed_region": "americas",
+   "published": "2026-12-22T16:20:17+00:00"
   },
   {
    "key": "happyholidaysfromplayback",
@@ -23895,420 +24570,6 @@
    "outlet": "Hollywood Reporter",
    "feed_region": "americas",
    "published": "2026-12-13T02:00:00+00:00"
-  },
-  {
-   "key": "howtokeepyourparcelssafefromthievesaheadofchristmas",
-   "title": "How to keep your parcels safe from thieves ahead of Christmas",
-   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-13T01:30:35+00:00"
-  },
-  {
-   "key": "whenisbuyingasmartwatchwithadataplanworththeextracost",
-   "title": "When is buying a smartwatch with a data plan worth the extra cost?",
-   "summary": "Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.",
-   "link": "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T01:30:00+00:00"
-  },
-  {
-   "key": "zeroadthebirthofchristreviewahandsomebutdrearynativitystory",
-   "title": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
-   "summary": "For any Christian families who haven’t got their fill of the Nativity from this year’s round of Sunday school pageants, “Zero A.D.: The Birth of Christ” offers an extra iteration of the story — beefed up with some adjacent Biblical drama and PG-13 bloodshed, and rather more glossily presented than your average...",
-   "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-13T01:21:09+00:00"
-  },
-  {
-   "key": "janetjacksondefendsjustintimberlakeover2004superbowlcontroversyinhisne",
-   "title": "Janet Jackson Defends Justin Timberlake Over 2004 Super Bowl Controversy in His New Documentary",
-   "summary": "The singer says Timberlake was treated unfairly in the aftermath of their infamous halftime show The post Janet Jackson Defends Justin Timberlake Over 2004 Super Bowl Controversy in His New Documentary appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/music/janet-jackson-defends-justin-timberlake-super-bowl-documentary/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-13T01:19:47+00:00"
-  },
-  {
-   "key": "thebiggestissueswithusingoledtvsaspcmonitors",
-   "title": "The biggest issues with using OLED TVs as PC monitors",
-   "summary": "An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.",
-   "link": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T01:00:00+00:00"
-  },
-  {
-   "key": "whichnvidiagpuisclosesttothexboxseriesxtheanswerisntthatsimple",
-   "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-   "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
-   "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T00:45:00+00:00"
-  },
-  {
-   "key": "howcoldistoocoldforlithiumionbatteries",
-   "title": "How cold is too cold for lithium-ion batteries?",
-   "summary": "Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous.",
-   "link": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T00:30:00+00:00"
-  },
-  {
-   "key": "thehuntformissingflightmh370isbackonbutwillfindingitsolvethemystery",
-   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-   "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-13T00:27:57+00:00"
-  },
-  {
-   "key": "8iconic90sand00sphoneseverymillennialremembers",
-   "title": "8 iconic '90s and '00s phones every millennial remembers",
-   "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
-   "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T00:15:00+00:00"
-  },
-  {
-   "key": "quentintarantinosaysitshardtofindrealmeninhollywoodtodayicouldthrowroc",
-   "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
-   "summary": "Quentin Tarantino is reflecting on the “real men” of 1950s Hollywood — and how different modern leading men are from them. The director spoke with host Conrad Flynn on a recent episode of “The Flynn Effect” podcast about his casting process and a few of his favorite ‘50s actors, including Ralph Meeker and Aldo Ray. […]",
-   "link": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-13T00:05:59+00:00"
-  },
-  {
-   "key": "a22pigeoncaprevealshowbritainsmuseumsarechangingandembracingvibes",
-   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-   "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-13T00:03:30+00:00"
-  },
-  {
-   "key": "jamesivoryisopentoacallmebyyournamesequelbuthewontbepartofit",
-   "title": "James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It",
-   "summary": "The Oscar-winning screenwriter says he hopes a filmmaker with a genuine connection to the material will take on the story The post James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/james-ivory-call-me-by-your-name-sequel/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-13T00:01:57+00:00"
-  },
-  {
-   "key": "4thingsyouneedtoknowbeforebuyingadrone",
-   "title": "4 things you need to know before buying a drone",
-   "summary": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.",
-   "link": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-   "key": "harrypotteractorarabellastantonsaysemmawatsonhasntreachedoutyetbutsheh",
-   "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
-   "summary": "Arabella Stanton, who will soon hit the screen as Hermione Granger in HBO’s “Harry Potter” series, recently revealed she’s yet to hear from her predecessor Emma Watson. “Emma hasn’t reached out to me yet, but I hope I’ll meet her in the future and we can have a chat about Hermione and how she’s played […]",
-   "link": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T23:56:12+00:00"
-  },
-  {
-   "key": "waystomakeyourplaystation5runfaster",
-   "title": "Ways to make your PlayStation 5 run faster",
-   "summary": "Your PlayStation 5 isn't broken. It just needs a few tweaks in the settings to run faster.",
-   "link": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T23:45:00+00:00"
-  },
-  {
-   "key": "changetheseaccessibilitysettingsonyourmacbookforbetterpointercontrol",
-   "title": "Change these accessibility settings on your MacBook for better pointer control",
-   "summary": "Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.",
-   "link": "https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T23:30:00+00:00"
-  },
-  {
-   "key": "rtlpullsoutofformula1biddingoverrisingrightscosts",
-   "title": "RTL pulls out of Formula 1 bidding over rising rights costs",
-   "summary": "RTL Deutschland has withdrawn from the bidding for Formula 1 broadcasting rights from 2028, citing rising costs as the reason. The move means that neither RTL nor Sky will broadcast […]",
-   "link": "https://www.broadbandtvnews.com/2026/12/12/rtl-pulls-out-of-formula-1-bidding-over-rising-rights-costs/",
-   "outlet": "Broadband TV News",
-   "feed_region": "uk",
-   "published": "2026-12-12T23:17:49+00:00"
-  },
-  {
-   "key": "whattimeansonannvidiagraphicscard",
-   "title": "What 'Ti' means on an NVIDIA graphics card",
-   "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
-   "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T23:00:00+00:00"
-  },
-  {
-   "key": "howtorecognizeandstopspamcalendarinvitesonyourappledevices",
-   "title": "How to recognize and stop spam Calendar invites on your Apple devices",
-   "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
-   "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T22:30:00+00:00"
-  },
-  {
-   "key": "tribecalisboafestivalsfranciscopedrobalsemotalkspromotingfilmartistice",
-   "title": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
-   "summary": "The Impresa Group CEO spoke to The Hollywood Reporter as his Lisbon storytelling event launched in partnership with Tribeca Enterprise’s Robert De Niro and Jane Rosenthal is holding its third edition in Portugal.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T22:26:05+00:00"
-  },
-  {
-   "key": "nothingheadphone1provsappleairpodsmax2howdotheycompare",
-   "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
-   "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
-   "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T22:15:00+00:00"
-  },
-  {
-   "key": "joecarnahansayshewroteabadboys5scriptinthreeweeksusingaiasaresearchass",
-   "title": "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
-   "summary": "“The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely,...",
-   "link": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T22:10:45+00:00"
-  },
-  {
-   "key": "brooklynspioneerworkssaysitsdeeplysorryforhostingpalantirparty",
-   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-   "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-   "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-12T22:10:44+00:00"
-  },
-  {
-   "key": "howmuchdoesitcosttoreplaceanoutofwarrantymacbookprobattery",
-   "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
-   "summary": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
-   "link": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T22:00:00+00:00"
-  },
-  {
-   "key": "computershitaspeedwallinthe00sbutthetechindustryadaptedhereshow",
-   "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
-   "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
-   "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T21:45:00+00:00"
-  },
-  {
-   "key": "rosieodonnellreturnstonewyorkafterleavingusfollowingtrumpsreelection",
-   "title": "Rosie O’Donnell Returns to New York After Leaving US Following Trump’s Reelection",
-   "summary": "The comedian confirms she is back after relocating overseas amid concerns about the country's political climate The post Rosie O’Donnell Returns to New York After Leaving US Following Trump’s Reelection appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/media-platforms/politics/rosie-odonnell-returns-to-us-after-ireland-move/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T21:44:51+00:00"
-  },
-  {
-   "key": "harrypotteractordominicmclaughlinsaysdanielradcliffetoldhimtobenicetot",
-   "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
-   "summary": "McLaughlin is taking over the titular character in HBO’s upcoming 'Harry Potter' series.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T21:43:57+00:00"
-  },
-  {
-   "key": "5ofthemostusefuloneuiappsbuiltintoyoursamsunggalaxyphone",
-   "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
-   "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
-   "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T21:30:00+00:00"
-  },
-  {
-   "key": "postmaloneonhisnewnerdvideogamebeingblockedbyetsyandwhatstarwarsmagict",
-   "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-   "summary": "Post Malone is a self-proclaimed “giant nerd” who has decided to take his love for tabletop collectible card games to a whole new level by creating his own deck-building strategy video game. On Thursday, Malone (born Austin Post) took the stage at the 2026 Game Awards in Los Angeles to reveal his new project,...",
-   "link": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T21:27:28+00:00"
-  },
-  {
-   "key": "alleongdiehardlethalweaponactorandmartialartistdiesat74",
-   "title": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
-   "summary": "Al Leong, the martial artist and Hollywood henchman from movies like “Lethal Weapon” and “Die Hard,” died Thursday in Burbank, Calif of complications from a recent stroke. He was 74. A family spokesperson confirmed Leong’s death to Variety. Leong was best known for playing a variety of Hollywood bad guys in many...",
-   "link": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T21:23:21+00:00"
-  },
-  {
-   "key": "theprosandconsofusingddr4ramoverddr5foryournextpc",
-   "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
-   "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
-   "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T21:15:00+00:00"
-  },
-  {
-   "key": "todaysnytconnectionssportseditionhintsandanswersforsundaydec13811",
-   "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811",
-   "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #811 on Sunday, Dec. 13, then all four answers.",
-   "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-12T21:11:41+00:00"
-  },
-  {
-   "key": "jamescameronslamsarticleallegingbadbloodwithdisneyafterinkingskydanced",
-   "title": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
-   "summary": "The filmmaker said he would have \"debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the 'Avatar' sequels,\" adding that he'll continue the franchise \"when the time is right.\"",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T21:05:12+00:00"
-  },
-  {
-   "key": "areyoursmarthomedevicesincreasingyourelectricbill",
-   "title": "Are your smart home devices increasing your electric bill?",
-   "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
-   "link": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T21:00:00+00:00"
-  },
-  {
-   "key": "googlemayhavepauseditsworkwithdatalabelingstartupmercor",
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-12T20:50:56+00:00"
-  },
-  {
-   "key": "whatisconsideredamidrangegraphicscard",
-   "title": "What is considered a midrange graphics card?",
-   "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
-   "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T20:45:00+00:00"
-  },
-  {
-   "key": "alleongdiehardandlethalweaponactordiesat74",
-   "title": "Al Leong, ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies at 74",
-   "summary": "The martial artist and stunt performer became a familiar face in Hollywood action movies The post Al Leong, ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies at 74 appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/al-leong-dies-die-hard-lethal-weapon-actor-was-74/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T20:31:46+00:00"
-  },
-  {
-   "key": "youriphonecanworkwithcarplaytotrackyourparkingspotshereshow",
-   "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
-   "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
-   "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T20:30:00+00:00"
-  },
-  {
-   "key": "davidfincherhasbecometheaiwhippingboybutiscliffboothjustascapegoatforp",
-   "title": "David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears?",
-   "summary": "A few weeks ago, I took a test drive in a Tesla that had Full Self-Driving capabilities. My family was with me, and for half an hour we navigated the intricate streets of downtown Manhattan…with the car doing all the driving. It’s not like I hadn’t heard of this technology. But actually experiencing it — seeing […]",
-   "link": "https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T20:16:39+00:00"
-  },
-  {
-   "key": "windowshasahiddengodmodeyoucanaccessfromyourdesktop",
-   "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-   "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
-   "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T20:15:00+00:00"
-  },
-  {
-   "key": "howtostopapplemapsfromusingsomuchstorage",
-   "title": "How to stop Apple Maps from using so much storage",
-   "summary": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
-   "link": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T20:00:00+00:00"
-  },
-  {
-   "key": "theyearalienmadeoscarhorrorhistory",
-   "title": "The Year ‘Alien’ Made Oscar Horror History",
-   "summary": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-12T20:00:00+00:00"
-  },
-  {
-   "key": "jamescamerondeniesbadbloodwithdisneyafterinkingskydancedealandsayshell",
-   "title": "James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’",
-   "summary": "James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]",
-   "link": "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T19:48:09+00:00"
-  },
-  {
-   "key": "3smarthomespeakeralternativesifamazonisntyourcupoftea",
-   "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
-   "summary": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
-   "link": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-12T19:45:00+00:00"
-  },
-  {
-   "key": "lamornemorrisonvoicinggarfieldandspidernoirgoldenglobenomsfollowingcan",
-   "title": "Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’",
-   "summary": "Everybody’s favorite grumpy, lasagna-loving cat, Garfield, is back in a new animated series on Paramount+, with Emmy-winning Lamorne Morris voicing the famous feline. “I played a clip for my daughter [Lily, who is 6], and she freaked out,” Morris told me at the show’s premiere on Dec. 7 at the Linwood Dunn Theater...",
-   "link": "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-12T19:44:39+00:00"
-  },
-  {
-   "key": "quentintarantinosayshollywoodismissingrealmenamongtodaysleadingactors",
-   "title": "Quentin Tarantino Says Hollywood Is Missing ‘Real Men’ Among Today’s Leading Actors",
-   "summary": "The filmmaker says life experiences is what shaped some of his favorite classic Hollywood stars The post Quentin Tarantino Says Hollywood Is Missing ‘Real Men’ Among Today’s Leading Actors appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/culture-lifestyle/culture/quentin-tarantino-hollywood-real-men-leading-men-casting/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-12T19:38:46+00:00"
   }
  ]
 }
