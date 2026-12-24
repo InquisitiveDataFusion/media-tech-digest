@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "iso": "2026-12-24",
+  "headline": "Sky Sports secures Lions tour rights as FCC and Disney pause litigation",
+  "date_line": "Thursday 24 December 2026 · covering Mon 21 Dec to Wed 23 Dec",
+  "footer_note": "Built from 27 cited articles across 9 outlets. Written by gemini-3.1-flash-lite, gemini-3.5-flash.",
+  "model": "gemini-3.1-flash-lite, gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-12-24T07:28:02+00:00",
+  "digest": {
+    "headline": "Sky Sports secures Lions tour rights as FCC and Disney pause litigation",
+    "lead": "Sky Sports has acquired exclusive broadcast rights for the British and Irish Lions tours in the United Kingdom. Meanwhile, the FCC and Disney have requested a pause on litigation deadlines regarding ABC television licenses in the United States and Canada.",
+    "glance": [
+      {
+        "text": "Sky Sports secured broadcast rights for the 2027 Women's and 2029 Men's British & Irish Lions tours.",
+        "section": "deals",
+        "refs": [
+          1,
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Titan OS partnered with ITV Studios unit Zoo 55 to launch 10 FAST channels across Europe, including the UK.",
+        "section": "deals",
+        "refs": [
+          3,
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Twelve former Married at First Sight UK cast members urged Ofcom to launch an independent investigation into the show.",
+        "section": "regulation",
+        "refs": [
+          5
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Human performance brand WHOOP will become the title sponsor of Sky Sports Soccer Saturday starting on 26 December.",
+        "section": "deals",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Bauer Media's Mission Christmas campaign raised over £16.4 million across the UK during its 2026 drive.",
+        "section": "radio",
+        "refs": [
+          7
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The BBC filed an appeal to the UN regarding escalating threats against BBC News Persian journalists and their families.",
+        "section": "regulation",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "The FCC and Disney asked a judge to suspend litigation deadlines over ABC broadcast license reviews.",
+        "section": "regulation",
+        "refs": [
+          9,
+          10
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Nielsen inked a multiyear deal with Comcast NBCU to measure linear, streaming and mobile viewing.",
+        "section": "deals",
+        "refs": [
+          11
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "CBC/Radio-Canada will stop accepting online gambling advertisements to protect public trust.",
+        "section": "regulation",
+        "refs": [
+          12
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Amazon integrated Instinct's AI assistant in its first third-party shopping deal after blocking rival bots.",
+        "section": "tech",
+        "refs": [
+          13
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "US lawmakers from both parties opposed Netflix's 3.5 billion dollar deal for FIFA World Cup rights.",
+        "section": "deals",
+        "refs": [
+          14
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Comcast Chairman Brian Roberts is selling his super-voting Class B shares in Versant to Len Blavatnik's AI Media.",
+        "section": "deals",
+        "refs": [
+          15
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Former CBS Broadcast Group President Gene Jankowski died at the age of 92.",
+        "section": "people",
+        "refs": [
+          16,
+          17,
+          18
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Sky Sports has secured exclusive UK and Irish broadcast rights for the inaugural Howden British & Irish Lions Women's Tour in 2027 and the Men's Tour in 2029. Every match from both tours will air exclusively on Sky Sports and NOW.",
+          "Smart TV operating system Titan OS has partnered with Zoo 55, the digital entertainment arm of ITV Studios. The deal brings 10 FAST channels to viewers across 10 European markets, including the UK.",
+          "Sky Media announced a multi-year deal with human performance brand WHOOP to become the title sponsor of Sky Sports Soccer Saturday. The partnership begins on 26 December, marking the show's first new title sponsor in 30 years."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "Twelve former cast members from Married at First Sight UK signed an open letter calling on Ofcom to launch a full independent investigation into the Channel 4 reality series.",
+          "The BBC has filed an appeal to UN Special Rapporteurs and submitted an updated filing to the UN International Fact-Finding Mission on Iran. The action follows an escalation in threats directed at BBC News Persian journalists."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "Bauer Media's charity drive Mission Christmas raised £16,485,898 during its 2026 campaign. Organised by Cash for Kids, the initiative collects funds to support disadvantaged children across the UK."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The FCC and Disney jointly asked a federal judge to suspend deadlines while the agency appeals a ruling blocking early reviews of ABC television licenses. A judge previously ruled the FCC likely retaliated against the Disney-owned network for programming critical of Donald Trump.",
+          "CBC/Radio-Canada announced it will drop online gambling advertisements from its platforms. The Canadian public broadcaster cited public trust concerns, as critics argue media networks have become complicit in gambling harms."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Nielsen secured a multi-year measurement deal with Comcast NBCU. The measurement firm will oversee viewing data across Comcast's linear, streaming and mobile platforms.",
+          "Amazon signed its first AI shopping integration with outside agent Instinct, allowing its assistant to browse Amazon inventory. Meanwhile, US lawmakers across party lines have called to block Netflix's 3.5 billion dollar deal for World Cup rights."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "Nostalgia programming delivered high ratings for CBS over the autumn. Specials for The Price Is Right and I Love Lucy emerged among the network's top-performing primetime specials of the season alongside the MTV Video Music Awards.",
+          "Paramount+ recorded 4.8 million global viewers in three days for Taylor Sheridan's Frisco King. The drama series starring Samuel L. Jackson marks the fourth biggest original series launch in the platform's history."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Beatrice Cooke, strategy lead for BBC iPlayer, will join Netflix in its EMEA content strategy team in 2027.",
+        "refs": [
+          19
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Nick Mantas joins NBC Bay Area as sports social creator and host",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "25 Dec 2026",
+        "text": "Channel 4 premieres animated festive special Mog's Bad Thing.",
+        "refs": [
+          21
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "26 Dec 2026",
+        "text": "WHOOP title sponsorship of Sky Sports Soccer Saturday begins.",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Fox News Media broadcasts its slate of New Year's Eve specials",
+        "refs": [
+          22
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027-01-04",
+        "text": "The Fan 97.1 launches new midday program Ice & Joshua in Columbus, Ohio",
+        "refs": [
+          23
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027-01-27",
+        "text": "American Gladiators Season 2 premieres on Prime Video",
+        "refs": [
+          24
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027-01-29",
+        "text": "A24 feature Primetime becomes available to stream on HBO Max",
+        "refs": [
+          25
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027-02-19",
+        "text": "Deadline for C-Band users to notify the FCC to receive lump sum reimbursement payouts",
+        "refs": [
+          26
+        ],
+        "region": "americas"
+      },
+      {
+        "date": "2027-03-28",
+        "text": "Call The Midwife: Sister In Arms holiday special premieres on PBS stations and platforms",
+        "refs": [
+          27
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "Sky Sports retains Lions rights and adds inaugural women’s tour",
+      "link": "https://www.broadbandtvnews.com/2026/12/23/sky-sports-retains-lions-rights-and-adds-inaugural-womens-tour/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Sky Sports to air Howden British & Irish Lions Tours",
+      "link": "https://www.advanced-television.com/2026/12/23/sky-sports-to-air-howden-british-irish-lions-tours/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "Titan OS adds 10 FAST channels from ITV Studios’ Zoo 55",
+      "link": "https://www.advanced-television.com/2026/12/22/titan-os-adds-10-fast-channels-from-itv-studios-zoo-55/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "Titan OS to launch 10 ITV Studios FAST channels across Europe",
+      "link": "https://www.broadbandtvnews.com/2026/12/23/titan-os-to-launch-10-itv-studios-fast-channels-across-europe/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "link": "https://www.c21media.net/news/married-at-first-sight-uk-cast-members-urge-ofcom-to-investigate-show/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "WHOOP sponsors Sky Sports’ Soccer Saturday",
+      "link": "https://www.advanced-television.com/2026/12/21/whoop-sponsors-sky-sports-soccer-saturday/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "Bauer’s Mission Christmas raises over £16 million",
+      "link": "https://radiotoday.co.uk/2026/12/bauers-mission-christmas-raises-over-16-million/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "BBC files appeal with UN against Iran",
+      "link": "https://www.advanced-television.com/2026/12/23/298030/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "FCC, Disney Ask Court To Pause ABC Licensing Dispute",
+      "link": "https://tvnewscheck.com/regulation/article/fcc-disney-ask-court-to-pause-abc-licensing-dispute/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 10,
+      "title": "FCC Appeals Ruling Blocking Early Review of ABC’s Broadcast Licenses",
+      "link": "https://www.thewrap.com/industry-news/public-policy-legal/fcc-appeals-abc-broadcast-license-ruling/",
+      "outlet": "The Wrap",
+      "region": "americas"
+    },
+    {
+      "ref": 11,
+      "title": "Nielsen Inks Multiyear Measurement Deal With Comcast NBCU",
+      "link": "https://tvnewscheck.com/business/article/nielsen-inks-multiyear-measurement-deal-with-comcast-nbcu/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 12,
+      "title": "CBC/Radio-Canada To Drop Online Gambling Ads, Citing ‘Public Trust’",
+      "link": "https://tvnewscheck.com/business/article/cbc-radio-canada-to-drop-online-gambling-ads-citing-public-trust/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "Amazon Inks Its First AI Shopping Deal With Outside Agent",
+      "link": "https://tvnewscheck.com/ai/article/amazon-inks-its-first-ai-shopping-deal-with-outside-agent/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "Netflix’s World Cup Deal Gets Bipartisan Congressional Red Card",
+      "link": "https://tvnewscheck.com/programming/article/netflixs-world-cup-deal-gets-bipartisan-congressional-red-card/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
+      "link": "https://tvnewscheck.com/business/article/comcasts-brian-roberts-selling-versant-stake-to-len-blavatnik/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "Gene Jankowski Dies: Former CBS President Was 92",
+      "link": "https://tvnewscheck.com/people/article/gene-jankowski-dies-former-cbs-president-was-92/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Gene Jankowski, Former CBS President, Dies at 92",
+      "link": "https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-92-1236781892/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+      "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Netflix hires BBC iPlayer strategy lead Beatrice Cooke for EMEA team",
+      "link": "https://www.c21media.net/news/netflix-hires-bbc-iplayer-strategy-lead-beatrice-cooke-for-emea-team/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 20,
+      "title": "Nick Mantas Joins NBC Bay Area As Sports Social Creator & Host",
+      "link": "https://mikemcguff.blogspot.com/2026/12/nick-mantas-joins-nbc-bay-area-as.html",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Mog animator Lupus Films draws the line at AI",
+      "link": "https://www.c21media.net/department/the-ai-report/mog-animator-lupus-films-draws-the-line-at-ai/",
+      "outlet": "C21Media",
+      "region": "uk"
+    },
+    {
+      "ref": 22,
+      "title": "Fox News Media Sets New Year’s Eve Programming",
+      "link": "https://tvnewscheck.com/journalism/article/fox-news-media-sets-new-years-eve-programming/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 23,
+      "title": "TEGNA’s FM Sports Talker Wants Fans For ‘Ice & Joshua’",
+      "link": "https://radioink.com/2026/12/21/tegnas-fm-sports-talker-wants-fans-for-ice-joshua/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 24,
+      "title": "‘American Gladiators’ Renewed For Season 2 At Amazon",
+      "link": "https://tvnewscheck.com/programming/article/american-gladiators-renewed-for-season-2-at-amazon/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 25,
+      "title": "Robert Pattinson’s ‘Primetime’ Sets HBO Max Streaming Release Date",
+      "link": "https://variety.com/2026/film/news/primetime-hbo-max-release-date-streaming-robert-pattinson-1236930314/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 26,
+      "title": "FCC Sets Lump Sum Payout Conditions For C-Band Reimbursement",
+      "link": "https://tvnewscheck.com/business/article/fcc-sets-lump-sum-payout-conditions-for-c-band-reimbursement/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 27,
+      "title": "‘Call The Midwife: Sister In Arms’ Holiday Special Sets Spring Debut On PBS",
+      "link": "https://tvnewscheck.com/programming/article/call-the-midwife-sister-in-arms-holiday-special-sets-spring-debut-on-pbs/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    }
+  ]
+}
