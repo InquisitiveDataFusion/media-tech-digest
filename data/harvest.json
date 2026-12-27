@@ -1,6 +1,384 @@
 {
- "updated": "2026-12-27T13:58:32+00:00",
+ "updated": "2026-12-27T20:00:15+00:00",
  "items": [
+  {
+   "key": "denoshbennettmakingthebandcontestantandbackupdancerdiesat50",
+   "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+   "summary": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death on social media. “With sorrow that will undoubtedly last ten lifetimes, yet with peace and gratitude in my heart, I said goodbye...",
+   "link": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T19:55:03+00:00"
+  },
+  {
+   "key": "5cleverraspberrypiideasforabetterbedroomsetup",
+   "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+   "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
+   "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T19:45:00+00:00"
+  },
+  {
+   "key": "googlesaysitsaddingguardrailstopreventgeminifromweakeningcryptography",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-27T19:32:22+00:00"
+  },
+  {
+   "key": "howlongcanyouexpectyourevchargertoactuallylast",
+   "title": "How long can you expect your EV charger to actually last?",
+   "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+   "link": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T19:30:00+00:00"
+  },
+  {
+   "key": "ruthjonesdefendsjamescordenagainstcriticismitssounfair",
+   "title": "Ruth Jones Defends James Corden Against Criticism: ‘It’s So Unfair’",
+   "summary": "The \"Gavin & Stacey\" co-creator opens up about their 20-plus-year friendship The post Ruth Jones Defends James Corden Against Criticism: ‘It’s So Unfair’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/culture/ruth-jones-defends-james-corden-criticism/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-27T19:19:28+00:00"
+  },
+  {
+   "key": "railpassengersinpartsofukurgednottotravelduetodisruptionandextremelybu",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-27T19:16:26+00:00"
+  },
+  {
+   "key": "3tipstomakeyourssdperformbetterandextenditslifespan",
+   "title": "3 tips to make your SSD perform better and extend its lifespan",
+   "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+   "link": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T19:15:00+00:00"
+  },
+  {
+   "key": "6ofthebiggestissueswithbuyingdigitalonlyps5andxboxconsoles",
+   "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+   "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+   "link": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T19:15:00+00:00"
+  },
+  {
+   "key": "thisannoyingmacbookprodesktopfeaturehasaneasyfix",
+   "title": "This annoying MacBook Pro desktop feature has an easy fix",
+   "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
+   "link": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T19:00:00+00:00"
+  },
+  {
+   "key": "whichandroidphonesaremostsimilartothenothingphone4apro",
+   "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
+   "summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
+   "link": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T18:45:00+00:00"
+  },
+  {
+   "key": "emmawatsonearnsmastersdegreefromoxfordasharrypottertvseriespremieresth",
+   "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+   "summary": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered. Watson made the announcement on Instagram, sharing a photo from a...",
+   "link": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T18:40:07+00:00"
+  },
+  {
+   "key": "hilaryswankwelcomesthirdbabyat52",
+   "title": "Hilary Swank Welcomes Third Baby at 52",
+   "summary": "The two-time Oscar winner who is currently starring in the fourth and final season of 'Yellowjackets' celebrated Christmas with her new bundle of joy, sharing pictures of her holding the newborn on Instagram.",
+   "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/hilary-swank-gives-birth-baby-52-1236786104/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-27T18:31:49+00:00"
+  },
+  {
+   "key": "howtouseyourplaystation5controlleronapcandkeepthehaptics",
+   "title": "How to use your PlayStation 5 controller on a PC (and keep the haptics)",
+   "summary": "It's time to bring haptics to your controller even when you're gaming on a PC.",
+   "link": "https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T18:30:00+00:00"
+  },
+  {
+   "key": "whydoesntlgmakephonesanymore",
+   "title": "Why doesn't LG make phones anymore?",
+   "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
+   "link": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T18:15:00+00:00"
+  },
+  {
+   "key": "theimportantchatgptsecuritysettingsyoushouldbeusing",
+   "title": "The important ChatGPT security settings you should be using",
+   "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+   "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T18:15:00+00:00"
+  },
+  {
+   "key": "billielourdsharesemotionalmessageon10thanniversaryofcarriefishersdeath",
+   "title": "Billie Lourd Shares Emotional Message on 10th Anniversary of Carrie Fisher’s Death: ‘There is no Time Limit on Grief’",
+   "summary": "The actress also shares how motherhood has reshaped her relationship with grief as she remembers her late mother The post Billie Lourd Shares Emotional Message on 10th Anniversary of Carrie Fisher’s Death: ‘There is no Time Limit on Grief’ appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/culture-lifestyle/culture/billie-lourd-carrie-fisher-10th-anniversary-death-tribute/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-27T18:14:42+00:00"
+  },
+  {
+   "key": "3budgetfriendlywaystospeedupyouroldpc",
+   "title": "3 budget-friendly ways to speed up your old PC",
+   "summary": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
+   "link": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T18:00:00+00:00"
+  },
+  {
+   "key": "jumanjidevourssecondbestfranchiseopeningwith56masdoomsdayhits15bglobal",
+   "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+   "summary": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+   "outlet": "Hollywood Reporter",
+   "feed_region": "americas",
+   "published": "2026-12-27T17:47:17+00:00"
+  },
+  {
+   "key": "gotatechgiftyoudontwantthereturndeadlinesarecloserthanyouthink",
+   "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
+   "summary": "Don't procrastinate bringing in those gifts you want to return.",
+   "link": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T17:45:00+00:00"
+  },
+  {
+   "key": "howmuchwoulditcosttobuildapcsimilartothesteamdeck",
+   "title": "How much would it cost to build a PC similar to the Steam Deck?",
+   "summary": "If you want to build a PC like the Steam Deck, you have to factor in several costs that make the Steam Deck a better value than you may realize.",
+   "link": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T17:30:00+00:00"
+  },
+  {
+   "key": "unclenearestcriminalchargesshockentertainmentindustryinvestorsandassoc",
+   "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+   "summary": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts. Three days before, Fawn Weaver, the dynamic serial entrepreneur and driving force behind one of the most celebrated startups of the past decade — the Uncle Nearest...",
+   "link": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T17:30:00+00:00"
+  },
+  {
+   "key": "vodafonesayscyberattackaffectedlimitedinformationaboutsomecustomers",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-27T17:18:49+00:00"
+  },
+  {
+   "key": "carriefisherrememberedbydaughterbillielourdinemotionaltribute10yearsaf",
+   "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+   "summary": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec. 27, 2016, after suffering what was described at the time as a massive heart attack while on a flight from London to Los Angeles. Fisher’s mother, […]",
+   "link": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T17:15:59+00:00"
+  },
+  {
+   "key": "youtubesnewmessagingfeaturecandoxxyouifyoudontchangethisonesetting",
+   "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+   "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
+   "link": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T17:15:00+00:00"
+  },
+  {
+   "key": "theelectronicsyoucanandcantcleanwithisopropylalcohol",
+   "title": "The electronics you can (and can't) clean with isopropyl alcohol",
+   "summary": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
+   "link": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T17:15:00+00:00"
+  },
+  {
+   "key": "5ios27upgradesforolderiphonesthatmakeupdatingworthit",
+   "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+   "summary": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
+   "link": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T17:02:00+00:00"
+  },
+  {
+   "key": "asiapacificends2026onhighcyberalert",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "key": "the3bestmoviestowatchonparamountthisweek",
+   "title": "The 3 Best Movies to Watch on Paramount+ This Week",
+   "summary": "Including one of the best films of the year The post The 3 Best Movies to Watch on Paramount+ This Week appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/best-movies-to-watch-on-paramount-this-week-dec-27-jan-2/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "key": "canios273accuratelyguessyouragebasedonyourhealthhabits",
+   "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
+   "summary": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
+   "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T16:45:00+00:00"
+  },
+  {
+   "key": "avengersdoomsdaycrosses15billionworldwideasxmasboxofficejumps59over202",
+   "title": "‘Avengers: Doomsday’ Crosses $1.5 Billion Worldwide as Xmas Box Office Jumps 59% Over 2025",
+   "summary": "Presales and holiday playtime push Marvel's tepidly received blockbuster to a $118 million domestic, $262 million global second weekend The post ‘Avengers: Doomsday’ Crosses $1.5 Billion Worldwide as Xmas Box Office Jumps 59% Over 2025 appeared first on TheWrap .",
+   "link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-crosses-1-5-billion/",
+   "outlet": "The Wrap",
+   "feed_region": "americas",
+   "published": "2026-12-27T16:34:28+00:00"
+  },
+  {
+   "key": "whatisnasusedforandisitworthhavinginyourhome",
+   "title": "What is NAS used for and is it worth having in your home?",
+   "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
+   "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T16:30:00+00:00"
+  },
+  {
+   "key": "boxofficeavengersdoomsdaydominateswith118millionoverchristmasweekendju",
+   "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+   "summary": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Features gothic thriller “Werwulf,”...",
+   "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T16:26:13+00:00"
+  },
+  {
+   "key": "frankoceansurprisedropshisfirstnewsonginnearlysevenyears",
+   "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+   "summary": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did drop his first new music in six years in the wee hours of the holiday weekend. Posted early Sunday on his “Blonded” social media accounts, the song is preceded by a spoken […]",
+   "link": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T16:18:21+00:00"
+  },
+  {
+   "key": "claudemayseemalittlemeanerthanchatgptbutitsforyourowngood",
+   "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+   "summary": "Would you rather have a nice chatbot or an accurate one?",
+   "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T16:15:00+00:00"
+  },
+  {
+   "key": "historicparisbhvdepartmentstoreclosesafter170years",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-27T16:09:39+00:00"
+  },
+  {
+   "key": "the21topconsumeredtechandsocialimpactstartupsfromdisruptstartupbattlef",
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-27T16:00:00+00:00"
+  },
+  {
+   "key": "shouldyouupdateyourpcsbioshereswhenitsworththerisk",
+   "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
+   "summary": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
+   "link": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T16:00:00+00:00"
+  },
+  {
+   "key": "whyyourphonescamerapicksuptheflickerofledlights",
+   "title": "Why your phone's camera picks up the flicker of LED lights",
+   "summary": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
+   "link": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
+   "outlet": "Engadget",
+   "feed_region": "global",
+   "published": "2026-12-27T15:45:00+00:00"
+  },
+  {
+   "key": "the38topbiotechpharmahealthandwellnessstartupsfromdisruptstartupbattle",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "outlet": "TechCrunch",
+   "feed_region": "global",
+   "published": "2026-12-27T15:00:00+00:00"
+  },
+  {
+   "key": "these5commonrobotvacuummistakesaresabotagingyourpriceyhomehelper",
+   "title": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
+   "summary": "If your robot vacuum is sluggish, it probably isn’t broken — it just needs a little maintenance.",
+   "link": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-27T15:00:00+00:00"
+  },
+  {
+   "key": "formermicrosofttesterrecallsthebugsthatkeptwindowsprintingonhold",
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+   "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "outlet": "The Register",
+   "feed_region": "global",
+   "published": "2026-12-27T14:28:00+00:00"
+  },
+  {
+   "key": "thelatestyotominiismykidsfavoriteandonlygadget",
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+   "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "outlet": "The Verge",
+   "feed_region": "global",
+   "published": "2026-12-27T14:00:00+00:00"
+  },
   {
    "key": "androidxrismorethanjustheadsetsandglasses",
    "title": "Android XR is more than just headsets and glasses",
@@ -45,6 +423,24 @@
    "outlet": "CNET News",
    "feed_region": "global",
    "published": "2026-12-27T13:00:03+00:00"
+  },
+  {
+   "key": "ataleof2backpackspeakdesignsnewlineupeasedmyyear",
+   "title": "A Tale of 2 Backpacks: Peak Design’s New Lineup Eased My Year",
+   "summary": "From casual work events to nearly week-long excursions, two backpacks have defined my year.",
+   "link": "https://www.cnet.com/tech/backpacks-peak-designs-new-lineup/",
+   "outlet": "CNET News",
+   "feed_region": "global",
+   "published": "2026-12-27T13:00:03+00:00"
+  },
+  {
+   "key": "shahrukhkhanskingcutsdurgapujafightsceneafterreligiousbacklashbutprote",
+   "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
+   "summary": "Bollywood superstar Shah Rukh Khan has addressed the religious backlash to his action thriller “King” after a fight sequence set during the Hindu festival of Durga Puja was cut from the film, but protests have continued in parts of India. In a post on X on Saturday, two days after the film opened, Khan said […]",
+   "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+   "outlet": "Variety",
+   "feed_region": "americas",
+   "published": "2026-12-27T12:27:10+00:00"
   },
   {
    "key": "howchinasevsbecameanexistentialthreattotheus",
@@ -99,6 +495,15 @@
    "outlet": "Variety",
    "feed_region": "americas",
    "published": "2026-12-27T08:49:28+00:00"
+  },
+  {
+   "key": "recordrushtocourtbeforenofaultevictionsended",
+   "title": "Record rush to court before no-fault evictions ended",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC Business",
+   "feed_region": "uk",
+   "published": "2026-12-27T08:03:38+00:00"
   },
   {
    "key": "thewomanwhowentfrombankruptcytohelpingotherswithmoneywoes",
@@ -16632,1392 +17037,6 @@
    "outlet": "CNET News",
    "feed_region": "global",
    "published": "2026-12-17T20:04:22+00:00"
-  },
-  {
-   "key": "harrypotterssignatureroundglassesarerecreatedinnewraybancollection",
-   "title": "Harry Potter’s Signature Round Glasses Are Recreated in New Ray-ban Collection",
-   "summary": "A new generation of Harry Potter fans can now sport the Boy Who Lived’s signature round glasses, courtesy of Ray-Ban. The eyewear brand has partnered with HBO on a new “Harry Potter” collection ahead of the Christmas Day premiere of “Harry Potter and the Philosopher’s Stone,” HBO’s adaptation of J.K. Rowling’s...",
-   "link": "https://variety.com/2026/shopping/news/harry-potter-ray-ban-collection-shop-online-1236978216/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T20:00:00+00:00"
-  },
-  {
-   "key": "highwayslabridebackriseunveildirectorandeditordevelopmentprogramfellow",
-   "title": "Highways Lab, Rideback Rise Unveil Director and Editor Development Program Fellows (Exclusive)",
-   "summary": "The Highways Lab and Gloria Schoemann career development programs support underrepresented filmmakers from film development to production.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/highways-lab-rideback-rise-fellows-1236778824/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T20:00:00+00:00"
-  },
-  {
-   "key": "lutnicksayshewillrequiretechtobrickchipsandgpussmuggledintochina",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T19:55:41+00:00"
-  },
-  {
-   "key": "paramountanimationdevelopingkatedicamilloemilykrempholtzbooksfortwofem",
-   "title": "Paramount Animation Developing Kate DiCamillo, Emily Krempholtz Books for Two Female-Led Features (Exclusive)",
-   "summary": "Adaptations of DiCamillo's 'The True Story of Edith Leapyear, Child Outlaw: As Told by Herself' and Krempholtz's 'Violet Thistlewaite Is Not a Villain Anymore' are in the works.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/paramount-animation-kate-dicamillo-emily-krempholtz-books-1236779398/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:55:27+00:00"
-  },
-  {
-   "key": "appleandmicronannounce85billiondealforamericanmadememory",
-   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-   "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T19:51:27+00:00"
-  },
-  {
-   "key": "chinacanhaveouraichiphandmedownswhenweveoutgrownthemsaysunclesamsbeanc",
-   "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
-   "summary": "Let them eat CUDA",
-   "link": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T19:49:13+00:00"
-  },
-  {
-   "key": "cyberattackscouldcutoffentirecitieswarnscanadianpm",
-   "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-   "summary": "Cyber attacks could temporarily cut off cities as artificial intelligence threats grow, Canadian Prime Minister Mark Carney has warned.",
-   "link": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
-   "outlet": "Sky News Tech",
-   "feed_region": "uk",
-   "published": "2026-12-17T19:42:00+00:00"
-  },
-  {
-   "key": "smallpipescouldbeabigbusinessifautofaccanautomateit",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines —...",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T19:30:32+00:00"
-  },
-  {
-   "key": "cablegiantoptimumfilesforchapter11bankruptcy",
-   "title": "Cable Giant Optimum Files For Chapter 11 Bankruptcy",
-   "summary": "Billionaire telecom mogul Patrick Drahi will lose control of the company in the restructuring, which will erase most of its debt while keeping it operational. The post Cable Giant Optimum Files For Chapter 11 Bankruptcy appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/cable-giant-optimum-files-for-chapter-11-bankruptcy/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:25:42+00:00"
-  },
-  {
-   "key": "fccditchesamfmmarketsubcapswithconditions",
-   "title": "FCC ditches AM/FM market subcaps (with conditions)",
-   "summary": "The Federal Communications Commission has voted unanimously to eliminate AM/FM market subcaps -- the rules which restricted how many stations a single company could own and operate within the same AM or FM band in any single U.S. market. The NAB approves. The motivation is to heop radio compete more effectively...",
-   "link": "https://rainnews.com/fcc-ditches-am-fm-market-subcaps-with-conditions/",
-   "outlet": "RAIN News",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:19:12+00:00"
-  },
-  {
-   "key": "lgannouncesaisidekicksoftwareforits2027monitors",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T19:18:22+00:00"
-  },
-  {
-   "key": "foxfinishesfallup10intotalviewersanchoredbyserieshighsforanimalcontrol",
-   "title": "Fox Finishes Fall Up 10% In Total Viewers, Anchored By Series Highs For ‘Animal Control’ & ‘Best Medicine’",
-   "summary": "The broadcaster’s fall entertainment audience grew 10% year over year in total viewers and 7% among adults 18–49, per data from Nielsen. The post Fox Finishes Fall Up 10% In Total Viewers, Anchored By Series Highs For ‘Animal Control’ & ‘Best Medicine’ appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/programming/article/fox-finishes-fall-up-10-in-total-viewers-anchored-by-series-highs-for-animal-control-best-medicine/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:18:20+00:00"
-  },
-  {
-   "key": "thelatestmacbookairisnowascheapasitwasonblackfriday",
-   "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-   "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-   "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T19:15:00+00:00"
-  },
-  {
-   "key": "treygowdygreggutfeldgetnewhoursinfoxnewsweekendrevamp",
-   "title": "Trey Gowdy, Greg Gutfeld Get New Hours In Fox News Weekend Revamp",
-   "summary": "Sunday Morning Futures will soon be a thing of the past at Fox News Channel. The Fox Corp.-backed cable outlet will revamp parts of its weekend schedule The post Trey Gowdy, Greg Gutfeld Get New Hours In Fox News Weekend Revamp appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/journalism/article/trey-gowdy-greg-gutfeld-get-new-hours-in-fox-news-weekend-revamp/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:14:17+00:00"
-  },
-  {
-   "key": "magniteinpacttosellprogrammaticaccesstonbcuniversalliveadinventory",
-   "title": "Magnite In Pact To Sell Programmatic Access To NBCUniversal Live Ad Inventory",
-   "summary": "The widened partnership spans live events and streaming content across NBCUniversal’s portfolio of live programming, including coverage of major live sports events, news programming, live entertainment content and more across NBC, Peacock and Telemundo. The post Magnite In Pact To Sell Programmatic Access To...",
-   "link": "https://tvnewscheck.com/business/article/magnite-in-pact-to-sell-programmatic-access-to-nbcuniversal-live-ad-inventory/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:09:14+00:00"
-  },
-  {
-   "key": "anthropicaddslivetranslationandmorevoicecontrolstoitsaichatbot",
-   "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-   "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
-   "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T19:05:41+00:00"
-  },
-  {
-   "key": "weranoutoftimehollywoodsfederalfilmtvtaxcredithopesdashedthisyear",
-   "title": "‘We Ran Out of Time’: Hollywood’s Federal Film & TV Tax Credit Hopes Dashed This Year",
-   "summary": "Some advocates are now looking toward the next U.S. Congress after an aggressive push in the latter half of 2026. The post ‘We Ran Out of Time’: Hollywood’s Federal Film & TV Tax Credit Hopes Dashed This Year appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/we-ran-out-of-time-hollywoods-federal-film-tv-tax-credit-hopes-dashed-this-year/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:04:39+00:00"
-  },
-  {
-   "key": "landingzonespartnerswithlockheedmartincanadatodevelopadronetoreplacewe",
-   "title": "Landing Zones partners with Lockheed Martin Canada to develop a drone to replace weather balloons",
-   "summary": "Partnership will spur development of autonomous Eagle III aircraft to support weather observation, research, and “defence operations.” The post Landing Zones partners with Lockheed Martin Canada to develop a drone to replace weather balloons first appeared on BetaKit .",
-   "link": "https://betakit.com/landing-zones-partners-with-lockheed-martin-canada-to-develop-a-drone-to-replace-weather-balloons/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:02:49+00:00"
-  },
-  {
-   "key": "chadpowersrenewedforthirdfinalseasonathulu",
-   "title": "‘Chad Powers’ Renewed For Third & Final Season At Hulu",
-   "summary": "Glen Powell's Frankenstein('s monster) heads to the CFP. The post ‘Chad Powers’ Renewed For Third & Final Season At Hulu appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/programming/article/chad-powers-renewed-for-third-final-season-at-hulu/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T19:02:05+00:00"
-  },
-  {
-   "key": "googlefinancelandsoniphonewithadedicatediosapp",
-   "title": "Google Finance lands on iPhone with a dedicated iOS app",
-   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-   "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T19:01:29+00:00"
-  },
-  {
-   "key": "christmastopsallotherdaysforheaviestsvodviewingsaysdigitali",
-   "title": "Christmas Tops All Other Days For Heaviest SVOD Viewing, Says Digital i",
-   "summary": "Live sports has driven Dec. 25 viewing, Digital i says, but this year there is a challenger. The post Christmas Tops All Other Days For Heaviest SVOD Viewing, Says Digital i appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/programming/article/christmas-tops-all-other-days-for-heaviest-svod-viewing-says-digital-i/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:53:11+00:00"
-  },
-  {
-   "key": "peoplearegoingviralturninggpt63astraintoasurveillancemachine",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you...",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T18:53:08+00:00"
-  },
-  {
-   "key": "pakistanseeksdigitalradioplanwithintwoweeks",
-   "title": "Pakistan seeks digital radio plan within two weeks",
-   "summary": "Radio Pakistan could switch its DRM transmitter back on for a demonstration to private stations on World Radio Day",
-   "link": "https://radiotoday.co.uk/2026/12/pakistan-seeks-digital-radio-plan-within-two-weeks/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-17T18:50:36+00:00"
-  },
-  {
-   "key": "fccreviseslocaltvradioownershiprules",
-   "title": "FCC Revises Local TV & Radio Ownership Rules",
-   "summary": "Under the order adopted at the Dec. 17 open meeting, the FCC converts existing per-market numerical caps into presumptive “baselines” of allowable ownership. The post FCC Revises Local TV & Radio Ownership Rules appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/regulation/article/fcc-revises-local-tv-radio-ownership-rules/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:49:11+00:00"
-  },
-  {
-   "key": "tiktokfined2billionlargestyetunderstricteutechlaw",
-   "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-   "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T18:46:25+00:00"
-  },
-  {
-   "key": "eaglecommunicationssignsonwithtownsquareignite",
-   "title": "Eagle Communications Signs On With Townsquare Ignite",
-   "summary": "Townsquare's digital ad engine has picked up another rural partner. Eagle Communications, the employee-owned broadcaster serving small towns across Kansas, Missouri, and Nebraska, will run Townsquare Ignite's programmatic platform to sell data-driven digital campaigns alongside its radio stations and local news sites.",
-   "link": "https://radioink.com/2026/12/17/townsquare-ignite-eagle-communications-media-partnerships/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:40:40+00:00"
-  },
-  {
-   "key": "annaandravencmgsrobbabinjoinchachipodcast",
-   "title": "Anna and Raven, CMG’s Rob Babin Join ‘Chachi’ Podcast",
-   "summary": "Cox Media Group President of Radio Rob Babin talks AI, local service, and his path from reading obituaries on air to leading 45 stations on the latest Chachi Loves Everybody . A second new episode features syndicated morning hosts Anna Zap and Jay Raven of the Anna & Raven Show .",
-   "link": "https://radioink.com/2026/12/17/benztown-chachi-loves-everybody-rob-babin-anna-raven/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:38:14+00:00"
-  },
-  {
-   "key": "weekofdec7cablenewsratingsfoxnewsisonlynetworktogrow",
-   "title": "Week of Dec 7 Cable News Ratings: Fox News Is Only Network to Grow",
-   "summary": "MS NOW and CNN both had across-the-board week-over-week declines.",
-   "link": "https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:36:10+00:00"
-  },
-  {
-   "key": "christmasjoyforpoundlandworkersafterjobsaresaved",
-   "title": "Christmas joy for Poundland workers after jobs are saved",
-   "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-   "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-17T18:35:47+00:00"
-  },
-  {
-   "key": "canelamediatoyotalaunchfirstcustommicroseries",
-   "title": "Canela Media, Toyota Launch First Custom Micro-Series",
-   "summary": "Canela Media and Toyota have debuted a six-part branded micro-series, Más allá del camino (Beyond the Road), as part of Canela’s new vertical storytelling format. The series premiered Dec. 17 … The post Canela Media, Toyota Launch First Custom Micro-Series appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/programming/article/canela-media-toyota-launch-first-custom-micro-series/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:31:28+00:00"
-  },
-  {
-   "key": "mistraltakesaimatchinasopenaidominancewithtwonewmodels",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T18:29:37+00:00"
-  },
-  {
-   "key": "mistraltakesaimatchinasopenaidominancewith2newmodels",
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T18:29:37+00:00"
-  },
-  {
-   "key": "jenniferhansennamedgmofwbrcwabmbirmingham",
-   "title": "Jennifer Hansen Named GM Of WBRC, WABM Birmingham",
-   "summary": "Gray taps her to oversee its Fox-ABC and MNT affiliates in Alabama. The post Jennifer Hansen Named GM Of WBRC, WABM Birmingham appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/jennifer-hansen-named-gm-of-wbrc-wabm-birmingham/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:22:17+00:00"
-  },
-  {
-   "key": "youcanuseclaudetodictatetextinotherappsandwebsitesnow",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T18:12:25+00:00"
-  },
-  {
-   "key": "nintendosswitch2sportsresortbundleis50offfortheholidays",
-   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort,...",
-   "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T18:12:00+00:00"
-  },
-  {
-   "key": "samsungrevealedsometechykitchenappliancesaheadofces",
-   "title": "Samsung revealed some techy kitchen appliances ahead of CES",
-   "summary": "There's an induction cooktop that automatically detects boiling.",
-   "link": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T18:10:59+00:00"
-  },
-  {
-   "key": "uspowergridoperatorwarnsofrollingblackoutsnextsummerduetodatacenterele",
-   "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
-   "summary": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area",
-   "link": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T18:09:41+00:00"
-  },
-  {
-   "key": "lovablenowletsyouvibecodenativeiosandandroidapps",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T18:09:35+00:00"
-  },
-  {
-   "key": "emmawattssignsfirstlookproducingdealatparamount",
-   "title": "Emma Watts Signs First-Look Producing Deal at Paramount",
-   "summary": "Veteran producer and executive Emma Watts is returning to Paramount Pictures with a first-look producing deal. Under the agreement, Watts will develop and produce feature films for the studio under her Wattsco banner. The pact follows the Nov. release of “Ebenezer,” which she produced for the studio. Directed by Ti...",
-   "link": "https://variety.com/2026/film/news/emma-watts-paramount-first-look-producing-deal-1236978056/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:02:01+00:00"
-  },
-  {
-   "key": "metasmusewantstobethevoiceofyourapp",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T18:00:31+00:00"
-  },
-  {
-   "key": "claudewillnowletyoutriggertasksandwriteemailsbyvoice",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "summary": "Claude can also now live translate a conversation with another person",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T18:00:08+00:00"
-  },
-  {
-   "key": "gildedagestarcarriecoonjoinsthecorrectionsseriesatnetflix",
-   "title": "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
-   "summary": "Carrie Coon is set for a recurring guest star role in the Netflix limited series adaptation of “The Corrections,” Variety has learned. Coon will appear in the adaptation of the Jonathan Franzen novel alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, Ebon Moss-Bachrach, and...",
-   "link": "https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "rockfordfilesrebootaddsseantaylorericrobertsdanlauriacarmensaltaingues",
-   "title": "‘Rockford Files’ Reboot Adds Sean Taylor, Eric Roberts, Dan Lauria, Carmen Salta in Guest Roles (EXCLUSIVE)",
-   "summary": "The “Rockford Files” reboot at NBC has added four guest stars, Variety has learned exclusively. Sean Taylor (“How to Date Again,” “Neighbors”), Eric Roberts (“Runaway Train,” “The Pope of Greenwich Village”), Dan Lauria (“The Wonder Years,” “This Is Us”) and Carmen Salta (“Law & Order: Organized Crime,” “Manifest”)...",
-   "link": "https://variety.com/2026/tv/news/rockford-files-reboot-guest-stars-eric-roberts-dan-lauria-1236977941/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "netflixscorrectionsadpatationaddscarriecoon",
-   "title": "Netflix’s ‘Corrections’ Adpatation Adds Carrie Coon",
-   "summary": "The 'Gilded Age' star will have a recurring role in the star-studded series based on Jonathan Franzen's novel.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/carrie-coon-the-corrections-netflix-cast-1236779330/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "whatislawithouthollywood",
-   "title": "What Is L.A. Without Hollywood?",
-   "summary": "Tinseltown may still go the way of Motor City. Luckily, we’ve got plenty of space for robot training.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-features/what-los-angeles-without-hollywood-1236777386/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "howrashidajonesandwillmccormackbroughtdirtyjokestotheinvite",
-   "title": "How Rashida Jones and Will McCormack Brought Dirty Jokes to ‘The Invite’",
-   "summary": "TheWrap magazine: “We’re a nice combination of high and low in terms of our humor,” Jones says. “We do like to go deep emotionally, but we’re also really immature” The post How Rashida Jones and Will McCormack Brought Dirty Jokes to ‘The Invite’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/industry-news/awards/the-invite-rashida-jones-will-mccormack-screenwriting-interview/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "claudesnewquickwritefeatureletsyoudictatetextinalmostanyapphowtotryit",
-   "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-   "summary": "Does the future of computing include keyboards?",
-   "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "key": "bankruptcycourtapprovessaleofcharacteraischatbotbusinessforalmost25mil",
-   "title": "Bankruptcy Court Approves Sale of Character.ai’s Chatbot Business for Almost $25 Million in Cash",
-   "summary": "A U.S. bankruptcy judge has approved the nearly $25 million in cash sale of Character.ai’s chatbot business, marking an end to a monthslong process for a scandal-laden company once seen as a titan of the AI era. U.S. Bankruptcy Judge Brendan Shannon on Wednesday approved the sale to Smirks and Pangs, a...",
-   "link": "https://variety.com/2026/digital/news/bankruptcy-court-approves-sale-character-ai-business-1236977949/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:59:39+00:00"
-  },
-  {
-   "key": "gazellesultimatec380aeurobikemeetsclass3",
-   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-   "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-   "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T17:57:09+00:00"
-  },
-  {
-   "key": "emmawattssignsfirstlookproducingdealwithparamount",
-   "title": "Emma Watts Signs First-Look Producing Deal with Paramount",
-   "summary": "The move comes after the former studio exec produced 'Ebenezer' for Paramount.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/emma-watts-signs-first-look-producing-deal-paramount-1236779374/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:55:11+00:00"
-  },
-  {
-   "key": "yourfavoriteandroidlaunchersjustlostgooglediscoverpossiblyforgood",
-   "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-   "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
-   "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-17T17:52:06+00:00"
-  },
-  {
-   "key": "michaeldurrellbeverlyhills90210actordiesat87",
-   "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies at 87",
-   "summary": "He played Tori Spelling’s dad on the series after work on ‘V: The Final Battle,’ ‘Alice,’ ‘Matlock’ and lots of other shows.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:48:04+00:00"
-  },
-  {
-   "key": "foxnewsgivesgreggutfeldasaturdaynightshowinweekendshakeup",
-   "title": "Fox News Gives Greg Gutfeld a Saturday Night Show in Weekend Shake-Up",
-   "summary": "Gutfeld will explore UFOs and the supernatural in a new interview series as Lara Trump moves to Sunday nights and Trey Gowdy heads to mornings The post Fox News Gives Greg Gutfeld a Saturday Night Show in Weekend Shake-Up appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/media-platforms/journalism/fox-news-greg-gutfeld-saturday-night-show-weekend-shakeup/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:46:56+00:00"
-  },
-  {
-   "key": "avengersdoomsdaystarsandrussobrothersonhonoringpatrickstewartandthexme",
-   "title": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’",
-   "summary": "Press junkets are always a beast — and that’s particularly true for a movie like Marvel Studios’ “Avengers: Doomsday.” For two days, more than two dozen superhero stars assembled at a posh hotel in Downtown Los Angeles to field questions for journalists and influencers about the soon-to-be blockbuster. It’s tricky...",
-   "link": "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:45:00+00:00"
-  },
-  {
-   "key": "davidmckennajoinsa24horrormovienooneiscomingexclusive",
-   "title": "David McKenna Joins A24 Horror Movie ‘No One Is Coming’ (EXCLUSIVE)",
-   "summary": "David McKenna has joined the cast of Ronan Corrigan’s horror film “No One Is Coming” from A24, Variety can reveal exclusively. A character description for McKenna, as well as plot details for “No One Is Coming,” remain under wraps. The young Irish actor joins previously announced cast members Louis McCartney,...",
-   "link": "https://variety.com/2026/film/news/david-mckenna-a24-horror-movie-no-one-is-coming-1236977460/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:45:00+00:00"
-  },
-  {
-   "key": "arcasecures84millionusdcarbonremovaldealforitsfirstqubecproject",
-   "title": "Arca secures $84-million USD carbon removal deal for its first Québec project",
-   "summary": "Frontier members like Shopify, Anthropic, and Google have committed to buying credits from the Vancouver startup. The post Arca secures $84-million USD carbon removal deal for its first Québec project first appeared on BetaKit .",
-   "link": "https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:44:20+00:00"
-  },
-  {
-   "key": "letitiawrightsaysshepreferswhenfansgreetherwithwakandansalutetheressuc",
-   "title": "Letitia Wright Says She Prefers When Fans Greet Her With Wakandan Salute: ‘There’s Such Respect’",
-   "summary": "\"We don't even need to do no handshake,\" the “Avengers: Doomsday” actress says The post Letitia Wright Says She Prefers When Fans Greet Her With Wakandan Salute: ‘There’s Such Respect’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/movies/letitia-wright-prefers-being-greeted-with-wakanda-forever-salute/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:43:57+00:00"
-  },
-  {
-   "key": "avengersdoomsdaycomestofortnitegamingnewsroundup",
-   "title": "‘Avengers: Doomsday’ Comes to Fortnite (Gaming News Roundup)",
-   "summary": "Doomsday is coming to Fortnite. Starting Dec. 17, players can battle on the new Doomsday Island in Fortnite Reload head of the release of “Avengers: Doosmday.” When players enter Starter Island, they can choose to join the Avengers or Doctor Doom. As the match begins, they will be paired with a Rival to defeat....",
-   "link": "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:43:00+00:00"
-  },
-  {
-   "key": "nvidiasboardtoldtotestifypubliclyaboutchipsmugglingnextyear",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T17:42:57+00:00"
-  },
-  {
-   "key": "primitivesacquiresintlformatrightstocrashtestdummies",
-   "title": "Primitives acquires int’l format rights to Crash Test Dummies",
-   "summary": "Belgian format distributor Primitives has acquired the international format rights to upcoming comedy science quiz Crash Test Dummies. Commissioned by Flemish pubcaster VRT and produced by Caviar Group...",
-   "link": "https://www.c21media.net/news/primitives-acquires-intl-format-rights-to-crash-test-dummies/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T17:37:23+00:00"
-  },
-  {
-   "key": "skyunearthsamypoehlercomedydiginuk",
-   "title": "Sky unearths Amy Poehler comedy Dig in UK",
-   "summary": "NEWS BRIEF: UK pay TV broadcaster Sky has acquired comedy series Dig and will debut the show on Sky and Now on January 3. Produced by Universal Television for NBCUniversal's US streamer Peacock, the 10...",
-   "link": "https://www.c21media.net/news/sky-unearths-amy-poehler-comedy-dig-in-uk/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T17:35:18+00:00"
-  },
-  {
-   "key": "oraclesquashescriticaldatabasebugthatsbeenlurkingsince2002",
-   "title": "Oracle squashes critical database bug that's been lurking since 2002",
-   "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-   "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T17:35:00+00:00"
-  },
-  {
-   "key": "mgmorderssecondseasonofspartacushouseofashur",
-   "title": "MGM+ orders second season of Spartacus: House of Ashur",
-   "summary": "MGM+ has ordered a second season of Spartacus: House of Ashur, becoming the exclusive home of S2. As part of the deal, the show's first season and the complete original Spartacus franchise – includin...",
-   "link": "https://www.c21media.net/news/mgm-orders-second-season-of-spartacus-house-of-ashur/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T17:32:55+00:00"
-  },
-  {
-   "key": "appletvserialkillerdramanocturnelandss2",
-   "title": "Apple TV serial killer drama Nocturne lands S2",
-   "summary": "NEWS BRIEF: US-based streamer Apple TV has announced that crime drama series Nocturne has been renewed for a second season, ahead of the season one finale on December 23. Produced by A+E Studios in ass...",
-   "link": "https://www.c21media.net/news/apple-tv-serial-killer-drama-nocturne-lands-s2/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T17:31:41+00:00"
-  },
-  {
-   "key": "sunosnewspinfeatureletsusersremixaimusicwithoutwritingprompts",
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-   "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T17:30:00+00:00"
-  },
-  {
-   "key": "oliviawildetoreceivecreativeimpactindirectingawardjoinkeringswomeninmo",
-   "title": "Olivia Wilde to Receive Creative Impact in Directing Award, Join Kering’s Women in Motion at Palm Springs International Film Festival",
-   "summary": "Variety will honor Olivia Wilde with the Creative Impact in Directing Award at the 2027 Palm Springs International Film Festival. The award will be presented at Variety’s annual 10 Directors to Watch and Creative Impact Awards brunch on January 8. Additionally Kering will host Women In Motion talks on Thursday,...",
-   "link": "https://variety.com/2026/biz/news/olivia-wilde-honored-palm-springs-intl-film-festival-1236977438/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:30:00+00:00"
-  },
-  {
-   "key": "segabossesonhollywoodtakeoverangrybirds3revamplessonslearnedfromironma",
-   "title": "Sega Bosses on Hollywood Takeover: ‘Angry Birds 3’ Revamp, Lessons Learned From ‘Iron Man 2’ Game, ‘Sonic’ Universe Expansion and Theme Park Plans",
-   "summary": "When the animated family film “Angry Birds 3” takes flight at the U.S. box office on Dec. 23, leaders of video game giant Sega hope the movie’s performance reflects more than a decade of hard lessons learned. The Tokyo-based firm that is home to “Sonic the Hedgehog,” “Angry Birds” and other beloved game franchises...",
-   "link": "https://variety.com/2026/film/news/sega-ceo-sonic-4-angry-birds-3-video-game-movies-1236976886/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:30:00+00:00"
-  },
-  {
-   "key": "katiecouricsbarolofilmsoptionsherbookclubpickfetalpositionfortvrightse",
-   "title": "Katie Couric’s Barolo Films Options Her Book Club Pick ‘Fetal Position’ for TV Rights (EXCLUSIVE)",
-   "summary": "Katie Couric’s Barolo Films has optioned television rights to the recently published thriller novel “Fetal Position,” written by Carolyn Huynh. This reps the first time a Katie Couric Book Club selection has been optioned by Barolo. “Fetal Position” is the December pick for the Katie Couric Book Club, which...",
-   "link": "https://variety.com/2026/tv/news/katie-couric-barolo-films-fetal-position-options-tv-rights-1236977420/",
-   "outlet": "Variety",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:30:00+00:00"
-  },
-  {
-   "key": "housinghealthandwelfarebbcreportersonwhatpmsplanmeansforyou",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-17T17:26:57+00:00"
-  },
-  {
-   "key": "radioindustryreactstofcclooseningownershiprules",
-   "title": "Radio Industry Reacts To FCC Loosening Ownership Rules",
-   "summary": "Reaction is rolling in from across the radio industry after the FCC's decision to loosen local ownership limits, with executives focusing on what greater flexibility could immediately mean for local stations competing with Big Tech for audiences and advertisers.",
-   "link": "https://radioink.com/2026/12/17/radio-industry-reacts-to-fcc-loosening-ownership-rules/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:24:17+00:00"
-  },
-  {
-   "key": "youtubeaddsmorepremiumperksincludingavideoqueuefortvapps",
-   "title": "YouTube Adds More Premium Perks, Including a Video Queue for TV Apps",
-   "summary": "The streaming upgrades are rolling out across TVs, Android and iOS devices.",
-   "link": "https://www.cnet.com/tech/services-and-software/youtube-premium-perks/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-17T17:16:46+00:00"
-  },
-  {
-   "key": "newsweeksuesopenaionbehalfofpublisherscitingexistentialthreattonewsind",
-   "title": "Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry",
-   "summary": "The proposed class action comes a day after dozens of local news publishers separately sued the ChatGPT maker and Microsoft The post Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:13:36+00:00"
-  },
-  {
-   "key": "ellenpompeotakesonscreenroleingoodamericanfamilylorenabobbittseries",
-   "title": "Ellen Pompeo Takes On-Screen Role in ‘Good American Family’ Lorena Bobbitt Series",
-   "summary": "The 'Grey's Anatomy' star also executive produces the Hulu anthology.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/good-american-family-ellen-pompeo-lorena-bobbitt-1236779341/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:12:18+00:00"
-  },
-  {
-   "key": "weekofdec1eveningnewsratingsnightlynewssolebroadcastwithgains",
-   "title": "Week of Dec. 1 Evening News Ratings: Nightly News Sole Broadcast with Gains",
-   "summary": "CBS Evening News had declines in both measured categories for the week.",
-   "link": "https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:06:32+00:00"
-  },
-  {
-   "key": "fccapprovesupdatedownershiprulesforlocaltvradiobroadcasters",
-   "title": "FCC Approves Updated Ownership Rules for Local TV, Radio Broadcasters",
-   "summary": "The agency's new order implements a case-by-case review that treats existing ownership limits as baselines The post FCC Approves Updated Ownership Rules for Local TV, Radio Broadcasters appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/industry-news/public-policy-legal/fcc-local-tv-radio-broadcaster-ownership-rule-update-approved/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:05:22+00:00"
-  },
-  {
-   "key": "cautionthattypefacecouldbehazardoustoyourdriving",
-   "title": "Caution: That typeface could be hazardous to your driving",
-   "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-   "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T17:03:13+00:00"
-  },
-  {
-   "key": "poolintroducessigninwithphotostogiveappssmarteraccesstoyourcameraroll",
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-   "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "pocketsaysithassold600kdevicesasitprepstolaunchanagentforworkautomatio",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "netflixssaturnreturnstarringrachelbrosnahancharlesmeltonandwillpoulter",
-   "title": "Netflix’s ‘Saturn Return’ Starring Rachel Brosnahan, Charles Melton and Will Poulter to Close Sundance",
-   "summary": "The showing will mark a return for Greg Kwedar and Clint Bentley who previously brought their films 'Jockey' and 'Train Dreams' to the festival.",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/sundance-film-festival-2027-schedule-closing-night-film-1236778964/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "venuswilliamsajawilsonjujuwatkinskeshaandlillysinghjoinlegacyhouse28co",
-   "title": "Venus Williams, A’ja Wilson, JuJu Watkins, Kesha and Lilly Singh Join Legacy House ’28 Committee",
-   "summary": "They join a roster of previously announced VIPs like Selena Gomez, Christina Aguilera, John Legend, Russell Westbrook, Russell Wilson, Ciara, Simu Liu, Jeff Goldblum, Law Roach and more.",
-   "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/legacy-house-28-host-committee-los-angeles-1236778696/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "chadpowersrenewedforthirdandfinalseasonathulu",
-   "title": "‘Chad Powers’ Renewed for Third and Final Season at Hulu",
-   "summary": "Glen Powell's Frankenstein('s monster) heads to the CFP.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/chad-powers-renewed-third-final-season-glen-powell-1236779229/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "glenpowellschadpowerslands3rdandfinalseasonathulu",
-   "title": "Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu",
-   "summary": "\"'Chad Powers' takes its place among the great trilogies,\" co-creator Michael Waldron says of the renewal The post Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "key": "readwisebookslaunchesitsallinonealternativetokindleandgoodreads",
-   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-   "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-   "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T16:57:03+00:00"
-  },
-  {
-   "key": "californiacopsarrestcargothievesaccusedofstealingnvidiachipsworth200m",
-   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-   "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T16:51:38+00:00"
-  },
-  {
-   "key": "jimmyfallonpokesfunattrumpforsayingamericasonaninclinewellsomethingisi",
-   "title": "Jimmy Fallon Pokes Fun at Trump for Saying America’s On an Incline: ‘Well, Something Is in Decline’",
-   "summary": "\"We're not on a downward spiral. We're at an un-downward spiral, an upward spiral,\" the late night host says in his impression of the president The post Jimmy Fallon Pokes Fun at Trump for Saying America’s On an Incline: ‘Well, Something Is in Decline’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/tv-shows/jimmy-fallon-trump-impression-g20-summit-the-tonight-show/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:49:44+00:00"
-  },
-  {
-   "key": "mondaydec14dailycablenewsratingsmaddowcontinuestodominateat9pm",
-   "title": "Monday, Dec. 14 Daily Cable News Ratings: Maddow Continues to Dominate at 9 p.m.",
-   "summary": "Fox News' Hannity broke Maddow's win streak in the Adults 25-54 demo.",
-   "link": "https://www.adweek.com/tvnewser/monday-dec-14-2026-daily-cable-news-ratings/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:49:37+00:00"
-  },
-  {
-   "key": "radialtakes10fastchannelstousstreamerphiloinnewdistributiondeal",
-   "title": "Radial takes 10 FAST channels to US streamer Philo in new distribution deal",
-   "summary": "LA-based distributor Radial Entertainment has struck a new FAST and AVoD distribution deal with US streaming service Philo, bringing 10 channels from its library to Philo's free, ad-supported offering....",
-   "link": "https://www.c21media.net/news/radial-takes-10-fast-channels-to-us-streamer-philo-in-new-distribution-deal/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T16:49:11+00:00"
-  },
-  {
-   "key": "howtowatch2026ncaawomensvolleyballfinalsstreamingonlineforfree",
-   "title": "How to Watch 2026 NCAA Women’s Volleyball Finals Streaming Online for Free",
-   "summary": "The semifinals take place Thursday (Dec. 17) with the top two teams facing off for the championship on Sunday.",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-ncaa-womens-volleyball-championship-final-2026-stream-1236779289/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:42:22+00:00"
-  },
-  {
-   "key": "v2radiotoyappealcollects32000ingifts",
-   "title": "V2 Radio toy appeal collects £32,000 in gifts",
-   "summary": "V2 Radio listeners donated £32,000 worth of Christmas gifts for children and families across Sussex and Hampshire",
-   "link": "https://radiotoday.co.uk/2026/12/v2-radio-toy-appeal-collects-32000-in-gifts/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-17T16:40:06+00:00"
-  },
-  {
-   "key": "policefound200millionworthofnvidiachipsinstolentractortrailers",
-   "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-   "summary": "These things are showing up just about everywhere.",
-   "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T16:37:24+00:00"
-  },
-  {
-   "key": "withfccvoteradiosnewconsolidationerabegins",
-   "title": "With FCC Vote, Radio’s New Consolidation Era Begins",
-   "summary": "Decades of bright-line radio ownership rules gave way Thursday as Commissioner Anna Gomez joined FCC Chairman Brendan Carr and Commissioner Olivia Trusty to end market subcaps and open the door for owners to grow past the old local limits, case by case.",
-   "link": "https://radioink.com/2026/12/17/fcc-votes-radio-ownership-caps-baselines-quadrennial-review/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:36:23+00:00"
-  },
-  {
-   "key": "directoroftheyearmattjohnson",
-   "title": "Director of the Year: Matt Johnson",
-   "summary": "The Nirvanna the Band the Show the Movie filmmaker and his Zapruder collaborators reflect on Johnson's rise to international acclaim. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/director-of-the-year-matt-johnson/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:36:09+00:00"
-  },
-  {
-   "key": "ovhcloudworkersturnuptheheatoverswelteringdatacenters",
-   "title": "OVHcloud workers turn up the heat over sweltering datacenters",
-   "summary": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites",
-   "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T16:33:00+00:00"
-  },
-  {
-   "key": "thefitbitairandfitbitedgearebothonsaleforthefirsttime",
-   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge […]",
-   "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T16:32:31+00:00"
-  },
-  {
-   "key": "uslawmakersvotetobanchinesevehiclesalesuntil2042",
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-17T16:30:26+00:00"
-  },
-  {
-   "key": "sarahharrelsonwantsyoutoknowthattherearemanywaystocollectanddisplayart",
-   "title": "Sarah Harrelson Wants You to Know That There Are Many Ways to Collect (and Display) Art",
-   "summary": "In her new book, 'The Cultured Collector,' the 'Cultured' editor-in-chief goes inside the homes and distinct collections of artists, gallery owners and even a few pop stars.",
-   "link": "https://www.hollywoodreporter.com/lifestyle/arts/sarah-harrelson-cultured-collector-interview-1236778803/",
-   "outlet": "Hollywood Reporter",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:30:00+00:00"
-  },
-  {
-   "key": "thefastestwaytodeleteandroidappsyoudontneedandwhyyoumust",
-   "title": "The fastest way to delete Android apps you don’t need – and why you must",
-   "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
-   "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-17T16:29:12+00:00"
-  },
-  {
-   "key": "caburgescrtctoeaseradioownershiplimitsamendtangiblebenefitsrule",
-   "title": "CAB urges CRTC to ease radio ownership limits, amend tangible benefits rule",
-   "summary": "This content is restricted to subscribers The post CAB urges CRTC to ease radio ownership limits, amend tangible benefits rule appeared first on Cartt.ca .",
-   "link": "https://cartt.ca/cab-urges-crtc-to-ease-radio-ownership-limits-amend-tangible-benefits-rule/",
-   "outlet": "Cartt.ca",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:27:07+00:00"
-  },
-  {
-   "key": "theviewhostjoybeharsaysshellstophostingeverydayafterherinjuryicanthand",
-   "title": "‘The View’ Host Joy Behar Says She’ll Stop Hosting Every Day After Her Injury: ‘I Can’t Handle the Whole Thing’",
-   "summary": "The ABC host dislocated her shoulder back in October The post ‘The View’ Host Joy Behar Says She’ll Stop Hosting Every Day After Her Injury: ‘I Can’t Handle the Whole Thing’ appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/creative-content/tv-shows/the-view-joy-behar-wont-host-daily-shoulder-injury/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:24:54+00:00"
-  },
-  {
-   "key": "hersheycanadaextendsthereachofexperiential",
-   "title": "Hershey Canada extends the reach of experiential",
-   "summary": "The brand is leveraging physical participation to generate broader media exposure. Read More",
-   "link": "https://mediaincanada.com/2026/12/17/hershey-canada-extends-the-reach-of-experiential/",
-   "outlet": "Media in Canada",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:22:38+00:00"
-  },
-  {
-   "key": "inbriefsundanceprogramsfivecanadianshortsfor2027lineup",
-   "title": "In Brief: Sundance programs five Canadian shorts for 2027 lineup",
-   "summary": "Plus: EFM slates two Canadian projects for Berlinale Series Market Selects; DOC Northwest adds six to its board of directors, and more. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/in-brief-sundance-programs-five-canadian-shorts-for-2027-lineup/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:22:19+00:00"
-  },
-  {
-   "key": "cmfrevealspreliminaryplanfor213mfundingpackage",
-   "title": "CMF reveals preliminary plan for $213M funding package",
-   "summary": "The CMF will invest $33 million in the current fiscal year, while the remaining $180 million is earmarked for next year. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/cmf-reveals-preliminary-plan-for-213m-funding-package/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:22:05+00:00"
-  },
-  {
-   "key": "crtcrevampsdisputeresolutionframework",
-   "title": "CRTC revamps dispute resolution framework",
-   "summary": "The new structure will institute a mandatory resolution process that proceeds across a predictable timeline with two branches depending on dispute complexity. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/crtc-revamps-dispute-resolution-framework/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:21:49+00:00"
-  },
-  {
-   "key": "cmfreportsgrowthindiverserepresentationamidfundinggaps",
-   "title": "CMF reports growth in diverse representation amid funding gaps",
-   "summary": "The Canada Media Fund’s 2025-2026 Demographic Report records self-reported data from 88% of key creatives who received funding support. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/cmf-reports-growth-in-diverse-representation-amid-funding-gaps/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:21:45+00:00"
-  },
-  {
-   "key": "citadelfilmscrimethrillertheparaffinsnagsdistribution",
-   "title": "Citadel Films crime thriller The Paraffin snags distribution",
-   "summary": "Toronto’s Snag Productions has acquired the film from writer-director Chris Kabisoso. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/citadel-films-crime-thriller-the-paraffin-snags-distribution/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:21:28+00:00"
-  },
-  {
-   "key": "montrealssovimagezone3formscriptedcontentalliance",
-   "title": "Montreal’s Sovimage, Zone3 form scripted content alliance",
-   "summary": "The partnership will see the companies pool resources, business networks and their respective expertise to access new scripted content opportunities. Read More",
-   "link": "https://playbackonline.ca/2026/12/17/montreals-sovimage-zone3-form-scripted-content-alliance/",
-   "outlet": "Playback",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:21:22+00:00"
-  },
-  {
-   "key": "stevegoldsteintheupsanddownsofpodcastingin2026",
-   "title": "Steve Goldstein: The Ups and Downs of Podcasting in 2026",
-   "summary": "\"A year of record and reckonings\" -- in this epic year-end column, Steve brings focus to a defining moment, when podcasts passed radio as America's top source of spoken word audio content. What follows is a 14-point analysis of 2026, and a handful of 2027 predictions. A must-read end-of-year wrap and predictive...",
-   "link": "https://rainnews.com/steve-goldstein-12172026/",
-   "outlet": "RAIN News",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:19:47+00:00"
-  },
-  {
-   "key": "houseoverwhelminglyvotestooverridetrumpsvetoofepsteinfilesbill",
-   "title": "House Overwhelmingly Votes to Override Trump’s Veto of Epstein Files Bill",
-   "summary": "The 415-5 vote sends the Transparency Act to Senate, which unanimously passed the legislation earlier this month The post House Overwhelmingly Votes to Override Trump’s Veto of Epstein Files Bill appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/media-platforms/politics/house-votes-override-trump-veto-epstein-files-bill/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:18:38+00:00"
-  },
-  {
-   "key": "spotifywillletyoustreamimportedaudiofilesonotherdevices",
-   "title": "Spotify will let you stream imported audio files on other devices",
-   "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-   "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T16:14:32+00:00"
-  },
-  {
-   "key": "operationrednosetradesmassreachforcontextualtargeting",
-   "title": "Operation Red Nose trades mass reach for contextual targeting",
-   "summary": "The organization's new campaign drops broadcast TV in favour of digital billboards near SQDC locations and dedicated microsites. Read More",
-   "link": "https://mediaincanada.com/2026/12/17/operation-red-nose-trades-mass-reach-for-contextual-targeting/",
-   "outlet": "Media in Canada",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:14:28+00:00"
-  },
-  {
-   "key": "fcclaunchesproceedingtoprepare7ghzbandforauction",
-   "title": "FCC Launches Proceeding To Prepare 7 GHz Band For Auction",
-   "summary": "The FCC voted today to propose auction rules for 275 megahertz in the 7 GHz band, setting up spectrum for future commercial wireless use. The post FCC Launches Proceeding To Prepare 7 GHz Band For Auction appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:11:05+00:00"
-  },
-  {
-   "key": "big981s25thradiothonraises260kforchopkids",
-   "title": "BIG 98.1’s 25th Radiothon Raises $260K for CHOP Kids",
-   "summary": "Child Life Specialists help kids at Children's Hospital of Philadelphia through some of their hardest days, and Philadelphia radio listeners stepped up for them again. Audacy's BIG 98.1 (WOGL) rallied behind CHOP's Child Life team during its 25th annual BIG 98.1 Loves Our Kids Radiothon.",
-   "link": "https://radioink.com/2026/12/17/big-98-1-loves-our-kids-radiothon-2026-chop/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:09:23+00:00"
-  },
-  {
-   "key": "yearinreviewinvolvedmediascarolinebretonandinitiativeshelengalanis",
-   "title": "Year in Review: Involved Media’s Caroline Breton and Initiative’s Helen Galanis",
-   "summary": "The two agency leaders discuss sports streaming, media fragmentation, the Omnicom-IPG deal and AI search. Read More",
-   "link": "https://mediaincanada.com/2026/12/17/year-in-review-involved-medias-caroline-breton-and-initiatives-helen-galanis/",
-   "outlet": "Media in Canada",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:06:41+00:00"
-  },
-  {
-   "key": "asharqnewsusessagaforemergencybroadcastoperations",
-   "title": "Asharq News Uses Saga For Emergency Broadcast Operations",
-   "summary": "Norway’s Asharq News said it deployed a new Saga environment and expanded its existing Mimir platform in three weeks to support disaster recovery broadcast operations. The broadcaster said the work … The post Asharq News Uses Saga For Emergency Broadcast Operations appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/tech/article/asharq-news-uses-saga-for-emergency-broadcast-operations/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:04:07+00:00"
-  },
-  {
-   "key": "livefromereenlistskeltieknightandjustinsylvesterfor2027awardsseasonexc",
-   "title": "‘Live From E!’ Re-Enlists Keltie Knight and Justin Sylvester for 2027 Awards Season | Exclusive",
-   "summary": "The red carpet pair previously served as the final two hosts of \"E! News,\" which went off the air in September 2025 The post ‘Live From E!’ Re-Enlists Keltie Knight and Justin Sylvester for 2027 Awards Season | Exclusive appeared first on TheWrap .",
-   "link": "https://www.thewrap.com/media-platforms/tv/live-from-e-news-red-carpet-hosts-keltie-knight-justin-sylvester/",
-   "outlet": "The Wrap",
-   "feed_region": "americas",
-   "published": "2026-12-17T16:02:00+00:00"
-  },
-  {
-   "key": "marathonfusionwantstobuildagoldspewingpowerplantbutfirstitplanstotreat",
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-   "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "key": "metaquestheadsetsaregettingmore3dmoviesfrompeacock",
-   "title": "Meta Quest headsets are getting more 3D movies from Peacock",
-   "summary": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
-   "link": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "key": "linkedinteamsupwithspotifysoyoucantagbooksandpodcaststhathaveinfluence",
-   "title": "LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you",
-   "summary": "The platform is also revamping recommendations.",
-   "link": "https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "key": "fromdatatointelligencehowhpeaifactorywithnvidiaturnsaiambitionintobusi",
-   "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
-   "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "key": "yourmetaquestisgettinghbomaxparamountandover203dpeacockmovies",
-   "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
-   "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
-   "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "key": "graysinclairswaptvstationsinsixmarketdeal",
-   "title": "Gray, Sinclair Swap TV Stations In Six-Market Deal",
-   "summary": "Gray Media and Sinclair will exchange stations with no cash changing hands, pending regulatory approvals. The post Gray, Sinclair Swap TV Stations In Six-Market Deal appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/business/article/gray-sinclair-swap-tv-stations-in-six-market-deal/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:58:40+00:00"
-  },
-  {
-   "key": "toyotaandlexusputradiostopadvertiserintherearview",
-   "title": "Toyota and Lexus put radio’s top advertiser in the rearview",
-   "summary": "Together, the dealer associations generated more airings than Spence Diamonds, which topped the charts for the week. Read More",
-   "link": "https://mediaincanada.com/2026/12/17/toyota-and-lexus-put-radios-top-advertiser-in-the-rearview/",
-   "outlet": "Media in Canada",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:57:31+00:00"
-  },
-  {
-   "key": "newyearnewprioritiestrendsandchallengespt3",
-   "title": "New year, new priorities, trends and challenges – pt3",
-   "summary": "C21 asks a new group of leading content industry executives for their predictions for 2027, with AI front and centre of the talking points they expect to dominate the next 12 months. Luti Fagbenle, fou...",
-   "link": "https://www.c21media.net/department/c21investigates/new-year-new-priorities-trends-and-challenges-pt3-2/",
-   "outlet": "C21Media",
-   "feed_region": "uk",
-   "published": "2026-12-17T15:55:47+00:00"
-  },
-  {
-   "key": "lgsnew45inch5k2koledgamingmonitorhasanaiassistantforsomereason",
-   "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
-   "summary": "Because gamers really need AI tips on demand.",
-   "link": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T15:52:20+00:00"
-  },
-  {
-   "key": "thehalidecameraappisnowfasteratcapturingphotos",
-   "title": "The Halide camera app is now faster at capturing photos",
-   "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update […]",
-   "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T15:50:56+00:00"
-  },
-  {
-   "key": "fromtornadotacklingtostoryselectionaishiftsintonewgearsfornewsrooms",
-   "title": "From Tornado Tackling To Story Selection, AI Shifts Into New Gears For Newsrooms",
-   "summary": "Leaders from The Weather Channel, Tegna, Reuters and Fox Television Stations shared the deep paths AI is cutting through their news operations in a panel at NewsTECHForum this week. The post From Tornado Tackling To Story Selection, AI Shifts Into New Gears For Newsrooms appeared first on TV News Check .",
-   "link": "https://tvnewscheck.com/ai/article/from-tornado-tackling-to-story-selection-ai-shifts-into-new-gears-for-newsrooms/",
-   "outlet": "TVNewsCheck",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:48:43+00:00"
-  },
-  {
-   "key": "microsoftdeliversfixforwindows11updatefailhowtoinstallit",
-   "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
-   "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise. But there’s a fix.",
-   "link": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-   "outlet": "ZDNet",
-   "feed_region": "global",
-   "published": "2026-12-17T15:45:34+00:00"
-  },
-  {
-   "key": "spotifywillletyoustreamyourownuploadedmusicandpodcastfilesanywhere",
-   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't […]",
-   "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T15:41:55+00:00"
-  },
-  {
-   "key": "charitycommissionchiefvisitsbauerscashforkids",
-   "title": "Charity Commission chief visits Bauer’s Cash for Kids",
-   "summary": "Bauer Media’s Cash for Kids welcomes Charity Commission chief David Holdsworth to its Mission Christmas warehouse",
-   "link": "https://radiotoday.co.uk/2026/12/charity-commission-chief-visits-bauers-cash-for-kids/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-17T15:38:56+00:00"
-  },
-  {
-   "key": "interestratesheldat4inknifeedgevotebutfebruaryrisepossible",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Business",
-   "feed_region": "uk",
-   "published": "2026-12-17T15:34:08+00:00"
-  },
-  {
-   "key": "usjusticedepartmentcaughtupinaipowerednemesiishackingspree",
-   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-   "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T15:34:00+00:00"
-  },
-  {
-   "key": "foxnewsrevampsweekendschedulecancelingsundaymorningfutures",
-   "title": "Fox News Revamps Weekend Schedule, Canceling Sunday Morning Futures",
-   "summary": "Trey Gowdy inherits the Sunday morning hour that previously belonged to Maria Bartiromo.",
-   "link": "https://www.adweek.com/tvnewser/fox-news-revamps-weekend-schedule-canceling-sunday-futures/",
-   "outlet": "Adweek",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:26:23+00:00"
-  },
-  {
-   "key": "independentcreatorsdominate9thcanadianpodcastawards",
-   "title": "Independent creators dominate 9th Canadian Podcast Awards",
-   "summary": "Independent creators claimed the majority of honours at the 9th Canadian Podcast Awards, announced Wednesday night via livestream. Of the 27 winning podcasts across 30 categories, 17 are independent shows […]",
-   "link": "https://broadcastdialogue.com/independent-creators-dominate-9th-canadian-podcast-awards/",
-   "outlet": "Broadcast Dialogue",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:24:37+00:00"
-  },
-  {
-   "key": "vpnproviderwindscribeplanstomovehqoutofcanadaoverbillc22",
-   "title": "VPN provider Windscribe plans to move HQ out of Canada over Bill C-22",
-   "summary": "The new law could require tech companies to store user metadata for up to six months. The post VPN provider Windscribe plans to move HQ out of Canada over Bill C-22 first appeared on BetaKit .",
-   "link": "https://betakit.com/vpn-provider-windscribe-plans-to-move-hq-out-of-canada-over-bill-c-22/",
-   "outlet": "BetaKit",
-   "feed_region": "americas",
-   "published": "2026-12-17T15:21:17+00:00"
-  },
-  {
-   "key": "frontierlabsarentopeningupaichatbotsforusersafetytesting",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T15:21:16+00:00"
-  },
-  {
-   "key": "tiktokfined2bbyeuoverharmfulimpactofitsaddictivedesign",
-   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-   "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-   "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T15:14:50+00:00"
-  },
-  {
-   "key": "signalsmeredithwhittakerwarnsaicouldendprivatemessagingwithintwoyears",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure...",
-   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T15:00:00+00:00"
-  },
-  {
-   "key": "cruxraises100mseriesctohelpfinanceenergyfortheaibuildout",
-   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-   "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
-   "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T15:00:00+00:00"
-  },
-  {
-   "key": "googlerestrictshowmanysearchresultsloggedoutuserscanseeondesktop",
-   "title": "Google restricts how many Search results logged-out users can see on desktop",
-   "summary": "You may only see 30 search results for your query unless you're signed in to a Google Account.",
-   "link": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
-   "outlet": "Engadget",
-   "feed_region": "global",
-   "published": "2026-12-17T14:59:04+00:00"
-  },
-  {
-   "key": "gtavihadthebiggestgamelaunchinushistory",
-   "title": "GTA VI had the biggest game launch in US history",
-   "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already […]",
-   "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T14:54:28+00:00"
-  },
-  {
-   "key": "opedwhyitstimetostopcallingeverythingcontentin2027",
-   "title": "OP-ED: Why It’s Time to Stop Calling Everything ‘Content’ in 2027",
-   "summary": "Language for 2027: It’s Time to Bring Back Television, Radio, Film and Music For a long time, the media industry has embraced the word content. Especially over the last couple […]",
-   "link": "https://broadcastdialogue.com/op-ed-why-its-time-to-stop-calling-everything-content-in-2027/",
-   "outlet": "Broadcast Dialogue",
-   "feed_region": "americas",
-   "published": "2026-12-17T14:50:35+00:00"
-  },
-  {
-   "key": "spotifynowletsusersuploadandstreamtheirownaudioacrossdevices",
-   "title": "Spotify now lets users upload and stream their own audio across devices",
-   "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
-   "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T14:39:21+00:00"
-  },
-  {
-   "key": "stuartflinttoleadglobalscommercialteam",
-   "title": "Stuart Flint to lead Global’s commercial team",
-   "summary": "Stuart Flint will oversee commercial operations at Global, including its radio brands, when he joins in February 2027",
-   "link": "https://radiotoday.co.uk/2026/12/stuart-flint-to-lead-globals-commercial-team/",
-   "outlet": "RadioToday",
-   "feed_region": "uk",
-   "published": "2026-12-17T14:38:09+00:00"
-  },
-  {
-   "key": "alicehuangtobeindictedsoonsaysuscommerceseclutnick",
-   "title": "Alice Huang to be indicted soon, says US commerce sec Lutnick",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, is soon to be indicted in the US, Commerce Secretary Howard Lutnick has said.",
-   "link": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "outlet": "Sky News Tech",
-   "feed_region": "uk",
-   "published": "2026-12-17T14:34:00+00:00"
-  },
-  {
-   "key": "allegedchinaspyalicehuangtobechargedsoonsaystrumpscommercesecretary",
-   "title": "Alleged China spy Alice Huang to be charged soon, says Trump's commerce secretary",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "link": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "outlet": "Sky News Tech",
-   "feed_region": "uk",
-   "published": "2026-12-17T14:34:00+00:00"
-  },
-  {
-   "key": "allegedchinaspyalicehuangtobechargedsoon",
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "link": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "outlet": "Sky News Tech",
-   "feed_region": "uk",
-   "published": "2026-12-17T14:34:00+00:00"
-  },
-  {
-   "key": "lutnicktestifiesonmegaspeeddelayassenatorsaskwhoknewwhatandwhen",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "outlet": "TechCrunch",
-   "feed_region": "global",
-   "published": "2026-12-17T14:30:22+00:00"
-  },
-  {
-   "key": "happynewyearexchangeonlinetostartblockingsmtpbasicauthinjanuary",
-   "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-   "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-   "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-   "outlet": "The Register",
-   "feed_region": "global",
-   "published": "2026-12-17T14:20:00+00:00"
-  },
-  {
-   "key": "tempestatakesthescaffoldaskluctoydrivetops668k",
-   "title": "Tempesta Takes the Scaffold as KLUC Toy Drive Tops $668K",
-   "summary": "For the first time in nearly three decades, 98.5 KLUC's holiday toy drive went on without Chet Buchanan, but new morning host Shawn Tempesta rose to the occasion (by twenty feet) to lead Audacy's 28th annual KLUC Toy Drive benefiting HELP of Southern Nevada.",
-   "link": "https://radioink.com/2026/12/17/kluc-toy-drive-2026-shawn-tempesta-help-of-southern-nevada/",
-   "outlet": "Radio Ink",
-   "feed_region": "americas",
-   "published": "2026-12-17T14:16:21+00:00"
-  },
-  {
-   "key": "handsonwithmicrosoftsfasterlighterrustbasedxboxpcapp",
-   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-   "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "outlet": "Ars Technica",
-   "feed_region": "global",
-   "published": "2026-12-17T14:10:45+00:00"
-  },
-  {
-   "key": "todaysnytminicrosswordanswersforthursdaydec17",
-   "title": "Today’s NYT Mini Crossword Answers for Thursday, Dec. 17",
-   "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 17.",
-   "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-17-2026/",
-   "outlet": "CNET News",
-   "feed_region": "global",
-   "published": "2026-12-17T14:09:54+00:00"
-  },
-  {
-   "key": "tiktokfined19bnandtoldtostopaddictivefeatures",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "outlet": "BBC Technology",
-   "feed_region": "uk",
-   "published": "2026-12-17T14:03:48+00:00"
-  },
-  {
-   "key": "streamlined12172026tvsbiggesttrendsareanimesportsandchoiceparalysis",
-   "title": "Streamlined 12/17/2026: TV’s Biggest Trends Are Anime, Sports and Choice Paralysis",
-   "summary": "But first: Hollywood isn’t alone in its desire to enter the microdrama space. B2B tech platforms are using the emerging format as a novel way to market their brand and drive awareness. We spoke with Optimizely about its own vertical project, “Murder in Marketing,” a star-studded, feature-length story that...",
-   "link": "https://www.cynopsis.com/streamlined-12-17-2026-tvs-biggest-trends-are-anime-sports-and-choice-paralysis/",
-   "outlet": "Cynopsis",
-   "feed_region": "americas",
-   "published": "2026-12-17T14:00:08+00:00"
-  },
-  {
-   "key": "gtavihasmademeobsessedwithvirtualphotography",
-   "title": "GTA VI has made me obsessed with virtual photography",
-   "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers on the level of...",
-   "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-   "outlet": "The Verge",
-   "feed_region": "global",
-   "published": "2026-12-17T14:00:00+00:00"
   }
  ]
 }
