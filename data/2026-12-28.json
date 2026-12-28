@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "iso": "2026-12-28",
+  "headline": "HBO launches Harry Potter series as Disney hits global box office milestone",
+  "date_line": "Monday 28 December 2026 · covering Thu 24 Dec to Sun 27 Dec",
+  "footer_note": "Built from 21 cited articles across 10 outlets. Written by gemini-3.1-flash-lite, gemini-3.5-flash.",
+  "model": "gemini-3.1-flash-lite, gemini-3.5-flash",
+  "backfilled": false,
+  "generated_at": "2026-12-28T08:07:48+00:00",
+  "digest": {
+    "headline": "HBO launches Harry Potter series as Disney hits global box office milestone",
+    "lead": "HBO debuted its high-profile Harry Potter television adaptation on Christmas Day across international markets. Meanwhile, Disney surpassed 6 billion dollars at the global box office while the BBC led UK Christmas Day viewing figures.",
+    "glance": [
+      {
+        "text": "The BBC claimed a 24.1 per cent share of Christmas Day TV viewing, beating all subscription streaming services combined.",
+        "section": "audience",
+        "refs": [
+          1
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Barb data revealed that 2.7 million UK viewers watched the opening episode of the Harry Potter TV series on HBO Max.",
+        "section": "audience",
+        "refs": [
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Sports streaming platform DAZN is exploring strategic options including a potential sale, merger or initial public offering.",
+        "section": "deals",
+        "refs": [
+          3,
+          4
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Nexfibre will seek a judicial review after the Competition and Markets Authority blocked its £2 billion takeover of Netomnia.",
+        "section": "regulation",
+        "refs": [
+          5
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Broadcasters face an upcoming deadline to rehost their Alexa skills before Amazon shuts its hosting service in March.",
+        "section": "radio",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "A new free archive has launched to chart the history of roughly 1,400 UK pirate radio stations.",
+        "section": "radio",
+        "refs": [
+          7
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "LG Channels is testing an AI-powered discovery platform from Gracenote and Jascent using short-form video clips.",
+        "section": "tech",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Disney became the first studio to reach 6 billion dollars at the 2026 global box office following strong theatrical returns.",
+        "section": "results",
+        "refs": [
+          9,
+          10
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "HBO launched its multi-million dollar Harry Potter adaptation on Christmas Day alongside an app-wide takeover across international markets.",
+        "section": "audience",
+        "refs": [
+          11,
+          12,
+          13
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The FCC has retroactively banned sales and imports of rebranded DJI drones and camera equipment across nine companies.",
+        "section": "regulation",
+        "refs": [
+          14,
+          15
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Paramount Pictures faces a lawsuit from Friday the 13th rights holders alleging 77 million dollars in unpaid revenue.",
+        "section": "deals",
+        "refs": [
+          16
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Unredacted court filings revealed Meta executives acknowledged their artificial intelligence tools risked diverting web traffic from content publishers.",
+        "section": "tech",
+        "refs": [
+          17
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Netflix faces political scrutiny in Washington over match access limits surrounding its broadcast deal for the FIFA World Cup.",
+        "section": "regulation",
+        "refs": [
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Canadian radio history and federal music regulations feature in the new documentary Gods of Radio.",
+        "section": "radio",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "audience",
+        "paragraphs": [
+          "The BBC secured the top seven most-watched programmes on Christmas Day 2026. The public broadcaster attracted a 24.1 per cent share of TV viewing, with Michael McIntyre's Christmas Wheel drawing 3.5 million viewers.",
+          "Subscription services also captured substantial audiences over the holiday period. Official Barb figures showed 2.7 million UK viewers watched the 25 December premiere of the new Harry Potter series on HBO Max."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Sports streaming platform DAZN is exploring a sale of the business alongside other strategic options. Reports indicate the company has held talks with Disney regarding a potential transaction, merger or partnership, while also considering an initial public offering.",
+          "In the broadband sector, Nexfibre is challenging regulatory intervention in its consolidation plans. The operator will seek a judicial review against the decision by the Competition and Markets Authority to block its £2 billion acquisition of Netomnia."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "radio",
+        "paragraphs": [
+          "UK radio stations must review how their voice services are maintained. Amazon plans to retire its Alexa skill hosting service in March, forcing broadcasters to check their technical arrangements.",
+          "Local radio history has received a new digital home following the launch of UK Pirate Radio. The free online archive maps the history of around 1,400 stations that have operated since the 1960s."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "results",
+        "paragraphs": [
+          "Disney has become the first studio to cross the 6 billion dollar mark at the global box office in 2026. The performance was led by tentpole releases including Avengers: Doomsday, Toy Story 5, and The Devil Wears Prada 2.",
+          "Avengers: Doomsday led the holiday domestic box office with 118 million dollars over the Christmas weekend across 4,020 theaters. Sony's Jumanji: Open World opened in second place with 56 million dollars."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "HBO premiered the first two episodes of its new Harry Potter television adaptation on Christmas Day. The release generated polarizing reviews from critics alongside an app takeover experience across 130 global territories.",
+          "Paramount+ recorded strong domestic viewership for its original programming slate over the holiday period. The Tulsa King spinoff Frisco King drew 4.8 million viewers in its first three days, marking the platform's fourth-largest original series launch."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "regulation",
+        "paragraphs": [
+          "The Federal Communications Commission has issued a retroactive ban on imports and sales of products from nine companies identified as rebranded DJI entities. Affected vendors including Xtra and Skyrover have been given 60 days to comply with the directive.",
+          "Lawmakers in Washington have raised concerns regarding Netflix's exclusive broadcast deal for the FIFA World Cup. Regulators are examining whether the agreement unduly restricts consumer access to live matches."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Court documents released in an ongoing copyright lawsuit showed Meta executives were aware that training AI models on publisher material could reduce web traffic to news outlets.",
+          "Walmart continues to expand its retail advertising infrastructure to compete with Amazon. The company has integrated ad technology assets from Vizio and Vibe.co alongside new demand-side platform partnerships."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Iain Haddow, Community Media Champion, Prison Radio",
+        "refs": [
+          20
+        ],
+        "region": "uk"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "March 2027",
+        "text": "Amazon retires its Alexa skills hosting service.",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "9 Jan 2027",
+        "text": "Part 2 of One-Punch Man Season 3 premieres internationally on Crunchyroll, Disney+, Hulu, and Netflix.",
+        "refs": [
+          21
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "BBC dominates Xmas Day 2026 viewing",
+      "link": "https://www.advanced-television.com/2026/12/26/bbc-dominates-xmas-day-2026-viewing/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Data: 2.7m watch Harry Potter premiere on HBO Max in UK",
+      "link": "https://www.advanced-television.com/2026/12/26/data-2-7m-watch-harry-potter-premiere-on-hbo-max-in-uk/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "DAZN explores potential sale and holds talks with Disney",
+      "link": "https://www.broadbandtvnews.com/2026/12/24/dazn-explores-potential-sale-and-holds-talks-with-disney/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "DAZN exploring sales options",
+      "link": "https://www.advanced-television.com/2026/12/24/dazn-exploring-sales-options/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Nexfibre to challenge CMA over blocked £2bn Netomnia takeover",
+      "link": "https://www.broadbandtvnews.com/2026/12/24/nexfibre-to-challenge-cma-over-blocked-2bn-netomnia-takeover/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Radio stations face March deadline for Alexa skills",
+      "link": "https://radiotoday.co.uk/2026/12/radio-stations-face-march-deadline-for-alexa-skills/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "New archive maps the history of UK pirate radio",
+      "link": "https://radiotoday.co.uk/2026/12/new-archive-maps-the-history-of-uk-pirate-radio/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "LG Channels to trial AI-powered content discovery with Gracenote and Jascent",
+      "link": "https://www.broadbandtvnews.com/2026/12/24/lg-channels-to-trial-ai-powered-content-discovery-with-gracenote-and-jascent/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 10,
+      "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+      "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 11,
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 12,
+      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+      "link": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "outlet": "Engadget",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "‘Friday the 13th’ Rights Holder Sues Paramount Over $77 Million in Alleged Withheld Revenue",
+      "link": "https://www.thewrap.com/industry-news/public-policy-legal/friday-the-13th-paramount-profits-lawsuit/",
+      "outlet": "The Wrap",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "outlet": "The Verge",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Netflix’s World Cup Deal Enters The Political Arena",
+      "link": "https://tvnewscheck.com/programming/article/netflixs-world-cup-deal-enters-the-political-arena/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "Gods of Radio doc celebrates CanCon era that launched 1970s rock renaissance",
+      "link": "https://broadcastdialogue.com/gods-of-radio-doc-celebrates-cancon-era-that-launched-1970s-rock-renaissance/",
+      "outlet": "Broadcast Dialogue",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "Prison radio adviser named Community Media Champion",
+      "link": "https://radiotoday.co.uk/2026/12/prison-radio-adviser-named-community-media-champion/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 21,
+      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+      "outlet": "Variety",
+      "region": "americas"
+    }
+  ]
+}
