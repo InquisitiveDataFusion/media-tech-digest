@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "iso": "2026-12-31",
+  "headline": "Harry Potter premiere and streaming records define holiday viewing across global markets",
+  "date_line": "Thursday 31 December 2026 · covering Mon 28 Dec to Wed 30 Dec",
+  "footer_note": "Built from 25 cited articles across 10 outlets. Written by gemini-3-flash-preview, gemini-3.1-flash-lite.",
+  "model": "gemini-3-flash-preview, gemini-3.1-flash-lite",
+  "backfilled": false,
+  "generated_at": "2026-12-31T07:57:48+00:00",
+  "digest": {
+    "headline": "Harry Potter premiere and streaming records define holiday viewing across global markets",
+    "lead": "The Harry Potter television series premiere achieved record global viewership during the Christmas period. Meanwhile, streaming platforms in the United Kingdom and North America dominated the holiday season with major sports broadcasts and significant industry developments.",
+    "glance": [
+      {
+        "text": "The Harry Potter premiere attracted 2.7 million UK viewers on Christmas Day according to Barb figures.",
+        "section": "audience",
+        "refs": [
+          1
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Disney+ and Premier Sports have agreed to share all LaLiga football matches in the UK and Ireland.",
+        "section": "deals",
+        "refs": [
+          2,
+          3
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Hackers stole code from two of Google's most advanced AI models during a Christmas cyber-attack.",
+        "section": "tech",
+        "refs": [
+          4,
+          5
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Microsoft's AI chief warned that artificial intelligence could cause a major loss of control incident next year.",
+        "section": "tech",
+        "refs": [
+          6
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "NBCUniversal's reality streaming service Hayu has launched on the VIDAA smart TV platform in the UK.",
+        "section": "tech",
+        "refs": [
+          7
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Lorna Clarke and Raj Baddhan have been recognised in the 2027 New Year Honours list.",
+        "section": "people",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Netflix recorded 36 million viewers for its Christmas Day NFL broadcast of the Buffalo Bills versus the Denver Broncos.",
+        "section": "audience",
+        "refs": [
+          9,
+          10,
+          11
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The Harry Potter series premiere on HBO and HBO Max reached 46.8 million global viewers in three days.",
+        "section": "audience",
+        "refs": [
+          12,
+          13,
+          14
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Bari Weiss is relaunching her Honestly podcast at The Free Press after a year-long hiatus during her CBS News role.",
+        "section": "people",
+        "refs": [
+          15,
+          16
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "The FCC adopted new radio ownership rules based on factors proposed by Connoisseur Media for judging local deals.",
+        "section": "regulation",
+        "refs": [
+          17
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Google confirmed that an external attacker stole proprietary code from two of its artificial intelligence models.",
+        "section": "tech",
+        "refs": [
+          18
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Horror Inc. is suing Paramount for allegedly concealing millions in revenue from the Friday the 13th film franchise.",
+        "section": "deals",
+        "refs": [
+          19
+        ],
+        "region": "americas"
+      }
+    ],
+    "sections": [
+      {
+        "id": "audience",
+        "paragraphs": [
+          "The new adaptation of Harry Potter and the Philosopher’s Stone set global records for HBO Max. It drove the platform's largest ever 24-hour increase in subscriber sign-ups and reached 46.8 million global viewers.",
+          "In the UK, the Christmas Day premiere attracted an estimated 2.7 million viewers. These figures from Barb suggest the series has successfully met high expectations for the franchise revival."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "Disney+ and ESPN have struck a sublicensing deal with Premier Sports for LaLiga football. The agreement covers all remaining matches of the 2026/27 season and the full 2027/28 season in the UK and Ireland.",
+          "Liberty Global has agreed to sell a majority stake in the Belgian infrastructure firm Wyre to Ardian. The deal is worth 711 million Euros and comes ahead of the planned flotation of Ziggo Group."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Google is investigating a significant security breach after code was stolen from its advanced AI models. The FBI is currently involved in the investigation of the Christmas hack.",
+          "Microsoft's AI leadership has described the rapid development of the technology as a major challenge for the human species. They predict significant risks regarding the control of AI systems in the coming year."
+        ],
+        "region": "uk"
+      },
+      {
+        "id": "audience",
+        "paragraphs": [
+          "Netflix achieved its most-watched NFL game ever on streaming during Christmas Day. The Bills victory over the Broncos averaged 36 million US viewers and 40 million worldwide. This performance surpassed traditional broadcast figures for the same day.",
+          "HBO also set records with the debut of Harry Potter and the Philosopher’s Stone. The series attracted nearly 47 million global viewers in its first three days. This total beat the previous record held by House of the Dragon by 18 million viewers."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "tech",
+        "paragraphs": [
+          "Broadcasters are restructuring news production around vertical video and story-centric workflows. CNN and NBCUniversal are evolving their infrastructure to better serve mobile and CTV platforms. CBS News is moving towards a shared system to move content across network and digital operations.",
+          "Nvidia has invested in over 100 AI startups since 2023. These investments include neocloud companies that rent compute power to other developers. Industry analysts suggest these neoclouds may face a tumultuous period in 2027 as the market matures."
+        ],
+        "region": "americas"
+      },
+      {
+        "id": "deals",
+        "paragraphs": [
+          "The NFL has removed the fixed formula for regular-season game assignments. The league now treats all games as free agents rather than automatically assigning AFC road teams to CBS and NFC teams to Fox. This change allows for more flexibility in building the television schedule.",
+          "Archivists at Paramount and Warner Bros. face uncertainty following the Skydance merger. Staff responsible for historical movies and props expect cuts and consolidation in the new year. Meanwhile, Disney CEO Josh D’Amaro is managing similar pressures after a year of heavy investment in AI and robotics."
+        ],
+        "region": "americas"
+      }
+    ],
+    "people_moves": [
+      {
+        "text": "Lorna Clarke, New Year Honour recipient",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Raj Baddhan, New Year Honour recipient",
+        "refs": [
+          8
+        ],
+        "region": "uk"
+      },
+      {
+        "text": "Bari Weiss, Editor-in-Chief at CBS News and The Free Press",
+        "refs": [
+          15,
+          16
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Ross Dagan, Transformation Chief at CBS News",
+        "refs": [
+          20
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Josh D’Amaro, CEO at Disney",
+        "refs": [
+          21
+        ],
+        "region": "americas"
+      },
+      {
+        "text": "Patrick Oppmann, Havana Bureau Chief at CNN",
+        "refs": [
+          22
+        ],
+        "region": "americas"
+      }
+    ],
+    "coming_up": [
+      {
+        "date": "2 Jan 2027",
+        "text": "Expanded LaLiga coverage begins on Disney+ in the UK",
+        "refs": [
+          2
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "1 Feb 2027",
+        "text": "Oneplay introduces ad-supported tier and price increases",
+        "refs": [
+          23
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "17 Feb 2027",
+        "text": "Disney's Oswald premieres on Disney+",
+        "refs": [
+          24
+        ],
+        "region": "uk"
+      },
+      {
+        "date": "13 Apr 2027",
+        "text": "Google retires the Widevine Cloud License Service",
+        "refs": [
+          25
+        ],
+        "region": "americas"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "ref": 1,
+      "title": "Harry Potter attracts 2.7 million UK viewers on Christmas Day",
+      "link": "https://www.broadbandtvnews.com/2026/12/28/harry-potter-attracts-2-7-million-uk-viewers-on-christmas-day/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 2,
+      "title": "Disney+ UK to stream all LaLiga matches",
+      "link": "https://www.advanced-television.com/2026/12/30/disney-uk-to-stream-all-laliga-matches/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 3,
+      "title": "Disney+ and Premier Sports agree to share all LaLiga matches in UK and Ireland",
+      "link": "https://www.broadbandtvnews.com/2026/12/30/disney-and-premier-sports-agree-to-share-all-laliga-matches-in-uk-and-ireland/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 4,
+      "title": "Code stolen from advanced AI model as Google hacked",
+      "link": "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561",
+      "outlet": "Sky News Tech",
+      "region": "uk"
+    },
+    {
+      "ref": 5,
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Technology",
+      "region": "uk"
+    },
+    {
+      "ref": 6,
+      "title": "Microsoft boss reveals his 15 AI predictions for next year",
+      "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+      "outlet": "Sky News Tech",
+      "region": "uk"
+    },
+    {
+      "ref": 7,
+      "title": "Hayu launches on VIDAA in 27 markets",
+      "link": "https://www.broadbandtvnews.com/2026/12/29/hayu-launches-on-vidaa-in-27-markets/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 8,
+      "title": "Lorna Clarke and Raj Baddhan receive New Year honours",
+      "link": "https://radiotoday.co.uk/2026/12/lorna-clarke-and-raj-baddhan-receive-new-year-honours/",
+      "outlet": "RadioToday",
+      "region": "uk"
+    },
+    {
+      "ref": 9,
+      "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+      "link": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 10,
+      "title": "Netflix Delivers Most-Watched NFL Christmas Game Ever With 36 Million Viewers for Bills-Broncos Matchup",
+      "link": "https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/",
+      "outlet": "The Wrap",
+      "region": "americas"
+    },
+    {
+      "ref": 11,
+      "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 12,
+      "title": "‘Harry Potter’ TV Series Debuts To Record 46.8M Global Viewers In 3 Days",
+      "link": "https://tvnewscheck.com/digital/article/harry-potter-tv-series-debuts-to-record-46-8m-global-viewers-in-3-days/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 13,
+      "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+      "link": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+      "outlet": "Variety",
+      "region": "americas"
+    },
+    {
+      "ref": 14,
+      "title": "‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 15,
+      "title": "Bari Weiss Relaunches ‘Honestly’ Podcast After CBS Role Put It On Year-Long Hiatus",
+      "link": "https://tvnewscheck.com/journalism/article/bari-weiss-relaunches-honestly-podcast-after-cbs-role-put-it-on-year-long-hiatus/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 16,
+      "title": "Bari Weiss Reviving ‘Honestly’ Podcast at The Free Press",
+      "link": "https://www.hollywoodreporter.com/business/digital/bari-weiss-brings-back-honestly-podcast-the-free-press-1236786934/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 17,
+      "title": "How FCC’s New Ownership Rules Reflect Connoisseur’s Choices",
+      "link": "https://radioink.com/2026/12/29/connoisseur-media-fcc-radio-ownership-baselines-review/",
+      "outlet": "Radio Ink",
+      "region": "americas"
+    },
+    {
+      "ref": 18,
+      "title": "Google Says Attacker Stole Code From Two Of Its AI Models",
+      "link": "https://tvnewscheck.com/ai/article/google-says-attacker-stole-code-from-two-of-its-ai-models/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 19,
+      "title": "‘Friday The 13th’ Rights Holder Sues Paramount, Alleging It Concealed Millions",
+      "link": "https://tvnewscheck.com/regulation/article/friday-the-13th-rights-holder-sues-paramount-alleging-it-concealed-millions/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 20,
+      "title": "NewsTECHForum Video: CBS News’ Ross Dagan Outlines A Connected Future For News Operations",
+      "link": "https://tvnewscheck.com/journalism/article/newstechforum-video-cbs-news-ross-dagan-outlines-a-connected-future-for-news-operations/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    },
+    {
+      "ref": 21,
+      "title": "Nearly a Year Into the Job, CEO Josh D’Amaro’s Complicated Disney Legacy Takes Shape | Analysis",
+      "link": "https://www.thewrap.com/industry-news/business/disney-ceo-josh-damaro-2026-review-legacy-analysis/",
+      "outlet": "The Wrap",
+      "region": "americas"
+    },
+    {
+      "ref": 22,
+      "title": "CNN’s Man in Cuba Has Been Preparing for Monday’s Attacks: “The Phone Rang And I Knew”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/cnn-patrick-oppmann-cuba-interview-trump-airstrikes-1236786397/",
+      "outlet": "Hollywood Reporter",
+      "region": "americas"
+    },
+    {
+      "ref": 23,
+      "title": "Oneplay introduces ad-supported tier in price hike",
+      "link": "https://www.broadbandtvnews.com/2026/12/29/oneplay-introduces-ad-supported-tier-in-price-hike/",
+      "outlet": "Broadband TV News",
+      "region": "uk"
+    },
+    {
+      "ref": 24,
+      "title": "Disney’s Oswald premieres on Disney+ in Feb 2027",
+      "link": "https://www.advanced-television.com/2026/12/29/disneys-oswald-premieres-on-disney-in-feb-2027/",
+      "outlet": "Advanced Television",
+      "region": "uk"
+    },
+    {
+      "ref": 25,
+      "title": "Irdeto Helps Streaming Providers Prepare For Widevine CLS Retirement",
+      "link": "https://tvnewscheck.com/tech/article/irdeto-helps-streaming-providers-prepare-for-widevine-cls-retirement/",
+      "outlet": "TVNewsCheck",
+      "region": "americas"
+    }
+  ]
+}
